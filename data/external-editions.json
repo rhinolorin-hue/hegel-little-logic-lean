@@ -1,0 +1,110 @@
+[
+  {
+    "id": "RC-P-title",
+    "file": "30452826.pdf",
+    "url": "https://www.e-rara.ch/download/pdf/30452826.pdf",
+    "title": "笛卡尔，阿姆斯特丹，丹尼尔·埃尔泽维尔，苏黎世中央图书馆 Ry 248",
+    "places": "《哲学原理》扉页，1677",
+    "pages": [
+      2
+    ],
+    "bytes": 441689,
+    "sha256": "5098ed1ddef65dc2e95ac37d49c6044f9821820e80507e62dce45104a6646136"
+  },
+  {
+    "id": "RC-P",
+    "file": "30452844.pdf",
+    "url": "https://www.e-rara.ch/download/pdf/30452844.pdf",
+    "title": "笛卡尔，阿姆斯特丹，丹尼尔·埃尔泽维尔，苏黎世中央图书馆 Ry 248",
+    "places": "第一部第 2 至 5 页，尤其 7、9、10、14、15、16、17 和 18 条",
+    "pages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "bytes": 5248069,
+    "sha256": "f5aabc4bd211df11b72b4de684b04d188b5e7ad8417375f254dadea8e9565a83"
+  },
+  {
+    "id": "RC-O-0",
+    "file": "descartes-z.json",
+    "url": "https://www.e-rara.ch/i3f/v20/30431050/manifest",
+    "title": "笛卡尔，阿姆斯特丹，丹尼尔·埃尔泽维尔，苏黎世中央图书馆 Ry 248",
+    "places": "苏黎世合订卷 1677–1678，IIIF 目录",
+    "pages": [],
+    "bytes": 856074,
+    "sha256": "7e92449d506cbeb1bdc036e07822fced901cfe6ddab673b55ee111242dd380e0"
+  },
+  {
+    "id": "RC-O-62",
+    "file": "des-62.jpg",
+    "url": "https://www.e-rara.ch/download/webcache/1000/30431135",
+    "title": "笛卡尔，阿姆斯特丹，丹尼尔·埃尔泽维尔，苏黎世中央图书馆 Ry 248",
+    "places": "答第一组反驳，存在的两种说明",
+    "pages": [
+      62
+    ],
+    "bytes": 212890,
+    "sha256": "281f29b39f66c008393af0bff23c0349835544dd2a6163e4bdc725a0e6fbedd6",
+    "canvas_zero_based": 83
+  },
+  {
+    "id": "RC-O-73",
+    "file": "des-73.jpg",
+    "url": "https://www.e-rara.ch/download/webcache/1000/30431146",
+    "title": "笛卡尔，阿姆斯特丹，丹尼尔·埃尔泽维尔，苏黎世中央图书馆 Ry 248",
+    "places": "答第二组反驳，前页衔接",
+    "pages": [
+      73
+    ],
+    "bytes": 216525,
+    "sha256": "89ca5aa831559eef3746fff6431cf9b2b1a75381123d91d523d9d432bc26aef2",
+    "canvas_zero_based": 94
+  },
+  {
+    "id": "RC-O-74",
+    "file": "des-74.jpg",
+    "url": "https://www.e-rara.ch/download/webcache/1000/30431147",
+    "title": "笛卡尔，阿姆斯特丹，丹尼尔·埃尔泽维尔，苏黎世中央图书馆 Ry 248",
+    "places": "答第二组反驳，第三点，个别经验和全称命题",
+    "pages": [
+      74
+    ],
+    "bytes": 206548,
+    "sha256": "45f44579e18857c59c6046b57f646a2fb36861e034a12f778e6040b8f36eaaa9",
+    "canvas_zero_based": 95
+  },
+  {
+    "id": "BS-OP",
+    "file": "spinoza-op.pdf",
+    "url": "https://spinozaweb.org/uploads/op.pdf",
+    "title": "B. d. S., Opera Posthuma, 1677，Herzog August Bibliothek Wolfenbüttel，Ac 343，Spinoza Web 提供",
+    "places": "题名页，伦理学题页，I 定义及公理、命题 6–7、10 附释、11 三证及附释、13–14、19–20，II.42–43 及附释，致布尔赫书 74，尤第 612 页",
+    "pages": [
+      8,
+      46,
+      50,
+      51,
+      52,
+      53,
+      54,
+      57,
+      58,
+      59,
+      60,
+      61,
+      69,
+      70,
+      128,
+      129,
+      659,
+      660,
+      661,
+      662,
+      663
+    ],
+    "bytes": 67439423,
+    "sha256": "75ed36ca7893100869c7c5d0f6f839c46003b56bf91bb4f931429afabea91c9f"
+  }
+]

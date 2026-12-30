@@ -1,0 +1,34 @@
+{
+  "first_round": {
+    "成立": 70,
+    "反例": 84,
+    "待判": 90
+  },
+  "open_categories": {
+    "规范或编写说明": 4,
+    "史实或经验": 8,
+    "解释待建模": 36,
+    "定义或分类": 42
+  },
+  "boolean_primary": 135,
+  "distinct_codes": 57,
+  "valid": 58,
+  "paired": 73,
+  "remaining": [
+    "S086",
+    "S131",
+    "S173",
+    "S222"
+  ],
+  "changes": {
+    "different goal / 反例 / 成立": 4,
+    "different goal / 成立 / 反例": 1,
+    "same goal / 反例 / 反例": 8,
+    "same goal / 反例 / 成立": 16,
+    "same goal / 成立 / 反例": 13,
+    "same goal / 成立 / 成立": 1
+  },
+  "all_boolean": 321,
+  "valuations": 2304,
+  "reconstructed_types": 989
+}

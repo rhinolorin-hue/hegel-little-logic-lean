@@ -1,0 +1,511 @@
+﻿line,section,part,v2,primary,examples,example_proofs,probes,signals
+11,第一版序,序言,gap,,,,,0
+13,第一版序,序言,gap,,,,,0
+15,第一版序,序言,gap,,,,,0
+17,第一版序,序言,gap,,,,,0
+19,第一版序,序言,gap,,,,,0
+21,第一版序,序言,gap,,,,,0
+23,第一版序,序言,gap,,,,,0
+27,第二版序,序言,gap,,,,,0
+29,第二版序,序言,gap,,,,,0
+31,第二版序,序言,gap,,,,,0
+33,第二版序,序言,gap,,,,,0
+35,第二版序,序言,gap,,,,,0
+37,第二版序,序言,example,,E001 E002,Grid.E001 Grid.E002,,1
+39,第二版序,序言,gap,,E003,,,1
+41,第二版序,序言,gap,,E004,,,1
+43,第二版序,序言,gap,,E005,,,0
+45,第二版序,序言,gap,,,,,0
+47,第二版序,序言,gap,,E006,,,0
+49,第二版序,序言,gap,,,,,0
+51,第二版序,序言,gap,,,,,0
+53,第二版序,序言,gap,,,,,0
+55,第二版序,序言,gap,,,,,0
+57,第二版序,序言,gap,,E007,,,0
+59,第二版序,序言,gap,,E008,,,0
+61,第二版序,序言,example,,E009 E010,Grid.E009,,1
+63,第二版序,序言,gap,,E011,,,0
+65,第二版序,序言,gap,,E012,,,0
+69,第三版序,序言,gap,,,,,0
+71,第三版序,序言,gap,,E013,,,0
+73,第三版序,序言,gap,,E014,,,0
+75,第三版序,序言,gap,,E015,,,0
+77,第三版序,序言,gap,,,,,0
+79,第三版序,序言,gap,,,,,0
+81,第三版序,序言,gap,,,,,0
+83,第三版序,序言,gap,,,,,0
+89,§1,导论,example,,E016,Review.rain,,0
+91,§1,导论,primary,Grid.S001,,,Grid.A001,0
+95,§2,导论,primary,Grid.S002,,,Grid.A002,0
+97,§2,导论,gap,,E017,,,0
+99,§2,导论,gap,,,,,0
+101,§2,导论,example,,E018 E019 E020,Grid.E018 Grid.E019 Grid.E020,,1
+105,§3,导论,example,,E021,Review.indexical,,0
+107,§3,导论,both,Grid.S003,E022 E023,Grid.E022 Grid.E023,,0
+111,§4,导论,gap,,,,Grid.M004,0
+115,§5,导论,primary,Grid.S005,,,Grid.A005,0
+117,§5,导论,example,,E024,Grid.E024,,0
+121,§6,导论,gap,,,,,0
+123,§6,导论,gap,,,,,0
+125,§6,导论,gap,,,,,0
+127,§6,导论,primary,Grid.S006,,,Grid.A006,0
+129,§6,导论,example,,E025,Grid.E025,,0
+133,§7,导论,gap,,,,Grid.M007,0
+135,§7,导论,example,,E026 E027 E028,Grid.E027,,1
+139,§8,导论,both,Grid.S008,E029,Grid.E029,,0
+141,§8,导论,example,,E030,Grid.E030,,0
+145,§9,导论,gap,,,,,0
+147,§9,导论,gap,,,,,0
+149,§9,导论,primary,Grid.S009,,,,0
+153,§10,导论,gap,,,,,0
+155,§10,导论,both,Grid.S010,E031,Grid.E031,Grid.A010,0
+157,§10,导论,example,,E032,Grid.E032,,0
+161,§11,导论,gap,,E033,,Grid.M011,0
+163,§11,导论,gap,,,,,0
+167,§12,导论,gap,,,,,0
+169,§12,导论,both,Grid.S012,E034,Grid.E034,,0
+171,§12,导论,example,,E035 E036,Review.identity_info,,2
+175,§13,导论,primary,Grid.S013,,,Grid.A013,0
+177,§13,导论,example,,E037,Review.fruit Review.fruit_gap,,1
+181,§14,导论,primary,Grid.S014,,,Grid.A014,0
+183,§14,导论,gap,,,,,0
+187,§15,导论,both,Grid.S015,E038,Review.mediations Review.cycle_gap,,0
+191,§16,导论,gap,,,,Grid.M016,0
+193,§16,导论,example,,E039 E040 E041 E042,Grid.E040 Audit.X039,,3
+197,§17,导论,primary,Grid.S017,E043,,Grid.A017,0
+201,§18,导论,gap,,,,Grid.M018,0
+203,§18,导论,gap,,,,,0
+205,§18,导论,gap,,E044,,,0
+207,§18,导论,gap,,,,,0
+209,§18,导论,gap,,E045,,,0
+211,§18,导论,gap,,E046,,,0
+223,§19,预备概念,gap,,,,,0
+225,§19,预备概念,gap,,,,,0
+227,§19,预备概念,gap,,,,,0
+229,§19,预备概念,primary,Grid.S019,,,,0
+231,§19,预备概念,gap,,E047,,,0
+235,§20,预备概念,primary,Grid.S020,E048,,,0
+237,§20,预备概念,gap,,,,,0
+239,§20,预备概念,example,,E049 E050 E051,Review.empty_identity Review.identity_info Grid.E051,,1
+241,§20,预备概念,example,,E052 E053,Review.indexical Tension.injective_suffices,,0
+245,§21,预备概念,gap,,,,Grid.M021,0
+247,§21,预备概念,gap,,,,,0
+251,§22,预备概念,primary,Grid.S022,,,Grid.A022,0
+255,§23,预备概念,primary,Grid.S023,,,Grid.A023,0
+257,§23,预备概念,gap,,E054,,,0
+261,§24,预备概念,primary,Grid.S024,,,,0
+263,§24,预备概念,gap,,,,,0
+267,§25,预备概念,gap,,,,Grid.M025,0
+269,§25,预备概念,example,,E055,Review.night Review.indexical,,1
+277,§26,预备概念,gap,,,,Grid.M026,0
+281,§27,预备概念,gap,,,,Grid.M027,0
+285,§28,预备概念,gap,,,,Grid.M028,0
+287,§28,预备概念,example,,E056 E057 E058 E059,Audit.X119 Review.neither Review.incompatible Grid.E059,,1
+291,§29,预备概念,primary,Grid.S029,,,,0
+293,§29,预备概念,gap,,E060,,,1
+297,§30,预备概念,gap,,,,Grid.M030,0
+301,§31,预备概念,primary,Grid.S031,,,Grid.A031,0
+303,§31,预备概念,gap,,E061,,,0
+307,§32,预备概念,primary,Grid.S032,,,,0
+311,§33,预备概念,primary,Grid.S033,E062,,,0
+313,§33,预备概念,gap,,,,,0
+317,§34,预备概念,gap,,,,Grid.M034,0
+319,§34,预备概念,example,,E063,Grid.E063,,0
+323,§35,预备概念,gap,,E064,,Grid.M035,0
+325,§35,预备概念,example,,E065,Review.neither,,0
+329,§36,预备概念,gap,,,,,0
+331,§36,预备概念,primary,Grid.S036,E066,,,1
+339,§37,预备概念,gap,,,,Grid.M037,0
+343,§38,预备概念,example,,E067,Review.force,,1
+345,§38,预备概念,primary,Grid.S038,,,,0
+349,§39,预备概念,both,Grid.S039,E068,Audit.X039 Camera.arbitrary_cut,Grid.A039,0
+351,§39,预备概念,gap,,,,,0
+353,§39,预备概念,gap,,,,,0
+359,§40,预备概念,gap,,,,,0
+361,§40,预备概念,primary,Grid.S040,,,Grid.A040,0
+363,§40,预备概念,gap,,,,,0
+367,§41,预备概念,gap,,,,Grid.M041,0
+369,§41,预备概念,gap,,,,,0
+373,§42,预备概念,gap,,,,,0
+375,§42,预备概念,gap,,,,Grid.M042,0
+377,§42,预备概念,gap,,E069,,,0
+381,§43,预备概念,primary,Grid.S043,,,,0
+385,§44,预备概念,primary,Grid.S044,,,Grid.A044,0
+387,§44,预备概念,gap,,,,,0
+391,§45,预备概念,primary,Grid.S045,,,,0
+395,§46,预备概念,primary,Grid.S046,,,,0
+397,§46,预备概念,gap,,,,,0
+401,§47,预备概念,example,,E070,Grid.E070,,0
+403,§47,预备概念,primary,Grid.S047,,,,0
+405,§47,预备概念,gap,,,,,0
+407,§47,预备概念,gap,,,,,0
+409,§47,预备概念,gap,,E071,,,0
+413,§48,预备概念,both,Grid.S048,E072,Hegel.explosionInProp,,0
+415,§48,预备概念,gap,,,,,0
+417,§48,预备概念,gap,,E073,,,0
+421,§49,预备概念,primary,Grid.S049,,,,0
+425,§50,预备概念,gap,,,,Grid.M050,0
+427,§50,预备概念,gap,,,,,0
+429,§50,预备概念,example,,E074,Grid.E074,,0
+431,§50,预备概念,example,,E075 E076,Grid.E075,,1
+433,§50,预备概念,example,,E077,Grid.E077,,0
+437,§51,预备概念,primary,Grid.S051,,,,0
+439,§51,预备概念,example,,E078,Review.thalers,,1
+443,§52,预备概念,gap,,,,Grid.M052,0
+447,§53,预备概念,gap,,E079,,Grid.M053,0
+451,§54,预备概念,primary,Grid.S054,,,,0
+453,§54,预备概念,gap,,,,,0
+457,§55,预备概念,gap,,,,,0
+459,§55,预备概念,primary,Grid.S055,E080,,,0
+463,§56,预备概念,gap,,E081,,Grid.M056,0
+467,§57,预备概念,example,,E082,Grid.E082,Grid.M057,0
+471,§58,预备概念,primary,Grid.S058,,,,0
+473,§58,预备概念,example,,E083,Grid.E083,,0
+477,§59,预备概念,gap,,,,Grid.M059,0
+481,§60,预备概念,gap,,,,,0
+483,§60,预备概念,gap,,,,,0
+485,§60,预备概念,both,Grid.S060,E084,Grid.E084,Grid.A060,0
+487,§60,预备概念,gap,,,,,0
+489,§60,预备概念,gap,,,,,0
+491,§60,预备概念,gap,,,,,0
+493,§60,预备概念,example,,E085,Grid.E085,,0
+499,§61,预备概念,gap,,,,Grid.M061,0
+503,§62,预备概念,primary,Grid.S062,,,,0
+505,§62,预备概念,gap,,E086,,,0
+509,§63,预备概念,primary,Grid.S063,,,Grid.A063,0
+511,§63,预备概念,gap,,E087,,,0
+513,§63,预备概念,gap,,,,,0
+517,§64,预备概念,primary,Grid.S064,,,,0
+519,§64,预备概念,example,,E088,Grid.E088,,0
+521,§64,预备概念,gap,,,,,0
+525,§65,预备概念,gap,,,,Grid.M065,0
+527,§65,预备概念,gap,,,,,0
+531,§66,预备概念,both,Grid.S066,E089,Grid.E089,,0
+533,§66,预备概念,example,,E090 E091,Review.generation Grid.E091,,0
+537,§67,预备概念,gap,,E092,,,0
+539,§67,预备概念,both,Grid.S067,E093,Grid.E093,,1
+543,§68,预备概念,primary,Grid.S068,,,,0
+545,§68,预备概念,gap,,E094,,,0
+549,§69,预备概念,gap,,,,Grid.M069,0
+553,§70,预备概念,primary,Grid.S070,,,Grid.A070,0
+557,§71,预备概念,both,Grid.S071,E095,Audit.X039,,0
+561,§72,预备概念,primary,Grid.S072,E096,,,0
+565,§73,预备概念,primary,Grid.S073,,,,0
+567,§73,预备概念,gap,,E097,,,0
+571,§74,预备概念,primary,Grid.S074,,,,0
+575,§75,预备概念,both,Grid.S075,E098,Grid.E098,Grid.A075,1
+579,§76,预备概念,gap,,,,,0
+581,§76,预备概念,gap,,E099,,,0
+583,§76,预备概念,primary,Grid.S076,,,,0
+585,§76,预备概念,gap,,,,,0
+589,§77,预备概念,gap,,,,Grid.M077,0
+591,§77,预备概念,gap,,,,,0
+593,§77,预备概念,gap,,,,,0
+597,§78,预备概念,gap,,,,Grid.M078,0
+599,§78,预备概念,gap,,,,,0
+601,§78,预备概念,example,,E100,Audit.X039,,1
+603,§78,预备概念,gap,,E101,,,0
+605,§78,预备概念,gap,,E102,,,0
+611,§79,预备概念,gap,,,,,0
+613,§79,预备概念,primary,Grid.S079,,,Grid.A079,0
+617,§80,预备概念,gap,,,,Grid.M080,0
+621,§81,预备概念,gap,,,,,0
+623,§81,预备概念,both,Grid.S081,E103,Audit.S095,,0
+627,§82,预备概念,gap,,,,,0
+629,§82,预备概念,both,Grid.S082,E104,Review.rose_general Review.rose_needed,Grid.A082,0
+633,§83,预备概念,gap,,,,Grid.M083,0
+635,§83,预备概念,gap,,,,,0
+637,§83,预备概念,gap,,,,,0
+639,§83,预备概念,gap,,,,,0
+641,§83,预备概念,gap,,,,,0
+643,§83,预备概念,gap,,,,,0
+645,§83,预备概念,gap,,,,,0
+647,§83,预备概念,gap,,,,,0
+655,§84,存在论,gap,,,,Grid.M084,0
+659,§85,存在论,primary,Grid.S085,,,Grid.A085,0
+667,§86,存在论,primary,Grid.S086,,,Grid.A086,0
+669,§86,存在论,example,,E105,Audit.X086_two Audit.X086,,0
+671,§86,存在论,gap,,E106,,,0
+675,§87,存在论,primary,Grid.S087,,,Grid.A087,0
+677,§87,存在论,example,,E107,Hegel.sameContent,,1
+681,§88,存在论,primary,Grid.S088,,,Grid.A088,0
+683,§88,存在论,example,,E108,Hegel.staticCountermodel Tension.static_loss,,0
+685,§88,存在论,example,,E109,Review.extend,,2
+687,§88,存在论,example,,E110,Grid.E110,,3
+689,§88,存在论,example,,E111,Hegel.withBridge Hegel.movingModel Tension.arrow_missing,,1
+691,§88,存在论,example,,E112,Grid.E112,,0
+697,§89,存在论,primary,Grid.S089,,,Grid.A089,0
+699,§89,存在论,example,,E113,Hegel.sublation Hegel.noExplosion,,1
+703,§90,存在论,gap,,,,Grid.M090,0
+707,§91,存在论,gap,,,,Grid.M091,0
+711,§92,存在论,both,Grid.S092,E114,Grid.E114,Grid.A092,0
+715,§93,存在论,both,Audit.S093,E115,Audit.S093 Audit.S095,,0
+719,§94,存在论,both,Grid.S094,E116,Audit.S095,,0
+723,§95,存在论,both,Audit.S095,E117,Audit.S095 Camera.shared_role,,0
+725,§95,存在论,example,,E118 E119,Review.neutral,,0
+731,§96,存在论,primary,Grid.S096,,,,0
+735,§97,存在论,primary,Grid.S097,,,,0
+739,§98,存在论,primary,Grid.S098,,,Grid.A098,0
+741,§98,存在论,example,,E120 E121,Grid.E120,,0
+749,§99,存在论,gap,,,,Grid.M099,0
+751,§99,存在论,example,,E122 E123,Review.degree,,2
+755,§100,存在论,primary,Grid.S100,,,,0
+757,§100,存在论,example,,E124,Review.roles,,0
+763,§101,存在论,gap,,,,Grid.M101,0
+767,§102,存在论,gap,,,,,0
+769,§102,存在论,gap,,,,,0
+771,§102,存在论,gap,,,,,0
+773,§102,存在论,example,,E125,Review.multiply,,0
+775,§102,存在论,example,,E126,Review.multiply,,0
+777,§102,存在论,both,Audit.S102,E127,Audit.S102 Review.multiply,,0
+779,§102,存在论,example,,E128 E129,Review.square Audit.X102 Review.inverse_problem,,0
+785,§103,存在论,gap,,,,,0
+787,§103,存在论,both,Grid.S103,E130,Review.degree,,0
+791,§104,存在论,primary,Grid.S104,,,Grid.A104,0
+793,§104,存在论,example,,E131,Tension.echo,,0
+797,§105,存在论,gap,,,,Grid.M105,0
+801,§106,存在论,gap,,,,Grid.M106,0
+807,§107,存在论,gap,,,,Grid.M107,0
+811,§108,存在论,both,Audit.S108,E132,Audit.S108 Review.degree,,0
+815,§109,存在论,primary,Grid.S109,E133,,,0
+819,§110,存在论,primary,Grid.S110,,,,0
+823,§111,存在论,gap,,,,Grid.M111,0
+831,§112,本质论,primary,Grid.S112,,,Grid.A112,0
+833,§112,本质论,gap,,,,,0
+837,§113,本质论,gap,,,,Grid.M113,0
+839,§113,本质论,gap,,,,,0
+843,§114,本质论,primary,Grid.S114,,,,0
+845,§114,本质论,gap,,,,,0
+857,§115,本质论,gap,,,,,0
+859,§115,本质论,gap,,,,,0
+861,§115,本质论,gap,,E134,,,0
+863,§115,本质论,both,Audit.S115,E135 E136,Review.empty_identity Review.identity_info Hegel.explosionInProp Review.night,,0
+871,§116,本质论,primary,Grid.S116,,,,0
+873,§116,本质论,gap,,,,,0
+877,§117,本质论,gap,,,,,0
+879,§117,本质论,gap,,,,,0
+881,§117,本质论,both,Audit.S117,E137,Audit.S117 Review.indexical,,0
+885,§118,本质论,primary,Grid.S118,,,,0
+889,§119,本质论,gap,,,,,0
+891,§119,本质论,both,Audit.S119,E138 E139,Review.miles Review.neither Audit.X119,,0
+893,§119,本质论,example,,E140 E141,Review.blue Audit.X119 Review.identity_info,,1
+895,§119,本质论,example,,E142 E143,Review.incompatible Review.roles,,1
+897,§119,本质论,example,,E144,Review.roles,,0
+901,§120,本质论,gap,,,,Grid.M120,0
+909,§121,本质论,gap,,,,,0
+911,§121,本质论,both,Audit.S121,E145,Audit.S121,,0
+915,§122,本质论,gap,,,,,0
+917,§122,本质论,both,Grid.S122,E146 E147,Grid.E146 Grid.E147,Grid.A122,2
+923,§123,本质论,primary,Grid.S123,,,,0
+927,§124,本质论,primary,Grid.S124,,,,0
+929,§124,本质论,gap,,,,,0
+935,§125,本质论,gap,,,,Grid.M125,0
+937,§125,本质论,gap,,E148,,,0
+941,§126,本质论,primary,Grid.S126,,,,0
+943,§126,本质论,gap,,E149,,,1
+947,§127,本质论,primary,Grid.S127,,,,0
+951,§128,本质论,primary,Grid.S128,,,,0
+953,§128,本质论,gap,,,,,0
+957,§129,本质论,primary,Grid.S129,,,,0
+961,§130,本质论,gap,,,,Grid.M130,0
+963,§130,本质论,example,,E150,Grid.E150,,0
+965,§130,本质论,example,,E151,Grid.E151,,0
+971,§131,本质论,primary,Grid.S131,,,Grid.A131,0
+977,§132,本质论,primary,Grid.S132,,,,0
+983,§133,本质论,gap,,,,,0
+985,§133,本质论,primary,Grid.S133,,,,0
+989,§134,本质论,gap,,,,Grid.M134,0
+995,§135,本质论,both,Grid.S135,E152,Grid.E152,,0
+999,§136,本质论,gap,,,,,0
+1001,§136,本质论,example,,E153,Audit.S093,,0
+1003,§136,本质论,example,,E154,Grid.E154,,0
+1005,§136,本质论,both,Grid.S136,E155,Review.force,,0
+1009,§137,本质论,primary,Grid.S137,,,,0
+1013,§138,本质论,gap,,,,Grid.M138,0
+1017,§139,本质论,primary,Grid.S139,,,,0
+1021,§140,本质论,primary,Grid.S140,,,,0
+1023,§140,本质论,gap,,,,,0
+1025,§140,本质论,gap,,E156,,,0
+1027,§140,本质论,gap,,,,,0
+1029,§140,本质论,gap,,,,,0
+1031,§140,本质论,example,,E157,Grid.E157,,0
+1035,§141,本质论,gap,,,,Grid.M141,0
+1037,§141,本质论,gap,,,,,0
+1039,§141,本质论,gap,,,,,0
+1041,§141,本质论,gap,,,,,0
+1043,§141,本质论,gap,,E158,,,0
+1045,§141,本质论,gap,,,,,0
+1051,§142,本质论,primary,Grid.S142,,,,0
+1053,§142,本质论,gap,,,,,0
+1057,§143,本质论,gap,,,,,0
+1059,§143,本质论,both,Grid.S143,E159,Review.poss,,0
+1063,§144,本质论,primary,Audit.S144,,,,0
+1067,§145,本质论,gap,,,,Grid.M145,0
+1071,§146,本质论,gap,,,,Grid.M146,0
+1075,§147,本质论,both,Audit.S147,E160,Audit.S147 Audit.X147,,0
+1077,§147,本质论,gap,,,,,0
+1081,§148,本质论,gap,,,,,0
+1083,§148,本质论,gap,,,,,0
+1085,§148,本质论,gap,,,,,0
+1087,§148,本质论,gap,,,,,0
+1089,§148,本质论,primary,Grid.S148,,,,0
+1093,§149,本质论,gap,,,,Grid.M149,0
+1099,§150,本质论,gap,,,,Grid.M150,0
+1101,§150,本质论,gap,,,,,0
+1105,§151,本质论,gap,,,,Grid.M151,0
+1109,§152,本质论,gap,,,,Grid.M152,0
+1115,§153,本质论,gap,,,,,0
+1117,§153,本质论,both,Audit.S153,E161,Review.rain,,0
+1119,§153,本质论,example,,E162,Audit.S093,,0
+1123,§154,本质论,primary,Grid.S154,,,Grid.A154,0
+1125,§154,本质论,gap,,,,,0
+1131,§155,本质论,primary,Grid.S155,,,,0
+1135,§156,本质论,example,,E163,Review.rain,Grid.M156,0
+1139,§157,本质论,gap,,,,Grid.M157,0
+1143,§158,本质论,primary,Grid.S158,,,Grid.A158,0
+1147,§159,本质论,gap,,,,,0
+1149,§159,本质论,both,Grid.S159,E164,Grid.E164,,0
+1151,§159,本质论,gap,,,,,0
+1153,§159,本质论,gap,,,,,0
+1161,§160,概念论,primary,Grid.S160,,,,0
+1165,§161,概念论,gap,,,,Grid.M161,0
+1169,§162,概念论,gap,,,,,0
+1171,§162,概念论,gap,,,,,0
+1173,§162,概念论,gap,,,,,0
+1175,§162,概念论,both,Grid.S162,E165,Tension.descent Tension.obstruction,,0
+1183,§163,概念论,gap,,,,Grid.M163,0
+1185,§163,概念论,gap,,,,,0
+1189,§164,概念论,primary,Grid.S164,,,,0
+1191,§164,概念论,gap,,,,,0
+1193,§164,概念论,example,,E166,Audit.S170,,1
+1197,§165,概念论,gap,,,,Grid.M165,0
+1199,§165,概念论,example,,E167,Review.painting,,0
+1205,§166,概念论,gap,,,,,0
+1207,§166,概念论,gap,,,,,0
+1209,§166,概念论,both,Audit.S166,E168 E169,Audit.S183 Audit.S166,,1
+1211,§166,概念论,gap,,,,,0
+1215,§167,概念论,primary,Grid.S167,,,,0
+1217,§167,概念论,example,,E170 E171 E172 E173 E174 E175 E176,Audit.S170 Grid.E171 Review.carriage Grid.E176,,1
+1221,§168,概念论,primary,Grid.S168,,,,0
+1225,§169,概念论,primary,Grid.S169,,,,0
+1227,§169,概念论,example,,E177,Review.empty_identity Review.identity_info,,0
+1231,§170,概念论,both,Audit.S170,E178,Audit.S170,,0
+1233,§170,概念论,gap,,,,,0
+1237,§171,概念论,gap,,,,Grid.M171,0
+1239,§171,概念论,gap,,,,,0
+1241,§171,概念论,gap,,,,,0
+1249,§172,概念论,primary,Grid.S172,,,,0
+1251,§172,概念论,example,,E179,Audit.X119 Review.painting,,0
+1255,§173,概念论,both,Grid.S173,E180 E181 E182,Audit.X173 Camera.rose_short Audit.X173_plus Review.rose_general Review.rose_needed Camera.colour_left Camera.yellow_not_forced Tension.recovered Tension.bicolour Tension.not_which,Grid.A173,0
+1257,§173,概念论,example,,E183 E184 E185 E186,Review.no_class Tension.aligned_cases Tension.polarity_loss Tension.no_polarity_test Review.no_class Review.empty_identity Review.identity_info Review.empty_identity Review.identity_info,,1
+1265,§174,概念论,example,,E187 E188,Review.relative Review.relative,Grid.M174,1
+1269,§175,概念论,both,Audit.S175,E189,Audit.S175 Audit.X039,,0
+1273,§176,概念论,primary,Grid.S176,,,,0
+1281,§177,概念论,gap,,,,,0
+1283,§177,概念论,gap,,,,,0
+1285,§177,概念论,both,Grid.S177,E190,Review.classify,Grid.A177,0
+1293,§178,概念论,gap,,,,Grid.M178,0
+1295,§178,概念论,example,,E191 E192,Review.identity_info Audit.S170 Review.painting,,1
+1297,§178,概念论,example,,E193,Tension.echo,,0
+1301,§179,概念论,both,Grid.S179,E194,Grid.E194,,0
+1305,§180,概念论,gap,,,,Grid.M180,0
+1311,§181,概念论,gap,,,,Grid.M181,0
+1313,§181,概念论,gap,,E195,,,1
+1317,§182,概念论,gap,,,,Grid.M182,0
+1319,§182,概念论,gap,,,,,0
+1327,§183,概念论,primary,Audit.S183,,,,0
+1329,§183,概念论,gap,,,,,0
+1333,§184,概念论,primary,Audit.S184,,,,0
+1335,§184,概念论,gap,,,,,0
+1337,§184,概念论,example,,E196,Audit.S184,,0
+1341,§185,概念论,gap,,,,,0
+1343,§185,概念论,primary,Grid.S185,,,Grid.A185,0
+1347,§186,概念论,gap,,,,,0
+1349,§186,概念论,gap,,,,Grid.M186,0
+1353,§187,概念论,gap,,,,Grid.M187,0
+1355,§187,概念论,gap,,,,,0
+1359,§188,概念论,both,Audit.S188,E197,Audit.S188,,0
+1363,§189,概念论,gap,,,,Grid.M189,0
+1365,§189,概念论,gap,,,,,0
+1373,§190,概念论,gap,,,,,0
+1375,§190,概念论,both,Audit.S190,E198 E199,Audit.S190 Review.excluding Review.gap Review.copper Review.excluding Tension.outside,,1
+1383,§191,概念论,primary,Grid.S191,,,Grid.A191,0
+1387,§192,概念论,gap,,,,Grid.M192,0
+1391,§193,概念论,gap,,,,,0
+1393,§193,概念论,gap,,,,,0
+1395,§193,概念论,gap,,,,,0
+1397,§193,概念论,gap,,,,,0
+1399,§193,概念论,gap,,,,,0
+1401,§193,概念论,example,,E200,Review.thalers,,0
+1403,§193,概念论,both,Grid.S193,E201,Grid.E201,,0
+1409,§194,概念论,primary,Grid.S194,,,,0
+1411,§194,概念论,gap,,E202,,,0
+1417,§195,概念论,primary,Grid.S195,,,,0
+1419,§195,概念论,example,,E203 E204,Grid.E203 Grid.E204,,0
+1423,§196,概念论,primary,Grid.S196,E205,,,0
+1427,§197,概念论,gap,,,,Grid.M197,0
+1431,§198,概念论,example,,E206,Review.mediations,,0
+1433,§198,概念论,both,Grid.S198,E207,Review.mediations Review.cycle_gap,,1
+1437,§199,概念论,primary,Grid.S199,,,,0
+1443,§200,概念论,primary,Grid.S200,,,,0
+1447,§201,概念论,example,,E208,Review.neutral,Grid.M201,0
+1451,§202,概念论,gap,,,,Grid.M202,0
+1455,§203,概念论,primary,Grid.S203,,,,0
+1461,§204,概念论,gap,,,,Grid.M204,0
+1463,§204,概念论,gap,,,,,0
+1465,§204,概念论,gap,,,,,0
+1467,§204,概念论,example,,E209 E210,Grid.E209 Lenses.N_stages,,2
+1469,§204,概念论,gap,,,,,0
+1473,§205,概念论,primary,Grid.S205,,,Grid.A205,0
+1477,§206,概念论,gap,,,,Grid.M206,0
+1481,§207,概念论,primary,Grid.S207,,,,0
+1485,§208,概念论,gap,,,,Grid.M208,0
+1487,§208,概念论,gap,,,,,0
+1491,§209,概念论,both,Grid.S209,E211,Camera.chain,,0
+1495,§210,概念论,primary,Audit.S210,,,,0
+1499,§211,概念论,primary,Grid.S211,,,,0
+1503,§212,概念论,primary,Grid.S212,,,,0
+1509,§213,概念论,gap,,,,,0
+1511,§213,概念论,both,Grid.S213,E212,Review.painting,,0
+1513,§213,概念论,gap,,,,,0
+1515,§213,概念论,gap,,,,,0
+1519,§214,概念论,gap,,E213,,Grid.M214,0
+1521,§214,概念论,example,,E214,Hegel.explosionInProp Hegel.noExplosion Review.hc_atom,,1
+1523,§214,概念论,example,,E215,Audit.S166,,1
+1525,§214,概念论,gap,,,,,0
+1529,§215,概念论,gap,,,,,0
+1531,§215,概念论,primary,Grid.S215,,,Grid.A215,0
+1537,§216,概念论,both,Grid.S216,E216,Grid.E216,Grid.A216,0
+1541,§217,概念论,gap,,,,Grid.M217,0
+1545,§218,概念论,primary,Grid.S218,,,,0
+1549,§219,概念论,gap,,,,Grid.M219,0
+1553,§220,概念论,primary,Grid.S220,E217,,,0
+1557,§221,概念论,example,,E218,Review.generation,Grid.M221,0
+1561,§222,概念论,both,Grid.S222,E219,Audit.X222,Grid.A222,0
+1567,§223,概念论,gap,,,,Grid.M223,0
+1571,§224,概念论,gap,,,,Grid.M224,0
+1575,§225,概念论,gap,,,,Grid.M225,0
+1583,§226,概念论,gap,,,,Grid.M226,0
+1587,§227,概念论,gap,,,,Grid.M227,0
+1591,§228,概念论,gap,,,,Grid.M228,0
+1595,§229,概念论,gap,,,,Grid.M229,0
+1599,§230,概念论,gap,,,,Grid.M230,0
+1603,§231,概念论,gap,,,,,0
+1605,§231,概念论,both,Grid.S231,E220 E221,Review.perp Review.triple Review.perp,,0
+1607,§231,概念论,gap,,E222,,,0
+1609,§231,概念论,gap,,E223,,,0
+1613,§232,概念论,primary,Grid.S232,,,,0
+1621,§233,概念论,gap,,,,Grid.M233,0
+1625,§234,概念论,both,Grid.S234,E224,Review.poss,,0
+1629,§235,概念论,gap,,,,Grid.M235,0
+1635,§236,概念论,primary,Grid.S236,,,,0
+1639,§237,概念论,gap,,,,Grid.M237,0
+1643,§238,概念论,primary,Grid.S238,,,,0
+1645,§238,概念论,gap,,,,,0
+1649,§239,概念论,gap,,,,,0
+1651,§239,概念论,primary,Grid.S239,,,Grid.A239,0
+1655,§240,概念论,gap,,,,Grid.M240,0
+1659,§241,概念论,primary,Grid.S241,,,,0
+1663,§242,概念论,gap,,,,Grid.M242,0
+1667,§243,概念论,gap,,,,Grid.M243,0
+1671,§244,概念论,both,Grid.S244,E225,Tension.static_loss,Grid.A244,0

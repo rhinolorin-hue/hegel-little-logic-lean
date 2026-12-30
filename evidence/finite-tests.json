@@ -1,0 +1,725 @@
+{
+  "tool_sha256": "a3ab866ef5d45250534a9f3863be1c4284fd57ddfbf46a1da1cd679e8ceb136c",
+  "source_sha256": "bf426e046c5947ec3a752cd84f8ef6e9664dd4f4ba4886ff03e0aec08d990eba",
+  "tests": [
+    {
+      "model": "LL3-M07",
+      "theorems": [
+        "LL3M07.uniform_test",
+        "LL3M07.finite_control",
+        "LL3M07.fixed_subject"
+      ],
+      "finite_domain": "0 至 4 个位置，0 至 3 条有次序的规定。主词遍历所在域全部子集。另验两规定各排除不同的一点。",
+      "unit": "规定列",
+      "checked": 5058,
+      "rule_valid": 2253,
+      "counts_and_valid_by_domain_size": {
+        "0": [
+          4,
+          3
+        ],
+        "1": [
+          15,
+          14
+        ],
+        "2": [
+          85,
+          70
+        ],
+        "3": [
+          585,
+          356
+        ],
+        "4": [
+          4369,
+          1810
+        ]
+      },
+      "all_subject_feasible_without_strongest": 874,
+      "concrete_masks": [
+        5,
+        6
+      ]
+    },
+    {
+      "model": "LL3-M70",
+      "theorems": [
+        "LL3M70.maximum",
+        "LL3M70.uniqueness"
+      ],
+      "finite_domain": "2 个具体状态，3 面各有 2 个符号，映射及各面转移表全取。逐起点枚举终点集后取两行直积。",
+      "unit": "三映射及三关系的组合",
+      "checked": 262144,
+      "counts_by_solutions": {
+        "0": 256192,
+        "1": 5440,
+        "9": 512
+      },
+      "single_source_unique_among_all_demands": 232
+    },
+    {
+      "model": "LL3-M72",
+      "theorems": [
+        "LL3M72.criterion"
+      ],
+      "finite_domain": "各 4 个对象，两种标签。取全部左侧标签、真双射、已核子集和待查点。右侧按真双射给标签，遍历 24 个候选。",
+      "unit": "待辨位置及其上下文",
+      "checked": 24576,
+      "identifiable": 17472
+    },
+    {
+      "model": "LL3-M73",
+      "theorems": [
+        "LL3M73.criterion"
+      ],
+      "finite_domain": "两边各 2 点。检查全部 16 × 256 × 256 张表上 4 个起点。正例计入三个假设齐备者。每删一项另找反例。",
+      "unit": "满足三个假设的表和起点",
+      "checked": 1936,
+      "tally": {
+        "sound": 202240,
+        "available": 4272,
+        "meeting": 1424,
+        "idle": 47232
+      },
+      "omission_witnesses": {
+        "sound": {
+          "C": 1,
+          "L": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "A": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "meet": true,
+          "agree": false,
+          "learn_first": [
+            [
+              0,
+              0
+            ]
+          ],
+          "act_first": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "available": {
+          "C": 6,
+          "L": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "A": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "start": [
+            0,
+            1
+          ],
+          "meet": false,
+          "agree": true,
+          "learn_first": [],
+          "act_first": []
+        },
+        "idle": {
+          "C": 7,
+          "L": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "A": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "start": [
+            1,
+            1
+          ],
+          "meet": true,
+          "agree": false,
+          "learn_first": [
+            [
+              0,
+              0
+            ]
+          ],
+          "act_first": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "legend": "C 的位号是 2s+w。L、A 的四项按同序排列，值 1、2、3 分别允许 0、1、任一，0 无后继。"
+    },
+    {
+      "model": "LL3-M74",
+      "theorems": [
+        "LL3M74.upper",
+        "LL3M74.largest",
+        "LL3M74.criterion"
+      ],
+      "finite_domain": "3 点全部有向关系和目标集。分别算可达闭包与所有合格范围，再核最大者。",
+      "unit": "关系与目标集",
+      "checked": 4096,
+      "nonempty_maximum": 336
+    },
+    {
+      "model": "LL3-M75",
+      "theorems": [
+        "LL3M75.criterion"
+      ],
+      "finite_domain": "4 对象 2 个标志值。属、考察集、目标和标志映射全取，逐一验四种候选定义。",
+      "unit": "属、考察集、目标、映射组合",
+      "checked": 65536,
+      "guaranteed": 23668
+    },
+    {
+      "model": "LL3-M76",
+      "theorems": [
+        "LL3M76.forward",
+        "LL3M76.criterion"
+      ],
+      "finite_domain": "0 到 5 对象的全部有序划分对。按类包含和关系传递性分别检查。",
+      "unit": "划分对",
+      "checked": 2960,
+      "nested": 910
+    },
+    {
+      "model": "LL3-M77",
+      "theorems": [
+        "LL3M77.converse",
+        "LL3M77.recovered"
+      ],
+      "finite_domain": "图、边长、面积各两符号。遍历三条边、直角集、平方面积与相加表。删项反例要求直角集非空。",
+      "unit": "六个输入的组合",
+      "checked": 16384,
+      "all_conditions": 768,
+      "failures_under_one_omission": {
+        "transport": 256,
+        "recognize": 256,
+        "forward": 256,
+        "construct": 768
+      }
+    },
+    {
+      "model": "LL3-M78",
+      "theorems": [
+        "LL3M78.only_zero"
+      ],
+      "finite_domain": "m、n 取 0 到 256 的整数，含端点。",
+      "unit": "数对",
+      "checked": 66049,
+      "solutions": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "LL3-M79",
+      "theorems": [
+        "LL3M79.equation",
+        "LL3M79.west_exact"
+      ],
+      "finite_domain": "a 取 0 到 12，x 取 −48 到 48，y 取 −32 到 32，均为整数并含端点。以有符号坐标直接算两距离的平方。",
+      "unit": "参数和有符号格点",
+      "checked": 81965,
+      "solutions": 189,
+      "degenerate_solutions": 97
+    },
+    {
+      "model": "LL3-M80",
+      "theorems": [
+        "LL3M80.by_case",
+        "LL3M80.by_mark",
+        "LL3M80.strongest"
+      ],
+      "finite_domain": "3 个对象、3 项标志，512 种关联表。检查所有对象与标志的配对。",
+      "unit": "表与配对",
+      "checked": 4608,
+      "agrees": 1449,
+      "tables_with_match_for_every_object": 247
+    },
+    {
+      "model": "LL3-M81",
+      "theorems": [
+        "LL3M81.finite"
+      ],
+      "finite_domain": "4 个对象、2 个二值读数。由读数和常量对非、且、或求闭包，另查所有新谓词对同读对象是否同判。",
+      "unit": "读数列和新谓词",
+      "checked": 4096,
+      "expressible": 1880,
+      "single_name": 496
+    },
+    {
+      "model": "LL3-M82",
+      "theorems": [
+        "LL3M82.criterion",
+        "LL3M82.closure",
+        "LL3M82.arbitrary"
+      ],
+      "finite_domain": "两边各 3 个元素，5 × 5 个等价关系对与 512 个跨边表。分别枚举两边的合法判断。",
+      "unit": "等价对和跨边表",
+      "checked": 12800,
+      "both": 1625,
+      "left_only": 2584,
+      "right_only": 2584,
+      "forced_pairs_in_compatible_tables": 9288
+    },
+    {
+      "model": "LL3-M83",
+      "theorems": [
+        "LL3M83.injective_maps",
+        "LL3M83.obstruction"
+      ],
+      "finite_domain": "两域各 1 至 3 点，全部后继规则和保后继映射。仅验走两步返回时停留的指定方法。",
+      "unit": "映射、规则及起点",
+      "checked": 6226,
+      "injective": 678,
+      "failures_of_full_naturality": 120,
+      "witness": {
+        "f": [
+          1,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0
+        ],
+        "h": [
+          0,
+          1,
+          1
+        ],
+        "x": 2
+      }
+    },
+    {
+      "model": "LL3-M84",
+      "theorems": [
+        "LL3M84.criterion",
+        "LL3M84.exact_names"
+      ],
+      "finite_domain": "3 点全部 29 个自反传递关系，含 5 个等价关系。观照取全部 512 张有向关系表。逐点检查全体向上封闭的条件。",
+      "unit": "预序、有向关系、起点",
+      "checked": 44544,
+      "agrees": 20928,
+      "agrees_despite_asymmetry": 9792
+    },
+    {
+      "model": "LL3-M85",
+      "theorems": [
+        "LL3M85.needs_existence",
+        "LL3M85.finite_criterion",
+        "LL3M85.missing"
+      ],
+      "finite_domain": "0 至 4 个方面，4 种说明。每张表枚举全部 16 个筛选，允许空行。",
+      "unit": "说明关系表",
+      "checked": 69905,
+      "exchange": 16641,
+      "available": 54241,
+      "essential": 1561,
+      "rows_with_empty": 15664,
+      "vacuous_without_essential": 15080,
+      "complete_valid_despite_some_nonunique": 636
+    },
+    {
+      "model": "LL3-M86",
+      "theorems": [
+        "LL3M86.hinges",
+        "LL3M86.neither",
+        "LL3M86.three_needed",
+        "LL3M86.four_needed"
+      ],
+      "finite_domain": "1 至 4 种条件和 0 至 4 项行动，穷举每一张可能性表。条件域非空。",
+      "unit": "条件与选项表",
+      "checked": 74958,
+      "neither": 55934,
+      "limited_and_every_row_has_choices": {
+        "(2, 4)": 6,
+        "(3, 3)": 6,
+        "(3, 4)": 312,
+        "(4, 3)": 60,
+        "(4, 4)": 6510
+      }
+    },
+    {
+      "model": "LL3-M87",
+      "theorems": [
+        "LL3M87.pointwise",
+        "LL3M87.existence_alone",
+        "LL3M87.finite_count"
+      ],
+      "finite_domain": "共同论域 1 至 4 个对象，固定 0 为本原。直接读法在每对存在、行动谓词上试所有类。计数读法另试所有自映射和类。",
+      "unit": "两种试验的输入组",
+      "checked": 4670,
+      "direct": {
+        "tests": 340,
+        "forall": 16,
+        "missing_despite_own_being": 22
+      },
+      "counting": {
+        "tests": 4330,
+        "premises_sat": 33
+      }
+    },
+    {
+      "model": "LL3-M88",
+      "theorems": [
+        "LL3M88.criterion",
+        "LL3M88.record",
+        "LL3M88.negative_loss"
+      ],
+      "finite_domain": "三件事各取未说、肯定、否定，原话一致，摘录逐项可靠。问题范围遍历全部子集。",
+      "unit": "原话、摘录与范围",
+      "checked": 1000,
+      "silence_safe": 512,
+      "despite_negative_omission": 169
+    },
+    {
+      "model": "LL3-M89",
+      "theorems": [
+        "LL3M89.back",
+        "LL3M89.finite_dates",
+        "LL3M89.exhaustive",
+        "LL3M89.fleeting"
+      ],
+      "finite_domain": "任意 3 时点关系与领受谓词，再遍历线性 4 时点上 3 人的记录和非末起点。有限试验不覆盖无穷反例。",
+      "unit": "关系与记录或名单与起点",
+      "checked": 16384,
+      "backward_cases": 4096,
+      "downward": 1792,
+      "roster_cases": 12288,
+      "retained_and_concurrent": 192,
+      "each_but_not_concurrent": 2160
+    },
+    {
+      "model": "LL3-M90",
+      "theorems": [
+        "LL3M90.fixed",
+        "LL3M90.transfer",
+        "LL3M90.positive_gap",
+        "LL3M90.necessary",
+        "LL3M90.finite_union",
+        "LL3M90.not_shared"
+      ],
+      "finite_domain": "4 种做法上所有内外范围，遍历全部活动。另在 3 种做法上穷举允许表达的内容族、内层集合和一个测试点。",
+      "unit": "范围对或内容族与测试条件",
+      "checked": 6400,
+      "pairs": 256,
+      "fixed_instances": 194,
+      "restricted": 6144,
+      "with_empty_and_union": 1464,
+      "separate_only": 144
+    },
+    {
+      "model": "LL3-M91",
+      "theorems": [
+        "LL3M91.one_grade",
+        "LL3M91.all_rankings",
+        "LL3M91.second",
+        "LL3M91.realised",
+        "LL3M91.ties"
+      ],
+      "finite_domain": "3 份批评，两种指标各 3 级，外在声音遍历全部 13 种完全预序。",
+      "unit": "指标与预序",
+      "checked": 9477,
+      "strict_both": 6489,
+      "strict_one": 2601,
+      "lockstep_profiles": 69,
+      "comparable_profiles": 393,
+      "comparable_not_lockstep": 324
+    },
+    {
+      "model": "LL3-M92",
+      "theorems": [
+        "LL3M92.exclusion",
+        "LL3M92.positive",
+        "LL3M92.negative",
+        "LL3M92.decided",
+        "LL3M92.witnesses",
+        "LL3M92.empty_subclass"
+      ],
+      "finite_domain": "3 位观察者，两项个人条件和公共条件的全部赋值。再遍历 3 位可能的敬重者和目击关系。只模拟可判的经典情形。",
+      "unit": "条件组合、目击关系及广狭类对",
+      "checked": 32960,
+      "narrow_broad_pairs": 64,
+      "profiles": 128,
+      "allowed": 91,
+      "each_separately": 12,
+      "source_cases": 32768,
+      "source_licensed": 13009,
+      "strict_class_empty_broad_nonempty": 7
+    },
+    {
+      "model": "LL3-M93",
+      "theorems": [
+        "LL3M93.entrance",
+        "LL3M93.no_start",
+        "LL3M93.collapse",
+        "LL3M93.relay"
+      ],
+      "finite_domain": "中间者、产物各 1 至 3 种，二者数目之积不超过 6。遍历两张关系表，分别检查每个起点集的有限闭包。",
+      "unit": "两表与起点集",
+      "checked": 50280,
+      "pairs_of_tables": 8484,
+      "never_expands": 4732,
+      "extra_targets": 6592
+    },
+    {
+      "model": "LL3-M94",
+      "theorems": [
+        "LL3M94.seventh",
+        "LL3M94.first_proof",
+        "LL3M94.shorter",
+        "LL3M94.exact_support",
+        "LL3M94.checklist",
+        "LL3M94.unpack",
+        "LL3M94.actual_test",
+        "LL3M94.positive_test",
+        "LL3M94.missed_now"
+      ],
+      "finite_domain": "5 个许可位和 5 个句子位。另取 3 种情形，遍历可想范围、当前点和实例分布。只涵盖可判的情形。",
+      "unit": "许可与句子组合或情形组合",
+      "checked": 1216,
+      "permission_sets": 32,
+      "valid_sets_with_extra_rule": 4,
+      "single_deletion": [
+        {
+          "omitted": "d6",
+          "countermodels": 2
+        },
+        {
+          "omitted": "p6",
+          "countermodels": 1
+        },
+        {
+          "omitted": "step",
+          "countermodels": 1
+        },
+        {
+          "omitted": "d1",
+          "countermodels": 1
+        },
+        {
+          "omitted": "a7",
+          "countermodels": 1
+        }
+      ],
+      "frames_tested": 192,
+      "missed_now_nonempty": 15
+    },
+    {
+      "model": "LL3-M95",
+      "theorems": [
+        "LL3M95.at_pair",
+        "LL3M95.test_all",
+        "LL3M95.stronger",
+        "LL3M95.partial",
+        "LL3M95.two_roles",
+        "LL3M95.only_here"
+      ],
+      "finite_domain": "2 种属性，3 个候选项，遍历全部 4096 对表达表和构成表。全称检验只计可作本质角色的锚点。",
+      "unit": "表对与合格锚点",
+      "checked": 768,
+      "eligible_pairs_under_limit": 945,
+      "all_valid": 432,
+      "lift_only": 75,
+      "limited_only": 243,
+      "globally_injective_tables_with_any_f": 1536
+    },
+    {
+      "model": "LL3-M96",
+      "theorems": [
+        "LL3M96.one_rule",
+        "LL3M96.later",
+        "LL3M96.barrier",
+        "LL3M96.needs_itself",
+        "LL3M96.two_steps"
+      ],
+      "finite_domain": "3 例，1 或 2 条有次序的原则，穷举初始根据、学习材料和可用范围，包括空集。",
+      "unit": "带初始根据的规则表",
+      "checked": 33280,
+      "one_principle": 512,
+      "two_principles": 32768,
+      "nonempty_barriers": 47121,
+      "new_at_second_step": 492
+    },
+    {
+      "model": "LL3-M97",
+      "theorems": [
+        "LL3M97.criterion",
+        "LL3M97.sufficient",
+        "LL3M97.no_restriction",
+        "LL3M97.constrained"
+      ],
+      "finite_domain": "3 个情形，29 个带标号的自反传递关系，遍历当前点、一般范围和含当前点的同感受范围。对照所有保真的判断。",
+      "unit": "关系与三项参数",
+      "checked": 2784,
+      "valid": 2160,
+      "properly_restricted_with_a_real_failure": 180
+    },
+    {
+      "model": "LL3-M98",
+      "theorems": [
+        "LL3M98.every_assignment",
+        "LL3M98.reversed",
+        "LL3M98.criterion",
+        "LL3M98.witness",
+        "LL3M98.dichotomy"
+      ],
+      "finite_domain": "2 位主体，3 种内容，枚举符合相同两张名单的全部配对。另取 3 个例子，各语言有 3 个可能记号，枚举所有肯定问题和答案。",
+      "unit": "两关系或两表示函数",
+      "checked": 4825,
+      "relation_pairs": 4096,
+      "universal": 525,
+      "same_margins_but_not_inside": 612,
+      "records": 729,
+      "strictly_one_way": 180
+    },
+    {
+      "model": "LL3-M99",
+      "theorems": [
+        "LL3M99.affirmative",
+        "LL3M99.stable",
+        "LL3M99.record",
+        "LL3M99.single",
+        "LL3M99.binary",
+        "LL3M99.triple"
+      ],
+      "finite_domain": "5 个候选项，子集为允许范围，真答案在内且未被排除。另遍历 5 个问题的成对真值表。否定按普通二值补集。",
+      "unit": "真答案及排除记录或两真值表",
+      "checked": 2304,
+      "records": 1280,
+      "identifying": 405,
+      "single_suffices": 25,
+      "single_vacuous": 5
+    },
+    {
+      "model": "LL3-M100",
+      "theorems": [
+        "LL3M100.person_to_event",
+        "LL3M100.reflect",
+        "LL3M100.distinct"
+      ],
+      "finite_domain": "2 位合资格主体各有 1 项感情，3 种活动的归属覆盖两人，遍历感情范围以及所有参与表和反思表。",
+      "unit": "归属及活动表或双表",
+      "checked": 99840,
+      "formation": 1536,
+      "formation_forced": 720,
+      "formation_dependent_on_selection": 288,
+      "reflection_tests": 98304
+    },
+    {
+      "model": "LL3-M101",
+      "theorems": [
+        "LL3M101.earlier",
+        "LL3M101.escape",
+        "LL3M101.no_first",
+        "LL3M101.narrower"
+      ],
+      "finite_domain": "3 次活动，任意受检子集和检查关系，时刻标为 0、1、2，允许同时。",
+      "unit": "受检集、关系、时间表",
+      "checked": 110592,
+      "nonempty_screened": 14208,
+      "active_chains": 16512
+    },
+    {
+      "model": "LL3-M102",
+      "theorems": [
+        "LL3M102.singleton",
+        "LL3M102.below",
+        "LL3M102.ordered",
+        "LL3M102.fixed",
+        "LL3M102.invariant",
+        "LL3M102.greatest",
+        "LL3M102.skip",
+        "LL3M102.terminates",
+        "LL3M102.pair"
+      ],
+      "finite_domain": "两个标记的幂集，穷举保包含且不增的两条有序操作和各起点。用可达闭包核对任意长度的前缀。",
+      "unit": "两张函数表及起点",
+      "checked": 324,
+      "operators": 9,
+      "stable_after_one_round": 306,
+      "prefix_never_matters_at_input": 306,
+      "changed": 18,
+      "changed_even_with_idempotent_steps": 4
+    },
+    {
+      "model": "LL3-M103",
+      "theorems": [
+        "LL3M103.first",
+        "LL3M103.record",
+        "LL3M103.back",
+        "LL3M103.keeps",
+        "LL3M103.receives",
+        "LL3M103.guarantee",
+        "LL3M103.indistinguishable",
+        "LL3M103.masked",
+        "LL3M103.transport",
+        "LL3M103.exact_reading",
+        "LL3M103.interruption",
+        "LL3M103.previous",
+        "LL3M103.one_change",
+        "LL3M103.sharp"
+      ],
+      "finite_domain": "1 至 3 位承担者，全部二元关系、0 至 4 次过渡的所有历史。按末位和最终认领的时刻集分组比较。",
+      "unit": "关系及非空承担者列",
+      "checked": 186858,
+      "relations": 530,
+      "complete_reports": 28090,
+      "nonconstant_complete_shifts": 3104,
+      "report_classes": 20175,
+      "ambiguous_classes": 5272,
+      "ends_and_discernible_by_step": {
+        "0": [
+          1570,
+          1570
+        ],
+        "1": [
+          1570,
+          402
+        ],
+        "2": [
+          1570,
+          202
+        ],
+        "3": [
+          1570,
+          202
+        ],
+        "4": [
+          1570,
+          202
+        ]
+      }
+    }
+  ],
+  "limit": "手工另写的有限版规约，以有限枚举核对。未自动提取 Lean 的语义，不能代替定理、无穷域证明或原文解释。各项的计数单位不同。"
+}

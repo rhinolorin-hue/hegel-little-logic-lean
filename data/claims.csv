@@ -1,0 +1,676 @@
+﻿model,title,theorem,roles,links,selection,comment,axioms,combined,combined_line
+LL3-M01,有限道路的失败能否排除所有道路,LL3M01.uniform_scope,D:L35 D:L593,LL3-M01-L0035 LL3-M01-L0593,指定关联,构造性精确条件。必要方向把“未受试”本身临时取作成功谓词。,no axioms,LittleLogic3.lean,31
+LL3-M01,有限道路的失败能否排除所有道路,LL3M01.decidable_scope,D:L593,LL3-M01-L0593,指定关联,对可判定范围，覆盖恰为上述推式保真的条件。,no axioms,LittleLogic3.lean,42
+LL3-M01,有限道路的失败能否排除所有道路,LL3M01.untested_success,D:L35 D:L593,LL3-M01-L0035 LL3-M01-L0593,指定关联,受试类不空，且每个受试者失败。更大范围仍有成功者。,no axioms,LittleLogic3.lean,54
+LL3-M01,有限道路的失败能否排除所有道路,LL3M01.not_every_not_none,D:L35,LL3-M01-L0035,指定关联,限于一条路，它在两个问题上有成有败，因而不能把“不总成功”改成“总不成功”。,no axioms,LittleLogic3.lean,63
+LL3-M02,写在书里的、可按其规则推出的、解释者推出的,LL3M02.invariant,,,未独列关联,每份有限推导都留在任何含起点并对规则封闭的集合内。,no axioms,LittleLogic3.lean,97
+LL3-M02,写在书里的、可按其规则推出的、解释者推出的,LL3M02.attribution,D:L41,LL3-M02-L0041,指定关联,把可推出等同于已表达，精确地要求起点对所取规则封闭。,no axioms,LittleLogic3.lean,106
+LL3-M02,写在书里的、可按其规则推出的、解释者推出的,LL3M02.conservative,D:L41,LL3-M02-L0041,指定关联,可保守地使用新规则，当且仅当每条新规则在原系统中已有局部推导。,no axioms,LittleLogic3.lean,117
+LL3-M02,写在书里的、可按其规则推出的、解释者推出的,LL3M02.distinction,D:L41,LL3-M02-L0041,指定关联,非空前提和可用的旧规则仍不足以保证新增规则保守。,no axioms,LittleLogic3.lean,142
+LL3-M03,没有对立实例与两项等同,LL3M03.exclusion,D:L39,LL3-M03-L0039,指定关联,同时给出两端不能同场以及谓词同延的精确附加条件。,no axioms,LittleLogic3.lean,177
+LL3-M03,没有对立实例与两项等同,LL3M03.one_sided,D:L39,LL3-M03-L0039,指定关联,善有见证时既无双方实例，也不同延。,no axioms,LittleLogic3.lean,189
+LL3-M03,没有对立实例与两项等同,LL3M03.separate_domains,,,未独列关联,两个互不相交而非空的层面允许不同的对举结果。,no axioms,LittleLogic3.lean,205
+LL3-M04,§6 的两句自引与谓词的偷换,LL3M04.forward,D:L125,LL3-M04-L0125,指定关联,对第一方向精确限定需要放宽谓词的位置。,no axioms,LittleLogic3.lean,236
+LL3-M04,§6 的两句自引与谓词的偷换,LL3M04.uniform_forward,D:L125,LL3-M04-L0125,指定关联,若要求放宽对每种可能的 R 都可靠，所需范围条件恰好提升到全部 W。,no axioms,LittleLogic3.lean,241
+LL3-M04,§6 的两句自引与谓词的偷换,LL3M04.replacement,D:L125 RD:L127,LL3-M04-L0125 LL3-M04-L0127,指定关联,不预设哪一边外延较宽。替换后仍有两向恰要求新旧谓词同延。,no axioms,LittleLogic3.lean,247
+LL3-M04,§6 的两句自引与谓词的偷换,LL3M04.strict_extension,RD:L127,LL3-M04-L0127,指定关联,给定严格多出来的定在例，直接提取被扩张方向的失败见证。,no axioms,LittleLogic3.lean,253
+LL3-M04,§6 的两句自引与谓词的偷换,LL3M04.veto,D:L121,LL3-M04-L0121,指定关联,外在尺度的否决方向。没有使用逆命题。,no axioms,LittleLogic3.lean,262
+LL3-M04,§6 的两句自引与谓词的偷换,LL3M04.populated,D:L121 RD:L127,LL3-M04-L0121 LL3-M04-L0127,指定关联,原对句非空成立，扩大后有显式反例。宽条件也不能单独作充分检验。,no axioms,LittleLogic3.lean,270
+LL3-M05,改造范畴时怎样辨认保留了什么,LL3M05.retention,B:L147,LL3-M05-L0147,指定关联,遗忘的合法性恰好刻画不丢失旧规律。,no axioms,LittleLogic3.lean,303
+LL3-M05,改造范畴时怎样辨认保留了什么,LL3M05.expansion,B:L147,LL3-M05-L0147,指定关联,必要方向以“有允许扩充”为测试谓词。充分方向逐个提取扩充。,no axioms,LittleLogic3.lean,308
+LL3-M05,改造范畴时怎样辨认保留了什么,LL3M05.genuine_new_feature,B:L147,LL3-M05-L0147,指定关联,不改变旧语言的规律也可以有新区别。,no axioms,LittleLogic3.lean,324
+LL3-M05,改造范畴时怎样辨认保留了什么,LL3M05.one_way,B:L147,LL3-M05-L0147,指定关联,允许的新情形非空。单方面保存不能排除在旧坐标上增加限制。,no axioms,LittleLogic3.lean,335
+LL3-M06,分科图上的过渡能否逐步落实,LL3M06.forget,,,未独列关联,具体路径必能投影成标签路径。,no axioms,LittleLogic3.lean,372
+LL3-M06,分科图上的过渡能否逐步落实,LL3M06.head_step,,,未独列关联,第一条边必须有一个可接上余下路径的具体见证。,no axioms,LittleLogic3.lean,381
+LL3-M06,分科图上的过渡能否逐步落实,LL3M06.exact_lifting,B:L207,LL3-M06-L0207,指定关联,在每个起点提升所有有限路径与逐步匹配等价。,no axioms,LittleLogic3.lean,388
+LL3-M06,分科图上的过渡能否逐步落实,LL3M06.broken_middle,B:L207,LL3-M06-L0207,指定关联,只在粗分科图中出现的两步。,no axioms,LittleLogic3.lean,421
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.internal,D:L313,LL3-M07-L0313,指定关联,任何主词上的实现，都以各规定的共同可实现性为必要条件。,no axioms,LittleLogic3.lean,456
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.controlling,,,未独列关联,存在能控制其余各项的一项，就能沿用该项的具体见证。,no axioms,LittleLogic3.lean,463
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.obstruction,,,未独列关联,构造性的负面判据。考察那些没有任何公共解的主词。,no axioms,LittleLogic3.lean,470
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.via_em,,,未独列关联,把经典步骤的强度显式写成前提，得到一般判据的必要方向。,no axioms,LittleLogic3.lean,484
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.cost,,,未独列关联,即使两域非空、单次满足性可判，一般的必要方向已能推出排中律。,no axioms,LittleLogic3.lean,497
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.inspect,,,未独列关联,在有限名单上遍历。每步要么通过，要么带回一个可核验的见证。,no axioms,LittleLogic3.lean,522
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.finite_control,,,未独列关联,有可遍历的两份穷尽名单及逐点判定时，逐项到联合的判据可构造地恢复。,no axioms,LittleLogic3.lean,538
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.uniform_test,,,未独列关联,一般的存在判据在此调用排中律。无需给每项同时选出见证。,classical.choice quot.sound propext,LittleLogic3.lean,570
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.fixed_subject,,,未独列关联,固定一个主词时，两项可以联合实现，却没有任何一项能控制另一项。,no axioms,LittleLogic3.lean,580
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.no_joint,D:L313 B:L415,LL3-M07-L0313 LL3-M07-L0415,指定关联,三项没有共同的真值赋值。,no axioms,LittleLogic3.lean,601
+LL3-M07,内部一致、逐项相容和联合相容,LL3M07.every_deletion,D:L313 B:L415,LL3-M07-L0313 LL3-M07-L0415,指定关联,每次恰好删掉一项，两项有解，并可指明一个违反所删项的解。,no axioms,LittleLogic3.lean,607
+LL3-M08,经验之内和经验整体的两次划界,LL3M08.one_index,D:L367,LL3-M08-L0367,指定关联,一套判定同时容纳两组要求的充要条件。,no axioms,LittleLogic3.lean,650
+LL3-M08,经验之内和经验整体的两次划界,LL3M08.collision,D:L367,LL3-M08-L0367,指定关联,有一项经验内的普遍必然要素便不能消去比较层次。,no axioms,LittleLogic3.lean,659
+LL3-M08,经验之内和经验整体的两次划界,LL3M08.two_indices,D:L367,LL3-M08-L0367,指定关联,两个范围的要求分别满足，域外项只是逻辑占位。,no axioms,LittleLogic3.lean,673
+LL3-M09,一个统一条件能选出特定的分类吗,LL3M09.swap_left,,,未独列关联,交换在左端和右端的计算。,no axioms,LittleLogic3.lean,705
+LL3-M09,一个统一条件能选出特定的分类吗,LL3M09.swap_right,,,未独列关联,即使两端重合，第二个计算式也成立。,no axioms,LittleLogic3.lean,709
+LL3-M09,一个统一条件能选出特定的分类吗,LL3M09.swap_fixed,,,未独列关联,其余位置固定。,no axioms,LittleLogic3.lean,717
+LL3-M09,一个统一条件能选出特定的分类吗,LL3M09.twice,,,未独列关联,交换是自逆的，因而也是双射。,no axioms,LittleLogic3.lean,723
+LL3-M09,一个统一条件能选出特定的分类吗,LL3M09.collapse,B:L375 B:L377,LL3-M09-L0375 LL3-M09-L0377,指定关联,交换第二项与任一不同于第一项的项目，迫使第一项和该项目同类。,no axioms,LittleLogic3.lean,736
+LL3-M09,一个统一条件能选出特定的分类吗,LL3M09.discrete,B:L375,LL3-M09-L0375,指定关联,不合并任何不同项目的反身关系只剩相等。,no axioms,LittleLogic3.lean,750
+LL3-M09,一个统一条件能选出特定的分类吗,LL3M09.different_groups,B:L375 B:L377,LL3-M09-L0375 LL3-M09-L0377,指定关联,同属一个单位的三个项目容许两种按指名项作出的不同分组。,no axioms,LittleLogic3.lean,764
+LL3-M10,全部抽去、取出一项、合成一项,LL3M10.order,B:L1587,LL3-M10-L1587,指定关联,在容许一切输入时，两个删减操作的可比较性恰由所留位置的包含给出。,no axioms,LittleLogic3.lean,798
+LL3-M10,全部抽去、取出一项、合成一项,LL3M10.total_loss,D:L387 B:L833,LL3-M10-L0387 LL3-M10-L0833,指定关联,完全抽去时，逐规定的剩余观察不再区别任何输入。,no axioms,LittleLogic3.lean,809
+LL3-M10,全部抽去、取出一项、合成一项,LL3M10.origin_not_reported,B:L833 B:L1587,LL3-M10-L0833 LL3-M10-L1587,指定关联,输入含正项且输出保留它。仅看输出仍无法判断另一处是本来不成立还是被删去。,no axioms,LittleLogic3.lean,813
+LL3-M10,全部抽去、取出一项、合成一项,LL3M10.pick_loses_merge,B:L859,LL3-M10-L0859,指定关联,单取首项会遗漏另一位置，因而不能保证知道合并结果。,no axioms,LittleLogic3.lean,826
+LL3-M10,全部抽去、取出一项、合成一项,LL3M10.merge_loses_pick,B:L859,LL3-M10-L0859,指定关联,合并同样会遗漏首项的辨别。,no axioms,LittleLogic3.lean,835
+LL3-M11,有了不符，责任便已分明吗,LL3M11.mismatch,D:L409,LL3-M11-L0409,指定关联,在同一参照下，不能同时正确。这个否定不指明哪方有错。,no axioms,LittleLogic3.lean,863
+LL3-M11,有了不符，责任便已分明吗,LL3M11.evidence,D:L409,LL3-M11-L0409,指定关联,归错的确切证据条件。,no axioms,LittleLogic3.lean,867
+LL3-M11,有了不符，责任便已分明吗,LL3M11.undecided,D:L409,LL3-M11-L0409,指定关联,同样的不符合可有两套互换的纠错方案，双方都不能被现有证据裁掉。,no axioms,LittleLogic3.lean,871
+LL3-M11,有了不符，责任便已分明吗,LL3M11.restricted,,,未独列关联,若参照只能是两种报告之一，且报告不同，则在每一情形内恰好一方对。,no axioms,LittleLogic3.lean,878
+LL3-M11,有了不符，责任便已分明吗,LL3M11.third,D:L409,LL3-M11-L0409,指定关联,两方相异且两方都有缺陷，与未限范围的前提相容。,no axioms,LittleLogic3.lean,890
+LL3-M12,消除冲突是否只要删去内容,LL3M12.no_lossless_clear,D:L415,LL3-M12-L0415,指定关联,若对同一问题两向都保留，冲突仍在。,no axioms,LittleLogic3.lean,921
+LL3-M12,消除冲突是否只要删去内容,LL3M12.cost,D:L415,LL3-M12-L0415,指定关联,清空动作无冲突，同时消除了问题的所有可用回答。,no axioms,LittleLogic3.lean,925
+LL3-M12,消除冲突是否只要删去内容,LL3M12.equivariance_cost,,,未独列关联,完全对称的输入在等变规则下必得对称的输出。一致性迫使其为空。,no axioms,LittleLogic3.lean,933
+LL3-M12,消除冲突是否只要删去内容,LL3M12.priority,,,未独列关联,打破正反对称可以同时保持有答和一致，但改变了保留要求。,no axioms,LittleLogic3.lean,952
+LL3-M12,消除冲突是否只要删去内容,LL3M12.beyond_four,B:L417,LL3-M12-L0417,指定关联,四个样本都冲突，余项可无冲突。这里没有声称作者以四例作归纳。,no axioms,LittleLogic3.lean,964
+LL3-M13,每项都会改善，是否有一刻全部完成,LL3M13.each_stabilizes,B:L481,LL3-M13-L0481,指定关联,每个要求都最终稳定满足。,no axioms,LittleLogic3.lean,993
+LL3-M13,每项都会改善，是否有一刻全部完成,LL3M13.strict_progress,,,未独列关联,任何时刻都有一项现在没有而下一步正好补上的要求。,no axioms,LittleLogic3.lean,997
+LL3-M13,每项都会改善，是否有一刻全部完成,LL3M13.no_all,B:L481,LL3-M13-L0481,指定关联,因而不存在同时满足一切要求的时刻。,no axioms,LittleLogic3.lean,1002
+LL3-M13,每项都会改善，是否有一刻全部完成,LL3M13.bounded,B:L481,LL3-M13-L0481,指定关联,对有界的一组要求，完成时刻与该界精确对应。,no axioms,LittleLogic3.lean,1008
+LL3-M13,每项都会改善，是否有一刻全部完成,LL3M13.deadline,,,未独列关联,另加良基的剩余尺度便有明确最迟界，允许中间一口气消去多项。,no axioms,LittleLogic3.lean,1012
+LL3-M13,每项都会改善，是否有一刻全部完成,LL3M13.no_rank,B:L481,LL3-M13-L0481,指定关联,不存在在这个反例的每一个未完成点都可作严格递降证明的自然数余量。,no axioms,LittleLogic3.lean,1029
+LL3-M14,删去导言与从未受过影响,LL3M14.remaining,B:L487,LL3-M14-L0487,指定关联,固定正文消去导言以后，历史比较还剩一个没有被消去的条件。,no axioms,LittleLogic3.lean,1059
+LL3-M14,删去导言与从未受过影响,LL3M14.discriminating,,,未独列关联,若空导言的读法辨得所有正文，剩下的条件等价于正文相同。,no axioms,LittleLogic3.lean,1066
+LL3-M14,删去导言与从未受过影响,LL3M14.mediated_difference,B:L487,LL3-M14-L0487,指定关联,开头从不被读取，生成的正文仍可随背景变化。,no axioms,LittleLogic3.lean,1072
+LL3-M14,删去导言与从未受过影响,LL3M14.same_result_different_method,B:L487,LL3-M14-L0487,指定关联,经验结论和处理程序分别存在正文第一、第二坐标。结果同而程序异。,no axioms,LittleLogic3.lean,1080
+LL3-M15,只顺着有条件者追索,LL3M15.stays,D:L505,LL3-M15-L0505,指定关联,不封顶的有限链上保持受限性。,no axioms,LittleLogic3.lean,1110
+LL3-M15,只顺着有条件者追索,LL3M15.barrier,,,未独列关联,存在封闭的隔离范围，恰好刻画从起点无法在有限步到达目标。,no axioms,LittleLogic3.lean,1119
+LL3-M15,只顺着有条件者追索,LL3M15.endless_but_local,D:L505,LL3-M15-L0505,指定关联,序号任意，每点仍能追问，额外目标却不能从链首到达。,no axioms,LittleLogic3.lean,1136
+LL3-M16,信、知道自己相信、知道所信为真,LL3M16.empty_belief,D:L511,LL3-M16-L0511,指定关联,同一义项下，既归入知识又同知识相排斥的信只能无实例。,no axioms,LittleLogic3.lean,1171
+LL3-M16,信、知道自己相信、知道所信为真,LL3M16.flatten,,,未独列关联,两层要求等价于检查所有复合路径的终点。,no axioms,LittleLogic3.lean,1183
+LL3-M16,信、知道自己相信、知道所信为真,LL3M16.bridge,,,未独列关联,必要方向用全部二步可达者作检验命题。无须先假定信念为真。,no axioms,LittleLogic3.lean,1192
+LL3-M16,信、知道自己相信、知道所信为真,LL3M16.wrong_content,,,未独列关联,认知关系自反、信受关系处处有后继。两层认识仍可同内容为假并存。,no axioms,LittleLogic3.lean,1205
+LL3-M17,当下直接呈现与形成有中介,LL3M17.criterion,D:L537,LL3-M17-L0537,指定关联,用最后一段未中断的保存区间刻画当前可用状态。事件不要求唯一。,no axioms,LittleLogic3.lean,1238
+LL3-M17,当下直接呈现与形成有中介,LL3M17.formed,D:L537 RD:L531,LL3-M17-L0537 LL3-M17-L0531,指定关联,当前不训练与历史中必有训练可以并存。,no axioms,LittleLogic3.lean,1265
+LL3-M17,当下直接呈现与形成有中介,LL3M17.retention,D:L537 RD:L531,LL3-M17-L0537 LL3-M17-L0531,指定关联,同一个过去事件，有无保存导致不同的结果。,no axioms,LittleLogic3.lean,1274
+LL3-M17,当下直接呈现与形成有中介,LL3M17.mixed_case,D:L525,LL3-M17-L0525,指定关联,让步到孤立中介完全不足，也未排除直接与中介共同支持真内容。,no axioms,LittleLogic3.lean,1283
+LL3-M18,逻辑的三面与逻辑学的三部,LL3M18.rows,B:L633 RD:L613,LL3-M18-L0633 LL3-M18-L0613,指定关联,章目只管定位。对有实例的分部，保持全部环节强制容许整行。,no axioms,LittleLogic3.lean,1318
+LL3-M18,逻辑的三面与逻辑学的三部,LL3M18.full,B:L611 RD:L613,LL3-M18-L0611 LL3-M18-L0613,指定关联,每部有例时，九种组合都必须允许。,no axioms,LittleLogic3.lean,1328
+LL3-M18,逻辑的三面与逻辑学的三部,LL3M18.no_diagonal,B:L611 RD:L613,LL3-M18-L0611 LL3-M18-L0613,指定关联,有一个例就不能把“只允许的环节”做成以分部为自变量的函数。,no axioms,LittleLogic3.lean,1335
+LL3-M18,逻辑的三面与逻辑学的三部,LL3M18.compatible,B:L633,LL3-M18-L0633,指定关联,分科和全体环节并存的一个非空解释。,no axioms,LittleLogic3.lean,1346
+LL3-M18,逻辑的三面与逻辑学的三部,LL3M18.empty_sample,B:L633,LL3-M18-L0633,指定关联,只要样本全空，任意表都通过保留检验。,no axioms,LittleLogic3.lean,1352
+LL3-M19,保留对立的两端，是否也保留过渡方向,LL3M19.reversal,B:L627,LL3-M19-L0627,指定关联,交换始末对单纯成员问题不可见。,no axioms,LittleLogic3.lean,1380
+LL3-M19,保留对立的两端，是否也保留过渡方向,LL3M19.add_origin,B:L627,LL3-M19-L0627,指定关联,若再保存起点，另一端可以唯一识别，包含自环情形。,no axioms,LittleLogic3.lean,1384
+LL3-M19,保留对立的两端，是否也保留过渡方向,LL3M19.endpoints,,,未独列关联,全部成员查询相同，仅有同向与反向两种可能。,no axioms,LittleLogic3.lean,1394
+LL3-M19,保留对立的两端，是否也保留过渡方向,LL3M19.orientation,B:L621 B:L627,LL3-M19-L0621 LL3-M19-L0627,指定关联,成员记录足以比对方向的精确条件是关系反对称。,no axioms,LittleLogic3.lean,1404
+LL3-M19,保留对立的两端，是否也保留过渡方向,LL3M19.two_way,B:L621,LL3-M19-L0621,指定关联,两个相异规定都能走回对方时，端点保存不足以还原过程。,no axioms,LittleLogic3.lean,1416
+LL3-M20,抽去限制、共有规定和全体规定,LL3M20.strongest,,,未独列关联,在所有原例上成立的每一个规定恰为可以收入共同项的规定。,no axioms,LittleLogic3.lean,1446
+LL3-M20,抽去限制、共有规定和全体规定,LL3M20.closed_core,,,未独列关联,由共同项重新挑例，可以增加例，但再取共同项恰好回到原有诸项。,no axioms,LittleLogic3.lean,1451
+LL3-M20,抽去限制、共有规定和全体规定,LL3M20.collapse,B:L671,LL3-M20-L0671,指定关联,只要有一个实例，两种操作重合与给定语言不能区分任何两例等价。,no axioms,LittleLogic3.lean,1456
+LL3-M20,抽去限制、共有规定和全体规定,LL3M20.any_pair,,,未独列关联,三种规定任取两项，都有一个对象同时具备。,no axioms,LittleLogic3.lean,1471
+LL3-M20,抽去限制、共有规定和全体规定,LL3M20.three_fail,B:L671,LL3-M20-L0671,指定关联,每项都有见证，却无共同规定，又无兼具汇集项的单一例。,no axioms,LittleLogic3.lean,1486
+LL3-M20,抽去限制、共有规定和全体规定,LL3M20.greatest_without_collapse,B:L671,LL3-M20-L0671,指定关联,单一兼备者本身不能保证每例都具备相同规定。,no axioms,LittleLogic3.lean,1497
+LL3-M21,否定一项何时给得出一个他项,LL3M21.coverage,B:L707,LL3-M21-L0707,指定关联,只须一个可判定的参照项，就可由各否定都给出他项，恢复分类的穷尽性。,no axioms,LittleLogic3.lean,1527
+LL3-M21,否定一项何时给得出一个他项,LL3M21.exclusion,B:L707,LL3-M21-L0707,指定关联,从有他项反推原项不成立的精确条件，不先假定规定的相等可判。,no axioms,LittleLogic3.lean,1539
+LL3-M21,否定一项何时给得出一个他项,LL3M21.exact_partition,B:L707,LL3-M21-L0707,指定关联,加上相等可判，即得熟悉的恰分为一项的条件。,no axioms,LittleLogic3.lean,1549
+LL3-M21,否定一项何时给得出一个他项,LL3M21.two_faults,B:L707,LL3-M21-L0707,指定关联,空位与重叠各自打断一个方向。,no axioms,LittleLogic3.lean,1564
+LL3-M21,否定一项何时给得出一个他项,LL3M21.no_uniform,,,未独列关联,完备单值分类中的否定 p 可以由不同对象以不同方式满足。,no axioms,LittleLogic3.lean,1575
+LL3-M22,数目、单位与合计的逆向识别,LL3M22.glue,,,未独列关联,对表示若干个“一”的列表按头尾归纳，直接核对拼接的长度。,no axioms,LittleLogic3.lean,1611
+LL3-M22,数目、单位与合计的逆向识别,LL3M22.extra_group,,,未独列关联,每增加一组，在左侧增加一个单位。,no axioms,LittleLogic3.lean,1619
+LL3-M22,数目、单位与合计的逆向识别,LL3M22.count,D:L771,LL3-M22-L0771,指定关联,先接合再数，与先数每组再合计相同。,no axioms,LittleLogic3.lean,1626
+LL3-M22,数目、单位与合计的逆向识别,LL3M22.product,B:L767 D:L769 D:L771 RD:L777,LL3-M22-L0767 LL3-M22-L0769 LL3-M22-L0771 LL3-M22-L0777,指定关联,等大组给出乘法，对任意有限组列都成立。,no axioms,LittleLogic3.lean,1634
+LL3-M22,数目、单位与合计的逆向识别,LL3M22.recover,RD:L777,LL3-M22-L0777,指定关联,把各个前段的总数保留下来，才能在下述意义下反推等组。,no axioms,LittleLogic3.lean,1646
+LL3-M22,数目、单位与合计的逆向识别,LL3M22.square,D:L769 RD:L779,LL3-M22-L0769 LL3-M22-L0779,指定关联,单位和数目相等是等组情形的进一步限制。,no axioms,LittleLogic3.lean,1677
+LL3-M22,数目、单位与合计的逆向识别,LL3M22.same_total,RD:L777,LL3-M22-L0777,指定关联,两列的组数和合计都相同，只有一列逐步符合单位二。,no axioms,LittleLogic3.lean,1684
+LL3-M22,数目、单位与合计的逆向识别,LL3M22.unique_size,B:L767,LL3-M22-L0767,指定关联,非空组列中的单位可由观察唯一识别。,no axioms,LittleLogic3.lean,1697
+LL3-M22,数目、单位与合计的逆向识别,LL3M22.empty,B:L767,LL3-M22-L0767,指定关联,空组列没有这样的可辨识性。,no axioms,LittleLogic3.lean,1702
+LL3-M23,同一定量的两种呈现能否共用加法,LL3M23.criterion,B:L785,LL3-M23-L0785,指定关联,一边的平移检验已经足够，因为外延量的加法可交换。,no axioms,LittleLogic3.lean,1730
+LL3-M23,同一定量的两种呈现能否共用加法,LL3M23.order_suffices,,,未独列关联,能保序地区分原量足够保证合成结果唯一。,no axioms,LittleLogic3.lean,1743
+LL3-M23,同一定量的两种呈现能否共用加法,LL3M23.additive_iff,B:L785,LL3-M23-L0785,指定关联,若要求直接对读数作普通加法，整条标度就由一单位的读数确定。,no axioms,LittleLogic3.lean,1754
+LL3-M23,同一定量的两种呈现能否共用加法,LL3M23.square_case,B:L785,LL3-M23-L0785,指定关联,平方标度可以辨别合计，但读数不能直接相加。,no axioms,LittleLogic3.lean,1777
+LL3-M23,同一定量的两种呈现能否共用加法,LL3M23.saturation,,,未独列关联,可唯一合成的读数仍可能丢失原量。,no axioms,LittleLogic3.lean,1801
+LL3-M23,同一定量的两种呈现能否共用加法,LL3M23.ambiguous,B:L785,LL3-M23-L0785,指定关联,零和一同读，加一后却不同读。,no axioms,LittleLogic3.lean,1815
+LL3-M24,比、等倍变换与附加的质,LL3M24.swap,,,未独列关联,倍数换位只重排相同的加法。,no axioms,LittleLogic3.lean,1843
+LL3-M24,比、等倍变换与附加的质,LL3M24.associate,,,未独列关联,两次放大可合为一次。,no axioms,LittleLogic3.lean,1857
+LL3-M24,比、等倍变换与附加的质,LL3M24.strict,,,未独列关联,正倍数放大严格保序，用来证明正性和消去。,no axioms,LittleLogic3.lean,1867
+LL3-M24,比、等倍变换与附加的质,LL3M24.trans,,,未独列关联,中间分母非零便能消去，首尾分母在这一引理中还不必为正。,no axioms,LittleLogic3.lean,1879
+LL3-M24,比、等倍变换与附加的质,LL3M24.scale,,,未独列关联,等倍放大不改交叉等式。合法性另须倍数非零。,no axioms,LittleLogic3.lean,1898
+LL3-M24,比、等倍变换与附加的质,LL3M24.valid_scale,,,未独列关联,正整数放大把合法对仍送入合法对。,no axioms,LittleLogic3.lean,1904
+LL3-M24,比、等倍变换与附加的质,LL3M24.common,D:L797,LL3-M24-L0797,指定关联,同比的两个表示总能被正整数倍放大到同一个表示，反之亦然。,no axioms,LittleLogic3.lean,1908
+LL3-M24,比、等倍变换与附加的质,LL3M24.respects,D:L797 B:L801,LL3-M24-L0797 LL3-M24-L0801,指定关联,比值足以决定一个性质，当且仅当该性质不随等倍放大而改变。,no axioms,LittleLogic3.lean,1922
+LL3-M24,比、等倍变换与附加的质,LL3M24.different_magnitudes,D:L797 B:L801,LL3-M24-L0797 LL3-M24-L0801,指定关联,直接读出第一项所得的性质可能依赖于所选表示。,no axioms,LittleLogic3.lean,1934
+LL3-M24,比、等倍变换与附加的质,LL3M24.zero_bridge,,,未独列关联,零比零是伪中项。去掉传递引理的关键条件会得到假命题。,no axioms,LittleLogic3.lean,1942
+LL3-M25,何时可以用唯一临界值表示质的变化,LL3M25.locate,,,未独列关联,给出一个满足点 n 即可在它之前有界地找到界值，不用无界选择。,no axioms,LittleLogic3.lean,1968
+LL3-M25,何时可以用唯一临界值表示质的变化,LL3M25.criterion,B:L807,LL3-M25-L0807,指定关联,单一界值读法的两个条件一个也不能少。,no axioms,LittleLogic3.lean,1985
+LL3-M25,何时可以用唯一临界值表示质的变化,LL3M25.unique,B:L807,LL3-M25-L0807,指定关联,两个声称完整表示同一个性质的界值必然重合。,no axioms,LittleLogic3.lean,1997
+LL3-M25,何时可以用唯一临界值表示质的变化,LL3M25.crossing,RB:L811,LL3-M25-L0811,指定关联,起点不具新质的条件保证真有一次相邻跨越。,no axioms,LittleLogic3.lean,2001
+LL3-M25,何时可以用唯一临界值表示质的变化,LL3M25.return_case,B:L807 RB:L811,LL3-M25-L0807 LL3-M25-L0811,指定关联,头三次读数完全相同，两种联系却只有一种在全域可由界值表示。,no axioms,LittleLogic3.lean,2012
+LL3-M25,何时可以用唯一临界值表示质的变化,LL3M25.degenerate,RB:L811,LL3-M25-L0811,指定关联,空性质无有限界值，处处成立者虽有界值零，却不发生跨越。,no axioms,LittleLogic3.lean,2026
+LL3-M26,在结果中保存前项，须能追溯哪一段,LL3M26.readable,B:L823,LL3-M26-L0823,指定关联,能够在结果中读出 P 恰在汇合的两起点对 P 总是一致时。,no axioms,LittleLogic3.lean,2065
+LL3-M26,在结果中保存前项，须能追溯哪一段,LL3M26.compose,B:L655,LL3-M26-L0655,指定关联,每段保留指定的读法，即可沿整条关系保留它。,no axioms,LittleLogic3.lean,2075
+LL3-M26,在结果中保存前项，须能追溯哪一段,LL3M26.factor,B:L655 B:L823,LL3-M26-L0655 LL3-M26-L0823,指定关联,若所有可达中间点可续行，从保留至终点反推分段保留。,no axioms,LittleLogic3.lean,2083
+LL3-M26,在结果中保存前项，须能追溯哪一段,LL3M26.universal,,,未独列关联,要求反推法对任意第一段与任意标记有效，可构造地推出每个中间点都有后继。,no axioms,LittleLogic3.lean,2099
+LL3-M26,在结果中保存前项，须能追溯哪一段,LL3M26.lost_branch,B:L655 B:L823,LL3-M26-L0655 LL3-M26-L0823,指定关联,两个起点各有完整路径。它们如另在死端汇合，整体检验便会漏报。,no axioms,LittleLogic3.lean,2123
+LL3-M26,在结果中保存前项，须能追溯哪一段,LL3M26.unseen_fork,,,未独列关联,相反，若要求未曾到达的分叉也遵守第二段读法，就会过度限制终点区别。,no axioms,LittleLogic3.lean,2140
+LL3-M27,第三者在什么方面判同,LL3M27.restrict,D:L877,LL3-M27-L0877,指定关联,增加方面可使比较更细。删去方面则保留此前成立的相等。,no axioms,LittleLogic3.lean,2185
+LL3-M27,第三者在什么方面判同,LL3M27.one_more,D:L877,LL3-M27-L0877,指定关联,增加指定方面不细化判同，恰好要求新读数已经由旧判同所决定。,no axioms,LittleLogic3.lean,2190
+LL3-M27,第三者在什么方面判同,LL3M27.all_substitutions,B:L861 RB:L881,LL3-M27-L0861 LL3-M27-L0881,指定关联,若所有谓词均可代换，只需取等于指定对象这个谓词就迫使严格同一。,no axioms,LittleLogic3.lean,2203
+LL3-M27,第三者在什么方面判同,LL3M27.mixed,D:L879,LL3-M27-L0879,指定关联,横向一同、纵向一异的具体一对，并非同一方面上同时相等又不等。,no axioms,LittleLogic3.lean,2216
+LL3-M27,第三者在什么方面判同,LL3M27.both_needed,,,未独列关联,这两项读数在二坐标模型里缺一不可，假定选取某项可以判定。,no axioms,LittleLogic3.lean,2224
+LL3-M27,第三者在什么方面判同,LL3M27.hidden,B:L861 RB:L881,LL3-M27-L0861 LL3-M27-L0881,指定关联,语料中没有的方面，不能靠把已有方面全数用上来补回。,no axioms,LittleLogic3.lean,2243
+LL3-M28,“自己的他者”是否已经规定唯一配对,LL3M28.back,,,未独列关联,从精确两步回返本身可得对方的存在与互相性。,no axioms,LittleLogic3.lean,2272
+LL3-M28,“自己的他者”是否已经规定唯一配对,LL3M28.exact_return,B:L889,LL3-M28-L0889,指定关联,因而两步恰为同一关系，等价于有对方、相互且单值。,no axioms,LittleLogic3.lean,2283
+LL3-M28,“自己的他者”是否已经规定唯一配对,LL3M28.on_roles,B:L889,LL3-M28-L0889,指定关联,弱到只求每条两步路的终点有相同角色，条件随之改变。,no axioms,LittleLogic3.lean,2295
+LL3-M28,“自己的他者”是否已经规定唯一配对,LL3M28.opposed,,,未独列关联,异角色互对，各有对方且无自对。,no axioms,LittleLogic3.lean,2308
+LL3-M28,“自己的他者”是否已经规定唯一配对,LL3M28.role_without_person,B:L889,LL3-M28-L0889,指定关联,两步后角色相同，却可以改变在角色内的具体位置。,no axioms,LittleLogic3.lean,2316
+LL3-M28,“自己的他者”是否已经规定唯一配对,LL3M28.self_allowed,B:L889,LL3-M28-L0889,指定关联,恒等关系证明排除自身是额外条件。,no axioms,LittleLogic3.lean,2330
+LL3-M29,对立端的自立与依赖要在哪种意义上冲突,LL3M29.rectangle,B:L845,LL3-M29-L0845,指定关联,任意重配的强读法正是每一端只需各自有过一次可行配合。,no axioms,LittleLogic3.lean,2363
+LL3-M29,对立端的自立与依赖要在哪种意义上冲突,LL3M29.degeneracy,B:L901,LL3-M29-L0901,指定关联,只需一个方向严格决定，就能精确划出它与无限制重配相容的退化情形。,no axioms,LittleLogic3.lean,2374
+LL3-M29,对立端的自立与依赖要在哪种意义上冲突,LL3M29.diagonal,B:L845,LL3-M29-L0845,指定关联,两端有不同取值而相互确定时，重配确实失效。,no axioms,LittleLogic3.lean,2383
+LL3-M29,对立端的自立与依赖要在哪种意义上冲突,LL3M29.incompatible,B:L901,LL3-M29-L0901,指定关联,直接把自立理解成缺少对方时仍能当那个角色，必与在场要求相冲。,no axioms,LittleLogic3.lean,2391
+LL3-M29,对立端的自立与依赖要在哪种意义上冲突,LL3M29.indexed,B:L901,LL3-M29-L0901,指定关联,承载者可以单独出现，角色却相互要求，并且实际有共同成立的场合。,no axioms,LittleLogic3.lean,2405
+LL3-M30,中介不再显露，能否反推原先直接,LL3M30.concat,,,未独列关联,一条非空路线之后可继续接上另一条非空路线。,no axioms,LittleLogic3.lean,2444
+LL3-M30,中介不再显露，能否反推原先直接,LL3M30.simulate,,,未独列关联,每条边都可改走另一条路线时，整段路线也可以逐项改走。,no axioms,LittleLogic3.lean,2452
+LL3-M30,中介不再显露，能否反推原先直接,LL3M30.flatten,B:L915,LL3-M30-L0915,指定关联,将已达关系当作一步再求通达，不会带来新的可达项。,no axioms,LittleLogic3.lean,2460
+LL3-M30,中介不再显露，能否反推原先直接,LL3M30.was_step,,,未独列关联,不可分成两段的通达只能来自原先的一步。,no axioms,LittleLogic3.lean,2465
+LL3-M30,中介不再显露，能否反推原先直接,LL3M30.exact_reading,B:L915,LL3-M30-L0915,指定关联,用不可分段的条件恢复全部一步的确切范围。,no axioms,LittleLogic3.lean,2472
+LL3-M30,中介不再显露，能否反推原先直接,LL3M30.determined,,,未独列关联,在受限类中，通达相同必定原始边相同。,no axioms,LittleLogic3.lean,2477
+LL3-M30,中介不再显露，能否反推原先直接,LL3M30.shortcut,B:L833 B:L915,LL3-M30-L0833 LL3-M30-L0915,指定关联,原先的两步路线与增添直达边的路线具有完全相同的通达结果。,no axioms,LittleLogic3.lean,2494
+LL3-M30,中介不再显露，能否反推原先直接,LL3M30.loop,,,未独列关联,单点自环在不可分段规则下不能留下任何边。,no axioms,LittleLogic3.lean,2504
+LL3-M31,各有根据与无穷联系,LL3M31.arbitrary_length,RD:L911,LL3-M31-L0911,指定关联,逐项的要求恰好可延长到每一种有限长度。这里不需要同时选择所有根据。,no axioms,LittleLogic3.lean,2535
+LL3-M31,各有根据与无穷联系,LL3M31.no_foundation,RD:L911,LL3-M31-L0911,指定关联,若总能追问，在逐层由已终止者向上生成的类型中找不到一个这样的项。,no axioms,LittleLogic3.lean,2546
+LL3-M31,各有根据与无穷联系,LL3M31.sequence,RB:L923,LL3-M31-L0923,指定关联,给出选取函数才明确写下一条贯穿所有步数的序列。,no axioms,LittleLogic3.lean,2558
+LL3-M31,各有根据与无穷联系,LL3M31.no_revisit,RB:L923,LL3-M31-L0923,指定关联,以正步数定义无回路，它恰好保证对每个起点都绝不重访。,no axioms,LittleLogic3.lean,2564
+LL3-M31,各有根据与无穷联系,LL3M31.two_cycle,RB:L923,LL3-M31-L0923,指定关联,二点互指可无限延长，然而总在两步后回到起点。,no axioms,LittleLogic3.lean,2581
+LL3-M31,各有根据与无穷联系,LL3M31.endless_new,RB:L923,LL3-M31-L0923,指定关联,在自然数上也能给出没有回访的另一种实现。,no axioms,LittleLogic3.lean,2589
+LL3-M32,失去此质与仍是此物,LL3M32.loss,D:L937,LL3-M32-L0937,指定关联,否决方向不需要假设一张充分的清单存在。,no axioms,LittleLogic3.lean,2627
+LL3-M32,失去此质与仍是此物,LL3M32.canonical,,,未独列关联,假如能给出充要清单，清单上的每一项恰是逐项必要者。,no axioms,LittleLogic3.lean,2632
+LL3-M32,失去此质与仍是此物,LL3M32.reconstruct,,,未独列关联,清单的存在同时要求向上封闭和最小的必要组合自身足够。,no axioms,LittleLogic3.lean,2637
+LL3-M32,失去此质与仍是此物,LL3M32.jointly_needed,D:L937,LL3-M32-L0937,指定关联,两种允许的保留方式，合并其损失则不再允许。,no axioms,LittleLogic3.lean,2651
+LL3-M32,失去此质与仍是此物,LL3M32.fail_increase,,,未独列关联,反向的独立性检验。许可最小组合与原有全组合仍不保证向上封闭。,no axioms,LittleLogic3.lean,2669
+LL3-M33,外在改形与保留全部内容,LL3M33.transport,,,未独列关联,不变判断沿正反改形的任何有限组合保持。,no axioms,LittleLogic3.lean,2705
+LL3-M33,外在改形与保留全部内容,LL3M33.sound,B:L983 RB:L985,LL3-M33-L0983 LL3-M33-L0985,指定关联,标记不能在任何纯外在变化中改变，恰等于每个只看标记的判断都保持。,no axioms,LittleLogic3.lean,2713
+LL3-M33,外在改形与保留全部内容,LL3M33.complete,B:L983,LL3-M33-L0983,指定关联,哪些标记能表达全部不变判断？用“连到指定项”这一判断测试必要性。,no axioms,LittleLogic3.lean,2723
+LL3-M33,外在改形与保留全部内容,LL3M33.adequate,RB:L985,LL3-M33-L0985,指定关联,允许改动第二坐标但不得改变第一坐标。第一坐标恰好区分连通类。,no axioms,LittleLogic3.lean,2743
+LL3-M33,外在改形与保留全部内容,LL3M33.two_failures,B:L983 RB:L985,LL3-M33-L0983 LL3-M33-L0985,指定关联,常量标记过粗，逐项原样登记又过细。,no axioms,LittleLogic3.lean,2756
+LL3-M34,能分别充当部分，能否共同构成整体,LL3M34.install,,,未独列关联,在有限位置表上逐位换入目标值，仍保持整体的成立。,no axioms,LittleLogic3.lean,2790
+LL3-M34,能分别充当部分，能否共同构成整体,LL3M34.criterion,B:L989 RB:L1001,LL3-M34-L0989 LL3-M34-L1001,指定关联,整体允许任意按位置重组，等价于每次只动一个位置也总能保持整体。,no axioms,LittleLogic3.lean,2809
+LL3-M34,能分别充当部分，能否共同构成整体,LL3M34.full_lists,RD:L995,LL3-M34-L0995,指定关联,两个合法配置已足以让每一对象都有过充当每种部分的资格。,no axioms,LittleLogic3.lean,2828
+LL3-M34,能分别充当部分，能否共同构成整体,LL3M34.missing_relation,B:L989 RD:L995,LL3-M34-L0989 LL3-M34-L0995,指定关联,仅凭各位置清单，无法区分有限制与完全任意的两种组织。,no axioms,LittleLogic3.lean,2838
+LL3-M34,能分别充当部分，能否共同构成整体,LL3M34.empty_case,RB:L1001,LL3-M34-L1001,指定关联,没有任何位置又没有可行配置时，单换条件不能保证存在整体。,no axioms,LittleLogic3.lean,2847
+LL3-M35,力的表现、逐对辨别与一次可完成的识别,LL3M35.tests,RB:L1003,LL3-M35-L1003,指定关联,逐次刺激均不可分，当且仅当每一棵有限且可按反应改问的树都不可分。,no axioms,LittleLogic3.lean,2880
+LL3-M35,力的表现、逐对辨别与一次可完成的识别,LL3M35.pairwise,RB:L1003 RB:L1005,LL3-M35-L1003 LL3-M35-L1005,指定关联,每两个不相同的候选都可用一个刺激区别。,no axioms,LittleLogic3.lean,2896
+LL3-M35,力的表现、逐对辨别与一次可完成的识别,LL3M35.tail_constant,,,未独列关联,沿连续阴性分支归纳。每一棵树都在某个界以上输出常数。,no axioms,LittleLogic3.lean,2903
+LL3-M35,力的表现、逐对辨别与一次可完成的识别,LL3M35.no_uniform,RB:L1005,LL3-M35-L1005,指定关联,因而不存在一棵在全部自然数上正确的有限树。,no axioms,LittleLogic3.lean,2918
+LL3-M35,力的表现、逐对辨别与一次可完成的识别,LL3M35.bounded,RB:L1005,LL3-M35-L1005,指定关联,有界情形下，逐次排除构成一棵有效的有限树。,no axioms,LittleLogic3.lean,2932
+LL3-M36,每项都显现与同一表现显出全部内容,LL3M36.gather,,,未独列关联,若任两方式可合并，则有限列中逐项有表现的部分能同时显出。,no axioms,LittleLogic3.lean,2968
+LL3-M36,每项都显现与同一表现显出全部内容,LL3M36.must_merge,,,未独列关联,反向无需有限性。单一完备表现自身就可合并任两种方式。,no axioms,LittleLogic3.lean,2982
+LL3-M36,每项都显现与同一表现显出全部内容,LL3M36.criterion,B:L1013 RD:L1017,LL3-M36-L1013 LL3-M36-L1017,指定关联,在给定全部项目的有限列举时，得到充要条件。,no axioms,LittleLogic3.lean,2990
+LL3-M36,每项都显现与同一表现显出全部内容,LL3M36.separate_views,B:L1013 RD:L1017,LL3-M36-L1013 LL3-M36-L1017,指定关联,两种方式各自只有一项，能逐项显尽，却不能同时显尽。,no axioms,LittleLogic3.lean,3000
+LL3-M36,每项都显现与同一表现显出全部内容,LL3M36.finite_not_all,RD:L1017,LL3-M36-L1017,指定关联,每个有限要求可同显，不保证无限总体有一个完备的表现方式。,no axioms,LittleLogic3.lean,3011
+LL3-M36,每项都显现与同一表现显出全部内容,LL3M36.no_view,,,未独列关联,即使没有任何内容项，有无一种表现方式也不能混同。,no axioms,LittleLogic3.lean,3022
+LL3-M37,当“只看内在”本身成了外在考察,LL3M37.inside_test,RB:L1031,LL3-M37-L1031,指定关联,内在一项足以判断是否相合的精确条件。无法相合的意向无需只有一种表现。,no axioms,LittleLogic3.lean,3053
+LL3-M37,当“只看内在”本身成了外在考察,LL3M37.outside_test,RB:L1031,LL3-M37-L1031,指定关联,只据行动一项的对偶条件。,no axioms,LittleLogic3.lean,3063
+LL3-M37,当“只看内在”本身成了外在考察,LL3M37.diagonal,,,未独列关联,若每一意向都确有可能合乎其行动，单看意向的充分性会迫使全域没有偏离。,no axioms,LittleLogic3.lean,3073
+LL3-M37,当“只看内在”本身成了外在考察,LL3M37.asymmetric,RB:L1031,LL3-M37-L1031,指定关联,同一意向既有相符案例又有不符案例，两个方向的可判读性并不等价。,no axioms,LittleLogic3.lean,3080
+LL3-M37,当“只看内在”本身成了外在考察,LL3M37.voices,B:L1023 RB:L1031,LL3-M37-L1023 LL3-M37-L1031,指定关联,批评某种考察的局限，不等于宣告无人能有更充分的考察。,no axioms,LittleLogic3.lean,3089
+LL3-M38,当下成立又可能，还差什么才能读出必然,LL3M38.reflexive,B:L1057 RB:L1063,LL3-M38-L1057 LL3-M38-L1063,指定关联,一切当前真判断都可能，恰要求当前属于准许范围。,no axioms,LittleLogic3.lean,3119
+LL3-M38,当下成立又可能，还差什么才能读出必然,LL3M38.any_rule,B:L1077,LL3-M38-L1077,指定关联,尝试任意仅看两个真值的规则，仍然必须排除其他情形。,no axioms,LittleLogic3.lean,3128
+LL3-M38,当下成立又可能，还差什么才能读出必然,LL3M38.as_and,B:L1077 RB:L1075,LL3-M38-L1077 LL3-M38-L1075,指定关联,不假定当前获准。直接合取恰好给出必然的范围只有当前这一个情形。,no axioms,LittleLogic3.lean,3142
+LL3-M38,当下成立又可能，还差什么才能读出必然,LL3M38.content_tests,B:L1067,LL3-M38-L1067,指定关联,固定候选范围，允许追问其每个子范围。此时所有可能判断相同与内容逐点相同等价。,no axioms,LittleLogic3.lean,3157
+LL3-M38,当下成立又可能，还差什么才能读出必然,LL3M38.two_cases,B:L1077 RB:L1063 RB:L1075,LL3-M38-L1077 LL3-M38-L1063 LL3-M38-L1075,指定关联,当前和可能两项都为真，必然一项仍可不同。,no axioms,LittleLogic3.lean,3171
+LL3-M39,完整的条件圈与不能重复用的材料,LL3M39.ledger,B:L1083 B:L1087,LL3-M39-L1083 LL3-M39-L1087,指定关联,初量的去向是全部成品所用的材料和余量。反向证明构造每一步间的存量。,no axioms,LittleLogic3.lean,3209
+LL3-M39,完整的条件圈与不能重复用的材料,LL3M39.feasible,B:L1083 B:L1085 RB:L1075,LL3-M39-L1083 LL3-M39-L1085 LL3-M39-L1075,指定关联,若只要求存在余量，则材料审计可改为每一类均不短缺。,no axioms,LittleLogic3.lean,3234
+LL3-M39,完整的条件圈与不能重复用的材料,LL3M39.remainder,B:L1087,LL3-M39-L1087,指定关联,相同清单完成后的余量逐类唯一，不要求不同实现有完全相同的过程见证。,no axioms,LittleLogic3.lean,3245
+LL3-M39,完整的条件圈与不能重复用的材料,LL3M39.compete,B:L1071 B:L1083 RB:L1075,LL3-M39-L1071 LL3-M39-L1083 LL3-M39-L1075,指定关联,同一份材料可以分别成就两项中的任一项，却不能连续成就两项。,no axioms,LittleLogic3.lean,3260
+LL3-M39,完整的条件圈与不能重复用的材料,LL3M39.activity_needed,B:L1085 RB:L1075,LL3-M39-L1085 LL3-M39-L1075,指定关联,足量材料不能越过缺失的活动。,no axioms,LittleLogic3.lean,3271
+LL3-M40,可实行的路径与一定会实现,LL3M40.some_path,,,未独列关联,归纳地构造一个达到结果的有限步骤证明。,no axioms,LittleLogic3.lean,3314
+LL3-M40,可实行的路径与一定会实现,LL3M40.inherits,,,未独列关联,在未完成部分沿任何允许步骤，保证都必须延续。,no axioms,LittleLogic3.lean,3323
+LL3-M40,可实行的路径与一定会实现,LL3M40.tail_live,,,未独列关联,从起点已知可推进，走一步后仍要在此后的每一个未完成点有可用步骤。,no axioms,LittleLogic3.lean,3333
+LL3-M40,可实行的路径与一定会实现,LL3M40.criterion,B:L1077 RB:L1075,LL3-M40-L1077 LL3-M40-L1075,指定关联,在所选强语义中，既须没有未完成的死端，也须沿所有未完成分支良基。,no axioms,LittleLogic3.lean,3341
+LL3-M40,可实行的路径与一定会实现,LL3M40.idle,B:L1077 RB:L1075,LL3-M40-L1077 LL3-M40-L1075,指定关联,待办时总有完成的选择，但反复选择拖延不受禁止。,no axioms,LittleLogic3.lean,3363
+LL3-M40,可实行的路径与一定会实现,LL3M40.dead,RB:L1075,LL3-M40-L1075,指定关联,无边系统在未完成点良基，却根本没有办法推进。,no axioms,LittleLogic3.lean,3381
+LL3-M41,把偶性列全，能否重建它们的过渡,LL3M41.records,B:L1101,LL3-M41-L1101,指定关联,全部记录的包含关系恰好检验开端与可达处的一步。,no axioms,LittleLogic3.lean,3417
+LL3-M41,把偶性列全，能否重建它们的过渡,LL3M41.reconstruct,B:L1105,LL3-M41-L1105,指定关联,若记录逐条相同，就能复原可达部分的过渡，且无需事先给出可达集合相等的证明。,no axioms,LittleLogic3.lean,3434
+LL3-M41,把偶性列全，能否重建它们的过渡,LL3M41.same_inventory,B:L1101 B:L1105,LL3-M41-L1101 LL3-M41-L1105,指定关联,样态表在逐项相同的同时可以漏掉两套过程的差别。,no axioms,LittleLogic3.lean,3450
+LL3-M41,把偶性列全，能否重建它们的过渡,LL3M41.invisible,B:L1105,LL3-M41-L1105,指定关联,反过来，每一条记录都相同也容许不可达处的过渡不同。,no axioms,LittleLogic3.lean,3461
+LL3-M42,结果在给定作用中是必要的，能否换背景或倒查唯一原因,LL3M42.blocked,B:L1109,LL3-M42-L1109,指定关联,列出可设想的内外两端还不能保证它们之间有任何实际产出。,no axioms,LittleLogic3.lean,3498
+LL3-M42,结果在给定作用中是必要的，能否换背景或倒查唯一原因,LL3M42.transport,D:L1115,LL3-M42-L1115,指定关联,同一作用换背景时，保留一切必致的结果性质的必要充分条件。,no axioms,LittleLogic3.lean,3505
+LL3-M42,结果在给定作用中是必要的，能否换背景或倒查唯一原因,LL3M42.separation,RB:L1117,LL3-M42-L1117,指定关联,无须事先指定鉴别特征。若能对结果反查唯一来源，可直接取该来源所有可能产出为特征。,no axioms,LittleLogic3.lean,3514
+LL3-M42,结果在给定作用中是必要的，能否换背景或倒查唯一原因,LL3M42.different_setting,D:L1115,LL3-M42-L1115,指定关联,固定过程的必致性与更换背景后的失败能同时出现。,no axioms,LittleLogic3.lean,3541
+LL3-M42,结果在给定作用中是必要的，能否换背景或倒查唯一原因,LL3M42.same_observation,RB:L1117,LL3-M42-L1117,指定关联,原背景里的湿也可来自洒水。这个反例不需要改变背景。,no axioms,LittleLogic3.lean,3550
+LL3-M42,结果在给定作用中是必要的，能否换背景或倒查唯一原因,LL3M42.with_label,RB:L1117,LL3-M42-L1117,指定关联,若观察本身保留可读的来源标记，结论依赖的正是这条识别条件。,no axioms,LittleLogic3.lean,3556
+LL3-M43,直线弯回以后，哪些步骤仍可能通向外部,LL3M43.join,,,未独列关联,两段作用可以在共同端点接续。,no axioms,LittleLogic3.lean,3581
+LL3-M43,直线弯回以后，哪些步骤仍可能通向外部,LL3M43.criterion,B:L1125,LL3-M43-L1125,指定关联,检查可达范围内每条新边的回程，就能判定所有可达点能否回到开端。,no axioms,LittleLogic3.lean,3591
+LL3-M43,直线弯回以后，哪些步骤仍可能通向外部,LL3M43.common_region,,,未独列关联,每个可达点都能回到开端时，可达点之间也都能互达。,no axioms,LittleLogic3.lean,3603
+LL3-M43,直线弯回以后，哪些步骤仍可能通向外部,LL3M43.repeat_pair,B:L1125 RD:L1123 RB:L1131 RB:L1135,LL3-M43-L1125 LL3-M43-L1123 LL3-M43-L1131 LL3-M43-L1135,指定关联,只用两条相向的边便能产生任意多轮的接续。,no axioms,LittleLogic3.lean,3612
+LL3-M43,直线弯回以后，哪些步骤仍可能通向外部,LL3M43.outward,B:L1125 RB:L1131,LL3-M43-L1125 LL3-M43-L1131,指定关联,这一对可以反复交换角色，另有一条边使整个可达范围不能回返。,no axioms,LittleLogic3.lean,3630
+LL3-M44,与他者相接，同时能由自己的规定继续,LL3M44.exactly,B:L1139 RB:L1143,LL3-M44-L1139 LL3-M44-L1143,指定关联,不用选择公理。代表和任一对方作为显式输入给出。,no axioms,LittleLogic3.lean,3665
+LL3-M44,与他者相接，同时能由自己的规定继续,LL3M44.unique_on_image,,,未独列关联,两个候选递推式在所有可实现的值上必须逐点相合。,no axioms,LittleLogic3.lean,3675
+LL3-M44,与他者相接，同时能由自己的规定继续,LL3M44.iterated,B:L1139,LL3-M44-L1139,指定关联,一步相合后，任意长的相互作用在所选规定上都只须知道经过几步。,no axioms,LittleLogic3.lean,3687
+LL3-M44,与他者相接，同时能由自己的规定继续,LL3M44.delayed,B:L1153,LL3-M44-L1153,指定关联,当前换对方不改变可见的下一值，仍会留下两步后可见的差别。,no axioms,LittleLogic3.lean,3701
+LL3-M44,与他者相接，同时能由自己的规定继续,LL3M44.preserved,B:L1153 RB:L1143,LL3-M44-L1153 LL3-M44-L1143,指定关联,对方仍改变具体状态，同时第一格完全按本身的值翻转。,no axioms,LittleLogic3.lean,3715
+LL3-M45,从开端发展与回过来作根据,LL3M45.bounds,B:L1151 RB:L1149,LL3-M45-L1151 LL3-M45-L1149,指定关联,若按伴随读两方向，开端必包含于回读，回读的再展开也不越出结果。,no axioms,LittleLogic3.lean,3743
+LL3-M45,从开端发展与回过来作根据,LL3M45.order,,,未独列关联,两个方向都保留相应次序。,no axioms,LittleLogic3.lean,3748
+LL3-M45,从开端发展与回过来作根据,LL3M45.triangle,,,未独列关联,两侧的三步等式分别在已经展开和已经读回的项上成立。,no axioms,LittleLogic3.lean,3754
+LL3-M45,从开端发展与回过来作根据,LL3M45.reflection,RB:L1149,LL3-M45-L1149,指定关联,若要求对任意开端往返如一，展开还须反映开端之间的次序。,no axioms,LittleLogic3.lean,3764
+LL3-M45,从开端发展与回过来作根据,LL3M45.gained,B:L1151 RB:L1149,LL3-M45-L1151 LL3-M45-L1149,指定关联,相配的两方向可以使开端往返后严格增加，第二次往返才保持不变。,no axioms,LittleLogic3.lean,3777
+LL3-M46,各环节都含全体，逐对相配是否已足够,LL3M46.cycles,B:L1165 RB:L1161,LL3-M46-L1165 LL3-M46-L1161,指定关联,分别读一周的三条恒等式与三端各可进入整体等价。,no axioms,LittleLogic3.lean,3811
+LL3-M46,各环节都含全体，逐对相配是否已足够,LL3M46.one_cycle,B:L1191,LL3-M46-L1191,指定关联,可以只检验一侧的往返，但须另外保证后两端的登记值都能读到。,no axioms,LittleLogic3.lean,3828
+LL3-M46,各环节都含全体，逐对相配是否已足够,LL3M46.determined,RB:L1161,LL3-M46-L1161,指定关联,无论先固定哪一端，若两组都满足整体条件，另两端随即相合。,no axioms,LittleLogic3.lean,3840
+LL3-M46,各环节都含全体，逐对相配是否已足够,LL3M46.inverses,RB:L1189,LL3-M46-L1189,指定关联,从任何一端出发均相合，可给出每一条规则的明确逆操作。,no axioms,LittleLogic3.lean,3858
+LL3-M46,各环节都含全体，逐对相配是否已足够,LL3M46.incompatible,B:L1191 B:L1165 RB:L1189,LL3-M46-L1191 LL3-M46-L1165 LL3-M46-L1189,指定关联,每一对可逆仍可没有任何一致的整体。,no axioms,LittleLogic3.lean,3866
+LL3-M46,各环节都含全体，逐对相配是否已足够,LL3M46.compatible,B:L1191,LL3-M46-L1191,指定关联,三条规则相合可保留端点所用记号的差别。,no axioms,LittleLogic3.lean,3878
+LL3-M47,主词与谓词何以都比对方广,LL3M47.more_content,RB:L1225 RD:L1231,LL3-M47-L1225 LL3-M47-L1231,指定关联,在已有述谓下，主词的规定严格超出单项，恰指有另一项。,no axioms,LittleLogic3.lean,3907
+LL3-M47,主词与谓词何以都比对方广,LL3M47.more_objects,D:L1233,LL3-M47-L1233,指定关联,外延严格超出当前一个对象，检验的是另一个方向。,no axioms,LittleLogic3.lean,3916
+LL3-M47,主词与谓词何以都比对方广,LL3M47.interchange,RB:L1209,LL3-M47-L1209,指定关联,由共有一项到整体可换，行列两方向都要求补齐三角已有的矩形。,no axioms,LittleLogic3.lean,3929
+LL3-M47,主词与谓词何以都比对方广,LL3M47.separable,D:L1233 RB:L1209 RB:L1225 RD:L1231,LL3-M47-L1233 LL3-M47-L1209 LL3-M47-L1225 LL3-M47-L1231,指定关联,三个成立位置中，一处两种广度兼有，一处仅有内涵上的广度，一处仅有外延上的广度。,no axioms,LittleLogic3.lean,3947
+LL3-M48,这所房屋好不好，性状与尺度能否合并,LL3M48.realised,D:L1293 B:L1305 RD:L1301,LL3-M48-L1293 LL3-M48-L1305 LL3-M48-L1301,指定关联,只能在实际相遇的种类与性状上要求一致。没有同时取代表的选择步骤。,no axioms,LittleLogic3.lean,3981
+LL3-M48,这所房屋好不好，性状与尺度能否合并,LL3M48.all_pairs,B:L1305,LL3-M48-L1305,指定关联,所有交叉情形都有实例时，能省略种类才意味着不同尺度对任意性状都相合。,no axioms,LittleLogic3.lean,3995
+LL3-M48,这所房屋好不好，性状与尺度能否合并,LL3M48.collapse,D:L1293 RD:L1301,LL3-M48-L1293 LL3-M48-L1301,指定关联,让同一个值同时充当要求和实况，再加自反性，将取消不合的可能。,no axioms,LittleLogic3.lean,4007
+LL3-M48,这所房屋好不好，性状与尺度能否合并,LL3M48.selective,RB:L1295,LL3-M48-L1295,指定关联,只记录两个恰合的组合，会误以为可以处处省去尺度。,no axioms,LittleLogic3.lean,4026
+LL3-M48,这所房屋好不好，性状与尺度能否合并,LL3M48.crossed,D:L1293 B:L1305 RB:L1295 RD:L1301,LL3-M48-L1293 LL3-M48-L1305 LL3-M48-L1295 LL3-M48-L1301,指定关联,补入交叉组合后，同一性状不足以决定评价。,no axioms,LittleLogic3.lean,4036
+LL3-M49,一个有内容的中项能从哪些规定中选出,LL3M49.witness,B:L1237 D:L1305 RB:L1199,LL3-M49-L1237 LL3-M49-L1305 LL3-M49-L1199,指定关联,给出成功的清单，每个反例必被某一条共同性状排除。,no axioms,LittleLogic3.lean,4072
+LL3-M49,一个有内容的中项能从哪些规定中选出,LL3M49.construct,D:L1305,LL3-M49-L1305,指定关联,逐个排除列出的反例，构造的中项至多用表长那么多性状。表里可有重复或无须排除者。,no axioms,LittleLogic3.lean,4084
+LL3-M49,一个有内容的中项能从哪些规定中选出,LL3M49.criterion,B:L1237 D:L1305 RB:L1301,LL3-M49-L1237 LL3-M49-L1305 LL3-M49-L1301,指定关联,判据允许 S 和 T 不同，所求是两个可靠前提，无须让中项与目标谓项处处等价。,no axioms,LittleLogic3.lean,4101
+LL3-M49,一个有内容的中项能从哪些规定中选出,LL3M49.pointwise,,,未独列关联,第 i 项仅挡下第 i 个反例，逐个排除总可行。,no axioms,LittleLogic3.lean,4117
+LL3-M49,一个有内容的中项能从哪些规定中选出,LL3M49.omission,,,未独列关联,在这族测试上，遗漏任何编号都意味着仍有反例通过。,no axioms,LittleLogic3.lean,4125
+LL3-M49,一个有内容的中项能从哪些规定中选出,LL3M49.two,D:L1305 RB:L1199 RB:L1301,LL3-M49-L1305 LL3-M49-L1199 LL3-M49-L1301,指定关联,两个反例可以一一挡下，一个性状不行。,no axioms,LittleLogic3.lean,4139
+LL3-M49,一个有内容的中项能从哪些规定中选出,LL3M49.infinite,B:L1237 RB:L1199,LL3-M49-L1237 LL3-M49-L1199,指定关联,自然数上有限表必漏项，故逐个能排除仍不够。,no axioms,LittleLogic3.lean,4152
+LL3-M50,排除一个种以后，还能断定什么,LL3M50.drop,RD:L1285 RB:L1383,LL3-M50-L1285 LL3-M50-L1383,指定关联,排除一项后仍有别处可归，只用到了覆盖。,no axioms,LittleLogic3.lean,4191
+LL3-M50,排除一个种以后，还能断定什么,LL3M50.recover,,,未独列关联,有一项可逐个检验，排除规则本身就足以复原覆盖。,no axioms,LittleLogic3.lean,4198
+LL3-M50,排除一个种以后，还能断定什么,LL3M50.backwards,D:L1281 RD:L1285 RB:L1383,LL3-M50-L1281 LL3-M50-L1285 LL3-M50-L1383,指定关联,反向推断表达没有重叠。由两项不可能不同到相等，这里明列种名相等的可判性。,no axioms,LittleLogic3.lean,4206
+LL3-M50,排除一个种以后，还能断定什么,LL3M50.exact_test,B:L1599 RD:L1285 RB:L1383,LL3-M50-L1599 LL3-M50-L1285 LL3-M50-L1383,指定关联,将不越界单独加入，双向检验才完整。,no axioms,LittleLogic3.lean,4218
+LL3-M50,排除一个种以后，还能断定什么,LL3M50.two_labels,D:L1281 RD:L1285,LL3-M50-L1281 LL3-M50-L1285,指定关联,只从排除推断另有所属，会漏掉重叠。,no axioms,LittleLogic3.lean,4234
+LL3-M50,排除一个种以后，还能断定什么,LL3M50.empty_part,B:L1599,LL3-M50-L1599,指定关联,满足分划仍可含空项。,no axioms,LittleLogic3.lean,4241
+LL3-M50,排除一个种以后，还能断定什么,LL3M50.no_labels,B:L1599,LL3-M50-L1599,指定关联,种名一项也没有时检验式没有实例，但非空的属尚未被覆盖。,no axioms,LittleLogic3.lean,4249
+LL3-M51,假言判断何时真的用到了前一项,LL3M51.sound,,,未独列关联,规则链在任何遵守规则的解释下都保真。,no axioms,LittleLogic3.lean,4283
+LL3-M51,假言判断何时真的用到了前一项,LL3M51.generated,,,未独列关联,从基本事实或指定前项可达的结点合在一起，正好给出不额外添加事实的一种允许解释。,no axioms,LittleLogic3.lean,4291
+LL3-M51,假言判断何时真的用到了前一项,LL3M51.criterion,B:L1283 RB:L1383,LL3-M51-L1283 LL3-M51-L1383,指定关联,把这个解释代回所有解释量词，得到完全的二分。,no axioms,LittleLogic3.lean,4301
+LL3-M51,假言判断何时真的用到了前一项,LL3M51.live,B:L1283 RB:L1383,LL3-M51-L1283 LL3-M51-L1383,指定关联,排除后项本已可证这一条支路，所有解释中的条件有效性才迫使有从前项出发的链。,no axioms,LittleLogic3.lean,4311
+LL3-M51,假言判断何时真的用到了前一项,LL3M51.test,B:L1283,LL3-M51-L1283,指定关联,单次为真、普遍有效、存在规则路径三者彼此可分。,no axioms,LittleLogic3.lean,4326
+LL3-M52,换个中项，何时能替相反的结论各找一条路,LL3M52.possible,RB:L1327 RD:L1337,LL3-M52-L1327 LL3-M52-L1337,指定关联,两族相反的大前提可共用同一解释的充要条件。充分方向不需要给出额外的判定程序。,no axioms,LittleLogic3.lean,4359
+LL3-M52,换个中项，何时能替相反的结论各找一条路,LL3M52.force_true,RB:L1327,LL3-M52-L1327,指定关联,若另指定 P 在某一对象上的判断，还可确切刻画哪些位置是自由的。,no axioms,LittleLogic3.lean,4368
+LL3-M52,换个中项，何时能替相反的结论各找一条路,LL3M52.unconstrained,,,未独列关联,两侧中项都没有出现的对象，可以在保持全部规则的同时给出任一评价。,no axioms,LittleLogic3.lean,4378
+LL3-M52,换个中项，何时能替相反的结论各找一条路,LL3M52.missed,RD:L1337,LL3-M52-L1337,指定关联,各自检过的两个大前提在交叉项处不能同时使用。,no axioms,LittleLogic3.lean,4398
+LL3-M52,换个中项，何时能替相反的结论各找一条路,LL3M52.distinct,RD:L1333 RD:L1337,LL3-M52-L1333 LL3-M52-L1337,指定关联,若两个谓项只是不同，可以共同说明同一对象，并在另一个对象上显出差别。,no axioms,LittleLogic3.lean,4409
+LL3-M53,前提要求加倍，究竟在数什么,LL3M53.one,B:L1341,LL3-M53-L1341,指定关联,一轮中每一处都展开，计入全部出现而不去重。,no axioms,LittleLogic3.lean,4447
+LL3-M53,前提要求加倍，究竟在数什么,LL3M53.count,RD:L1343,LL3-M53-L1343,指定关联,同时施行 n 轮，得到把开头的数连续加倍 n 次。,no axioms,LittleLogic3.lean,4456
+LL3-M53,前提要求加倍，究竟在数什么,LL3M53.offered,B:L1341,LL3-M53-L1341,指定关联,一个命题出现在新层中，恰因旧层有一处以它为左或右前提。,no axioms,LittleLogic3.lean,4465
+LL3-M53,前提要求加倍，究竟在数什么,LL3M53.no_return,,,未独列关联,各处的两项不同，而且每走一步都进入严格较高的一层。,no axioms,LittleLogic3.lean,4488
+LL3-M53,前提要求加倍，究竟在数什么,LL3M53.levels,,,未独列关联,每层非空，编号等于层数。,no axioms,LittleLogic3.lean,4496
+LL3-M53,前提要求加倍，究竟在数什么,LL3M53.two_in_each,RD:L1343,LL3-M53-L1343,指定关联,每一新层按命题去重后恰是两项，两项都确实出现。,no axioms,LittleLogic3.lean,4509
+LL3-M53,前提要求加倍，究竟在数什么,LL3M53.fourth,RD:L1343,LL3-M53-L1343,指定关联,十六个前提位置和每层两个不同命题可以同时出现。,no axioms,LittleLogic3.lean,4522
+LL3-M54,三格的位置轮换与有方向的前提,LL3M54.order,D:L1349 D:L1353 RD:L1327,LL3-M54-L1349 LL3-M54-L1353 LL3-M54-L1327,指定关联,两次换位所得依次为原文第二、第三格，第三次回到第一格。,no axioms,LittleLogic3.lean,4549
+LL3-M54,三格的位置轮换与有方向的前提,LL3M54.places,D:L1349 D:L1353 D:L1355 RD:L1359,LL3-M54-L1349 LL3-M54-L1353 LL3-M54-L1355 LL3-M54-L1359,指定关联,每一项都恰有一次居中，并各有一次在左端和右端。,no axioms,LittleLogic3.lean,4557
+LL3-M54,三格的位置轮换与有方向的前提,LL3M54.next_inputs,D:L1349 D:L1353 B:L1347,LL3-M54-L1349 LL3-M54-L1353 LL3-M54-L1347,指定关联,对一般有方向关系，下一格要求的是上一格首尾关系的逆向，另一个前提是复用的。,no axioms,LittleLogic3.lean,4577
+LL3-M54,三格的位置轮换与有方向的前提,LL3M54.step,RD:L1327,LL3-M54-L1327,指定关联,从属读法下，单格推理保真。,no axioms,LittleLogic3.lean,4585
+LL3-M54,三格的位置轮换与有方向的前提,LL3M54.all_inputs,D:L1353,LL3-M54-L1353,指定关联,同一方向的所有前提一起成立，会迫使三个谓词逐点等价。,no axioms,LittleLogic3.lean,4590
+LL3-M54,三格的位置轮换与有方向的前提,LL3M54.not_automatic,D:L1349 B:L1347,LL3-M54-L1349 LL3-M54-L1347,指定关联,见证第一格保真也不能供给下一格所需的逆向前提。,no axioms,LittleLogic3.lean,4609
+LL3-M54,三格的位置轮换与有方向的前提,LL3M54.equality,RD:L1359,LL3-M54-L1359,指定关联,相等解释下反转有独立理由，此处实用了对称和传递。,no axioms,LittleLogic3.lean,4617
+LL3-M55,三格互为前提，怎样才有一棵能收束的证明树,LL3M55.reduce,,,未独列关联,若其中一个前提本身由另两项直接支持，则它的支持中已含所追问的目标。,no axioms,LittleLogic3.lean,4656
+LL3-M55,三格互为前提，怎样才有一棵能收束的证明树,LL3M55.flatten,RB:L1343,LL3-M55-L1343,指定关联,逐步消去嵌套。一棵有限的证成树不会比一轮规则新增更多结论。,no axioms,LittleLogic3.lean,4665
+LL3-M55,三格互为前提，怎样才有一棵能收束的证明树,LL3M55.exact_support,D:L1363,LL3-M55-L1363,指定关联,反向把一步规则逐格落实，第三格给 EB，第二格给 BA。,no axioms,LittleLogic3.lean,4675
+LL3-M55,三格互为前提，怎样才有一棵能收束的证明树,LL3M55.whole,D:L1363,LL3-M55-L1363,指定关联,三项均有证成，当且仅当已有一对不同的外部起点。,no axioms,LittleLogic3.lean,4686
+LL3-M55,三格互为前提，怎样才有一棵能收束的证明树,LL3M55.singleton,RB:L1343,LL3-M55-L1343,指定关联,单独给一项，只能收回原来那一项。,no axioms,LittleLogic3.lean,4703
+LL3-M55,三格互为前提，怎样才有一棵能收束的证明树,LL3M55.circular,D:L1363,LL3-M55-L1363,指定关联,每条联系都被另两条支持，不代表找得到一个有独立起点的证明。,no axioms,LittleLogic3.lean,4714
+LL3-M56,枚举、归纳与类比，哪一步预用了那个个案,LL3M56.local_test,,,未独列关联,若缺少同类代表，用“在受检者中有同类代表”本身就构成不能推广的性质。,no axioms,LittleLogic3.lean,4747
+LL3-M56,枚举、归纳与类比，哪一步预用了那个个案,LL3M56.total_test,D:L1373,LL3-M56-L1373,指定关联,对所有可传递性质的全体推广，恰要每一类都有受检代表。,no axioms,LittleLogic3.lean,4758
+LL3-M56,枚举、归纳与类比，哪一步预用了那个个案,LL3M56.enumeration,D:L1373 RB:L1269 RD:L1375,LL3-M56-L1373 LL3-M56-L1269 LL3-M56-L1375,指定关联,不限制待考性质时，推广到个体就已要求该个体在核定范围内。,no axioms,LittleLogic3.lean,4765
+LL3-M56,枚举、归纳与类比，哪一步预用了那个个案,LL3M56.identity,RB:L1269,LL3-M56-L1269,指定关联,用对象自身作分类，代表条件也退化为同一要求。,no axioms,LittleLogic3.lean,4770
+LL3-M56,枚举、归纳与类比，哪一步预用了那个个案,LL3M56.leave_out,D:L1373 RD:L1375,LL3-M56-L1373 LL3-M56-L1375,指定关联,从样本里剔除目标以后，必须真有另一个同类代表。,no axioms,LittleLogic3.lean,4777
+LL3-M56,枚举、归纳与类比，哪一步预用了那个个案,LL3M56.two_cases,,,未独列关联,两个代表可覆盖两类，却不能代表任意性质。,no axioms,LittleLogic3.lean,4789
+LL3-M56,枚举、归纳与类比，哪一步预用了那个个案,LL3M56.finite,D:L1373,LL3-M56-L1373,指定关联,每张有限自然数表都有未查项，这个结论允许表中重复也允许空表。,no axioms,LittleLogic3.lean,4799
+LL3-M57,略去中间步骤，原来的依赖还能否收回,LL3M57.substitute,,,未独列关联,把一份证明中每个叶子所依赖的假设换成已有证明。,no axioms,LittleLogic3.lean,4838
+LL3-M57,略去中间步骤，原来的依赖还能否收回,LL3M57.inline_rules,,,未独列关联,若每条略写都有完整展开，则由任意假设出发，略写带不来新结论。,no axioms,LittleLogic3.lean,4847
+LL3-M57,略去中间步骤，原来的依赖还能否收回,LL3M57.criterion,B:L1347,LL3-M57-L1347,指定关联,反向用每一条略写自己的前提表作测试，得到充分必要性。,no axioms,LittleLogic3.lean,4858
+LL3-M57,略去中间步骤，原来的依赖还能否收回,LL3M57.binary,,,未独列关联,二前提规则的使用方式。,no axioms,LittleLogic3.lean,4868
+LL3-M57,略去中间步骤，原来的依赖还能否收回,LL3M57.sound_shortcut,B:L1387,LL3-M57-L1387,指定关联,保留三项输入，省去中间步骤的写法有原证明作据。,no axioms,LittleLogic3.lean,4891
+LL3-M57,略去中间步骤，原来的依赖还能否收回,LL3M57.omission,B:L1347,LL3-M57-L1347,指定关联,丢了第三项的规则多出了一个原来不能得到的结论。,no axioms,LittleLogic3.lean,4903
+LL3-M57,略去中间步骤，原来的依赖还能否收回,LL3M57.analyze,,,未独列关联,具体两步规则下，一个有限证明的结论若非起点，就必须有那一条末步规则。,no axioms,LittleLogic3.lean,4917
+LL3-M57,略去中间步骤，原来的依赖还能否收回,LL3M57.erase,B:L1387,LL3-M57-L1387,指定关联,彻底删除中项及两条原规则，只保留三前提的新规则，仍能保留所有其余结论，条件是中项本身不由外部给定。,no axioms,LittleLogic3.lean,4937
+LL3-M57,略去中间步骤，原来的依赖还能否收回,LL3M57.external,B:L1387,LL3-M57-L1387,指定关联,如果另有以中项为起点的证成，删除原规则会丢掉这一种证成。,no axioms,LittleLogic3.lean,4960
+LL3-M58,在理解中、设想为实有、确有实例,LL3M58.bridge,B:L1397 RD:L1401,LL3-M58-L1397 LL3-M58-L1401,指定关联,从可作的设想，必须再给比较理由，才有可想的较大者。,no axioms,LittleLogic3.lean,4996
+LL3-M58,在理解中、设想为实有、确有实例,LL3M58.negative_test,,,未独列关联,按否定的强度刻画这一反证。一般地，反向只能恢复存在较大者的双重否定。,no axioms,LittleLogic3.lean,5003
+LL3-M58,在理解中、设想为实有、确有实例,LL3M58.reductio,RD:L1401,LL3-M58-L1401,指定关联,给极大内容可推出否认实例导致矛盾。没有使用排中律。,no axioms,LittleLogic3.lean,5009
+LL3-M58,在理解中、设想为实有、确有实例,LL3M58.positive,RD:L1401,LL3-M58-L1401,指定关联,若这一个实例断言可去掉双重否定，可进一步肯定它。,no axioms,LittleLogic3.lean,5014
+LL3-M58,在理解中、设想为实有、确有实例,LL3M58.loaded,B:L1397 RB:L1403,LL3-M58-L1397 LL3-M58-L1403,指定关联,若把设想成功直接读成原项已有实例，第一条桥就已使一切可想者的无实例假设导致矛盾。,no axioms,LittleLogic3.lean,5019
+LL3-M58,在理解中、设想为实有、确有实例,LL3M58.same_content,B:L1397 RB:L1403,LL3-M58-L1397 LL3-M58-L1403,指定关联,如果“设想为实有”强制不改比较项，严格增益就导致任一可想项都不能无实例。,no axioms,LittleLogic3.lean,5026
+LL3-M58,在理解中、设想为实有、确有实例,LL3M58.independent,RD:L1401,LL3-M58-L1401,指定关联,只有一条桥梁时均可有极大内容而没有任何实例。,no axioms,LittleLogic3.lean,5039
+LL3-M58,在理解中、设想为实有、确有实例,LL3M58.no_peak,RD:L1401,LL3-M58-L1401,指定关联,两桥都成立也不给出极大项，更不能由此取得任何实例。,no axioms,LittleLogic3.lean,5055
+LL3-M58,在理解中、设想为实有、确有实例,LL3M58.compatible,,,未独列关联,一个两项的相容例。有极大项、有实例又有仅在理解中的项，两桥并未迫使后二者重合。,no axioms,LittleLogic3.lean,5070
+LL3-M59,删节引语里的条件，信已稳固之后,LL3M59.scope,D:L605 B:L63,LL3-M59-L0605 LL3-M59-L0063,指定关联,短引能否换到新范围而不偷换适用者，可以用一个特定的疏忽判定作必要性测试。,no axioms,LittleLogic3.lean,5100
+LL3-M59,删节引语里的条件，信已稳固之后,LL3M59.without_neglect,B:L63,LL3-M59-L0063,指定关联,只要求无疏忽时排除未努力，构造性证明能区分较弱的范围条件。,no axioms,LittleLogic3.lean,5109
+LL3-M59,删节引语里的条件，信已稳固之后,LL3M59.effort,D:L605,LL3-M59-L0605,指定关联,努力与否可判时，由已经坚定且没有疏忽推出确曾努力。,no axioms,LittleLogic3.lean,5119
+LL3-M59,删节引语里的条件，信已稳固之后,LL3M59.lost_condition,B:L63,LL3-M59-L0063,指定关联,限在已经坚定的范围内成立的条件，移到所有处境便可能失败。,no axioms,LittleLogic3.lean,5128
+LL3-M59,删节引语里的条件，信已稳固之后,LL3M59.not_success,D:L605,LL3-M59-L0605,指定关联,给出一个确已努力而并未成功的处境，规范条件和没有疏忽都成立。,no axioms,LittleLogic3.lean,5135
+LL3-M60,无外部输入与前定和谐,LL3M60.runs,B:L1411,LL3-M60-L1411,指定关联,一步保持是任意有限步保持的充要条件，包含在任意相合状态起步的要求。,no axioms,LittleLogic3.lean,5167
+LL3-M60,无外部输入与前定和谐,LL3M60.transfer,,,未独列关联,有共同律便能从相合推到相合。,no axioms,LittleLogic3.lean,5178
+LL3-M60,无外部输入与前定和谐,LL3M60.criterion,B:L1411,LL3-M60-L1411,指定关联,用双方各自给定的代表构造共同律。无须从存在量词中作无穷选择。,no axioms,LittleLogic3.lean,5182
+LL3-M60,无外部输入与前定和谐,LL3M60.determined,,,未独列关联,唯一性只须一方覆盖，而且只须逐项存在代表。,no axioms,LittleLogic3.lean,5196
+LL3-M60,无外部输入与前定和谐,LL3M60.arbitrary,B:L1411 RB:L1409,LL3-M60-L1411 LL3-M60-L1409,指定关联,若所有配对都相合，两侧又各能表示每个值，则可比较的方面没有差别。,no axioms,LittleLogic3.lean,5205
+LL3-M60,无外部输入与前定和谐,LL3M60.opposite,B:L1411 RB:L1409,LL3-M60-L1411 LL3-M60-L1409,指定关联,同步的两侧用相反刻度。依自己的状态翻转与和谐可以并存，任意组合与之有别。,no axioms,LittleLogic3.lean,5217
+LL3-M60,无外部输入与前定和谐,LL3M60.uncovered,,,未独列关联,右方只表出假。左方表出真的两种状态下一步不同，跨侧检验碰不到该分歧。,no axioms,LittleLogic3.lean,5231
+LL3-M61,相对中心能否只靠两侧关系表出,LL3M61.two_test,B:L1427,LL3-M61-L1427,指定关联,同一中项两侧可以独立重组是两关系表达的充要条件，不预定必须采用哪两份表。,no axioms,LittleLogic3.lean,5271
+LL3-M61,相对中心能否只靠两侧关系表出,LL3M61.three_test,RB:L1431,LL3-M61-L1431,指定关联,三对精确表达的一切可能性已经由三份投影决定。,no axioms,LittleLogic3.lean,5284
+LL3-M61,相对中心能否只靠两侧关系表出,LL3M61.parent,B:L1427,LL3-M61-L1427,指定关联,若每个中项至多从属一个上端，就没有换错上端的风险。,no axioms,LittleLogic3.lean,5297
+LL3-M61,相对中心能否只靠两侧关系表出,LL3M61.monotone,RB:L1431,LL3-M61-L1431,指定关联,两对已足时三对仍足。,no axioms,LittleLogic3.lean,5304
+LL3-M61,相对中心能否只靠两侧关系表出,LL3M61.strict,B:L1427,LL3-M61-L1427,指定关联,中项只有一种，上下端各自都能入组，但须同号，所以引入第三对确有增益。,no axioms,LittleLogic3.lean,5313
+LL3-M61,相对中心能否只靠两侧关系表出,LL3M61.each_pair,,,未独列关联,每个方向都可以唯一补出缺的一项。,no axioms,LittleLogic3.lean,5323
+LL3-M61,相对中心能否只靠两侧关系表出,LL3M61.spurious,RB:L1431,LL3-M61-L1431,指定关联,每对都有见证也可能是三份不同的见证，不能据此接受给定三项组。,no axioms,LittleLogic3.lean,5338
+LL3-M62,可再分、能复合与能还原原两端,LL3M62.twice,,,未独列关联,调换次序两次恰好回到原来的两端。,no axioms,LittleLogic3.lean,5370
+LL3-M62,可再分、能复合与能还原原两端,LL3M62.compare,,,未独列关联,即使两次比较都允许把顺序调换，结果仍是同一对。,no axioms,LittleLogic3.lean,5373
+LL3-M62,可再分、能复合与能还原原两端,LL3M62.necessary,RB:L1447,LL3-M62-L1447,指定关联,即便不预设再次合成，能复原也已经排除了不同的无序输入对合到同一产物。,no axioms,LittleLogic3.lean,5390
+LL3-M62,可再分、能复合与能还原原两端,LL3M62.test,,,未独列关联,假设分开后能复合且两端有别，无歧义就是复原的充要条件。,no axioms,LittleLogic3.lean,5396
+LL3-M62,可再分、能复合与能还原原两端,LL3M62.gate,D:L1451 RD:L1455,LL3-M62-L1451 LL3-M62-L1455,指定关联,即使给出分离和复合的操作，是否有许可仍可独立变化。,no axioms,LittleLogic3.lean,5400
+LL3-M62,可再分、能复合与能还原原两端,LL3M62.separate,D:L1451 RD:L1455,LL3-M62-L1451 LL3-M62-L1455,指定关联,手中这道操作能给出一对有差异的项，许可开启时可分，关闭时不可分。,no axioms,LittleLogic3.lean,5411
+LL3-M62,可再分、能复合与能还原原两端,LL3M62.cannot_recover,D:L1451 RB:L1447,LL3-M62-L1451 LL3-M62-L1447,指定关联,这里无论另选哪道操作都不可能从产物复原原来的两端，调换顺序也无济于事。,no axioms,LittleLogic3.lean,5420
+LL3-M62,可再分、能复合与能还原原两端,LL3M62.only_two,,,未独列关联,只有两种记号且要求两端有别时，就算产物没有记录次序也能复原。,no axioms,LittleLogic3.lean,5429
+LL3-M63,目的在终点仍是原来的目的,LL3M63.backward,,,未独列关联,只增加要求时，任一后段通过的结果在此前每段都通过。,no axioms,LittleLogic3.lean,5460
+LL3-M63,目的在终点仍是原来的目的,LL3M63.endpoints,D:L1463 RD:L1495,LL3-M63-L1463 LL3-M63-L1495,指定关联,加上单向收紧条件，端点核对才足以代替全程检查。,no axioms,LittleLogic3.lean,5472
+LL3-M63,目的在终点仍是原来的目的,LL3M63.result,D:L1461 RD:L1495,LL3-M63-L1461 LL3-M63-L1495,指定关联,若全程保持，末段达标的实际产出恰好也是初始达标的实际产出。,no axioms,LittleLogic3.lean,5483
+LL3-M63,目的在终点仍是原来的目的,LL3M63.subranges,,,未独列关联,固定可产出的范围，只须检验其中的所有结果。若只看某一个实际结果集是否非空，条件会更弱。,no axioms,LittleLogic3.lean,5492
+LL3-M63,目的在终点仍是原来的目的,LL3M63.all_ranges,,,未独列关联,如果可产出范围本身可以任取，推回原要求的保证等价于在所有结果上都能推回。,no axioms,LittleLogic3.lean,5504
+LL3-M63,目的在终点仍是原来的目的,LL3M63.interruption,D:L1463 RD:L1495,LL3-M63-L1463 LL3-M63-L1495,指定关联,先放宽又恢复的记录，端点一样却漏掉了中途放宽，且确能交付合格项。,no axioms,LittleLogic3.lean,5518
+LL3-M63,目的在终点仍是原来的目的,LL3M63.no_delivery,D:L1461,LL3-M63-L1461,指定关联,目标自始至终未改，且确有产出，仍可没有一次合格的产出。,no axioms,LittleLogic3.lean,5530
+LL3-M63,目的在终点仍是原来的目的,LL3M63.moved,,,未独列关联,改口后接受假。若只见到真，原来能观察到的结果上却仍判定一致。,no axioms,LittleLogic3.lean,5538
+LL3-M64,取得工具的前提怎样进入下一步,LL3M64.retain,D:L1485,LL3-M64-L1485,指定关联,合法过程仍会被简记接受，风险只在于多接了不该接的第二步。,no axioms,LittleLogic3.lean,5570
+LL3-M64,取得工具的前提怎样进入下一步,LL3M64.outcomes,D:L1487 RD:L1491,LL3-M64-L1487 LL3-M64-L1491,指定关联,固定后续，若简记要对任意取用条件保真，后续结果须在每个同号类内一致。,no axioms,LittleLogic3.lean,5576
+LL3-M64,取得工具的前提怎样进入下一步,LL3M64.authority,D:L1487,LL3-M64-L1487,指定关联,固定取用条件，若简记要容许后续任意检验，则同号搭配须一律同准或同禁。,no axioms,LittleLogic3.lean,5594
+LL3-M64,取得工具的前提怎样进入下一步,LL3M64.tool_only,D:L1477 RD:L1491,LL3-M64-L1477 LL3-M64-L1491,指定关联,若活动对这一后续全无区别，只存工具仍可取回实际的同一搭配。,no axioms,LittleLogic3.lean,5608
+LL3-M64,取得工具的前提怎样进入下一步,LL3M64.crossing,D:L1477 D:L1485 D:L1487,LL3-M64-L1477 LL3-M64-L1485 LL3-M64-L1487,指定关联,每种单项都能出现且两种简记都给出结果，但实无可做的组合。,no axioms,LittleLogic3.lean,5619
+LL3-M65,先看材料再选与先定手段再碰材料,LL3M65.criterion,B:L1477 RB:L1473,LL3-M65-L1477 LL3-M65-L1473,指定关联,按读数选择的准确条件是同读数各情形所许可的方案有公共项。,no axioms,LittleLogic3.lean,5653
+LL3-M65,先看材料再选与先定手段再碰材料,LL3M65.refine_obs,,,未独列关联,读数能作更细区分时，原来所有有解的任务保持有解。,no axioms,LittleLogic3.lean,5662
+LL3-M65,先看材料再选与先定手段再碰材料,LL3M65.report,,,未独列关联,反向只需考察“报出另一种读数”这一个任务。,no axioms,LittleLogic3.lean,5670
+LL3-M65,先看材料再选与先定手段再碰材料,LL3M65.ordering,,,未独列关联,“无一任务变坏”给出的观察顺序正是信息划分的细化顺序。,no axioms,LittleLogic3.lean,5678
+LL3-M65,先看材料再选与先定手段再碰材料,LL3M65.two_materials,B:L1477 B:L1487 RB:L1473,LL3-M65-L1477 LL3-M65-L1487 LL3-M65-L1473,指定关联,每一情形分别能选不保证事先有一个统一方案。,no axioms,LittleLogic3.lean,5688
+LL3-M65,先看材料再选与先定手段再碰材料,LL3M65.weaker,B:L1621,LL3-M65-L1621,指定关联,保证成功同时要求至少有一个结果，于是也有可能成功的菜单。,no axioms,LittleLogic3.lean,5702
+LL3-M65,先看材料再选与先定手段再碰材料,LL3M65.risk,B:L1487 B:L1621,LL3-M65-L1487 LL3-M65-L1621,指定关联,一个选择可能有两个结果，只有一个达标。另一个选择没有结果，空真的全称句不能救它。,no axioms,LittleLogic3.lean,5713
+LL3-M66,“如此以至无穷”有几种要求,LL3M66.prefixes,RD:L1499,LL3-M66-L1499,指定关联,量词必须遍历所有可达终点。一旦如此，即可从一次续接推出任意给定的有限续接。,no axioms,LittleLogic3.lean,5751
+LL3-M66,“如此以至无穷”有几种要求,LL3M66.build,RD:L1499,LL3-M66-L1499,指定关联,指定每一步怎样接时可递归构造一条无穷支，只需保证在可达点选得正确。,no axioms,LittleLogic3.lean,5767
+LL3-M66,“如此以至无穷”有几种要求,LL3M66.tails,,,未独列关联,同一条无穷支的每个位置都允许再走任意指定的有限步。,no axioms,LittleLogic3.lean,5779
+LL3-M66,“如此以至无穷”有几种要求,LL3M66.countdown,,,未独列关联,可用的剩余步数刻画了所有可能长度。,no axioms,LittleLogic3.lean,5793
+LL3-M66,“如此以至无穷”有几种要求,LL3M66.unbounded,RD:L1499,LL3-M66-L1499,指定关联,起点能做出任意长的有限串，第一步却可能已经进了死端。,no axioms,LittleLogic3.lean,5809
+LL3-M66,“如此以至无穷”有几种要求,LL3M66.no_single,RD:L1499,LL3-M66-L1499,指定关联,无穷支一经选定第一步，便会违反该选择给出的步数上界。,no axioms,LittleLogic3.lean,5820
+LL3-M66,“如此以至无穷”有几种要求,LL3M66.a_dead_end,RD:L1499,LL3-M66-L1499,指定关联,有一条无穷支也允许别的有限支走入死端。,no axioms,LittleLogic3.lean,5832
+LL3-M67,只列两端现有的规定，能看见它们的改变吗,LL3M67.enough,,,未独列关联,为合取和析取合并两份窗口大小。用自然数上的比较直接证明，避免引入通用格论引理的额外依赖。,no axioms,LittleLogic3.lean,5885
+LL3-M67,只列两端现有的规定，能看见它们的改变吗,LL3M67.window,B:L1387,LL3-M67-L1387,指定关联,归纳处理全部语法，改动观测范围之外的记录不会改变公式真假。,no axioms,LittleLogic3.lean,5894
+LL3-M67,只列两端现有的规定，能看见它们的改变吗,LL3M67.twins,B:L1469 RB:L429,LL3-M67-L1469 LL3-M67-L0429,指定关联,一个迹从未改变，另一个在窗口后的第一步才改变。原来的内容标志仍然在场。,no axioms,LittleLogic3.lean,5917
+LL3-M67,只列两端现有的规定，能看见它们的改变吗,LL3M67.invisible,B:L1387 B:L1469 RB:L429,LL3-M67-L1387 LL3-M67-L1469 LL3-M67-L0429,指定关联,不存在对不限步数的全部记录都准确的单个公式，包括不含“下一步”的公式。,no axioms,LittleLogic3.lean,5930
+LL3-M67,只列两端现有的规定，能看见它们的改变吗,LL3M67.dated,,,未独列关联,指明第几步时可在原语言中写出精确测试。,no axioms,LittleLogic3.lean,5943
+LL3-M67,只列两端现有的规定，能看见它们的改变吗,LL3M67.bounded,,,未独列关联,给定统一的上限，就有一个公式准确检出这个范围内的改变。,no axioms,LittleLogic3.lean,5958
+LL3-M67,只列两端现有的规定，能看见它们的改变吗,LL3M67.full_test,B:L1469,LL3-M67-L1469,指定关联,把起初两端各执一面的限定也编入测试，使与上面不可表达的命题只差一个上限。,no axioms,LittleLogic3.lean,5978
+LL3-M68,给出外在呈现、保持自身与余下的外形,LL3M68.ahead,B:L1529,LL3-M68-L1529,指定关联,写入覆盖旧写入时，存下参照余项可还原，而且余项不变。,no axioms,LittleLogic3.lean,6006
+LL3-M68,给出外在呈现、保持自身与余下的外形,LL3M68.criterion,B:L1509,LL3-M68-L1509,指定关联,任意改写不变余项且可还原时，两次改写分别还原为同一个呈现。,no axioms,LittleLogic3.lean,6011
+LL3-M68,给出外在呈现、保持自身与余下的外形,LL3M68.whole,B:L1509,LL3-M68-L1509,指定关联,先分后合还原每个呈现。,no axioms,LittleLogic3.lean,6029
+LL3-M68,给出外在呈现、保持自身与余下的外形,LL3M68.pair,B:L1509,LL3-M68-L1509,指定关联,先合后分还原每一对内容和合法余项。,no axioms,LittleLogic3.lean,6035
+LL3-M68,给出外在呈现、保持自身与余下的外形,LL3M68.erasing,B:L1509 B:L1529,LL3-M68-L1509 LL3-M68-L1529,指定关联,换内容会清掉外形的例子。,no axioms,LittleLogic3.lean,6049
+LL3-M68,给出外在呈现、保持自身与余下的外形,LL3M68.separate,B:L1529,LL3-M68-L1529,指定关联,只改内容且完全保留外形，三个要求全成立，内容仍可相同而呈现不同。,no axioms,LittleLogic3.lean,6058
+LL3-M69,对称的统一用语能补回两端的地位吗,LL3M69.criterion,B:L1519 RB:L1531,LL3-M69-L1519 LL3-M69-L1531,指定关联,原记录允许对调，因此只须查对调后的答案。,no axioms,LittleLogic3.lean,6092
+LL3-M69,对称的统一用语能补回两端的地位吗,LL3M69.ties,B:L1525,LL3-M69-L1525,指定关联,可判时，既要排除两向皆可，也要排除不同项目两向皆不可。,no axioms,LittleLogic3.lean,6103
+LL3-M69,对称的统一用语能补回两端的地位吗,LL3M69.neutral,B:L1519 RB:L1531,LL3-M69-L1519 LL3-M69-L1531,指定关联,完全对称的补充判断只在没有两个不同项目时才可能够用。,no axioms,LittleLogic3.lean,6121
+LL3-M69,对称的统一用语能补回两端的地位吗,LL3M69.no_double,,,未独列关联,两种规定可独立出现，包含关系能排除两个不同项目互相统摄。,no axioms,LittleLogic3.lean,6129
+LL3-M69,对称的统一用语能补回两端的地位吗,LL3M69.incomparable,B:L1525,LL3-M69-L1525,指定关联,但相左且互不能包含时，补上这个问句也不够。,no axioms,LittleLogic3.lean,6139
+LL3-M69,对称的统一用语能补回两端的地位吗,LL3M69.chain,RB:L1531,LL3-M69-L1531,指定关联,限定在零项、第一项、两项三档，现可准确辨位。,no axioms,LittleLogic3.lean,6156
+LL3-M69,对称的统一用语能补回两端的地位吗,LL3M69.ranks,,,未独列关联,还可以按自然数给出任意多档，问题不在于项目总数。,no axioms,LittleLogic3.lean,6176
+LL3-M70,同一过程的三种读法，能否合成且只能合成一个,LL3M70.maximum,B:L1541 RB:L1545,LL3-M70-L1541 LL3-M70-L1545,指定关联,有任一解时，逐面共同合法的关系给出最大解。,no axioms,LittleLogic3.lean,6210
+LL3-M70,同一过程的三种读法，能否合成且只能合成一个,LL3M70.enough,,,未独列关联,一步若被某一面单独指定，任何解都不能略去它。,no axioms,LittleLogic3.lean,6225
+LL3-M70,同一过程的三种读法，能否合成且只能合成一个,LL3M70.deletion,,,未独列关联,若三面的读数都各自有替身，删除同一步仍给出解。替身可以随所看侧面改变。,no axioms,LittleLogic3.lean,6235
+LL3-M70,同一过程的三种读法，能否合成且只能合成一个,LL3M70.uniqueness,B:L1541,LL3-M70-L1541,指定关联,有解并能逐面给出唯一性或替身时，不能删步恰等于每步至少有一面指定它。,no axioms,LittleLogic3.lean,6250
+LL3-M70,同一过程的三种读法，能否合成且只能合成一个,LL3M70.tied_ok,,,未独列关联,同值的终点已经能逐面兑现全部自由。,no axioms,LittleLogic3.lean,6270
+LL3-M70,同一过程的三种读法，能否合成且只能合成一个,LL3M70.two_answers,B:L1541,LL3-M70-L1541,指定关联,全自由关系也给出解，并有一个同值关系中没有的步骤。,no axioms,LittleLogic3.lean,6279
+LL3-M70,同一过程的三种读法，能否合成且只能合成一个,LL3M70.conflict,B:L1541 RB:L1545,LL3-M70-L1541 LL3-M70-L1545,指定关联,每个要求都有单独的见证，整体约束无解。,no axioms,LittleLogic3.lean,6290
+LL3-M71,从外在的欠缺到自身的匮乏，能否指出所缺何物,LL3M71.criterion,D:L1549,LL3-M71-L1549,指定关联,用要求本身作清单即可检查，孤立的不在场是否总能说明不完备。,no axioms,LittleLogic3.lean,6321
+LL3-M71,从外在的欠缺到自身的匮乏，能否指出所缺何物,LL3M71.membership,D:L1549,LL3-M71-L1549,指定关联,若内部要求可以判别，这个条件就成为确实要求该项。,no axioms,LittleLogic3.lean,6326
+LL3-M71,从外在的欠缺到自身的匮乏，能否指出所缺何物,LL3M71.inspect,,,未独列关联,有限逐项审查，得到覆盖证据或某项缺失的证据。,no axioms,LittleLogic3.lean,6334
+LL3-M71,从外在的欠缺到自身的匮乏，能否指出所缺何物,LL3M71.finite,,,未独列关联,有逐项可判且恰好列全的要求表，即可把不完备变为带名称的缺项。,no axioms,LittleLogic3.lean,6348
+LL3-M71,从外在的欠缺到自身的匮乏，能否指出所缺何物,LL3M71.infinite,,,未独列关联,无界逐项两分下，从不完备总能指明一项，恰等于消去这类存在命题的双重否定。,no axioms,LittleLogic3.lean,6364
+LL3-M71,从外在的欠缺到自身的匮乏，能否指出所缺何物,LL3M71.contrast,D:L1549,LL3-M71-L1549,指定关联,同一不在场，换了内部要求便不同。缺项不蕴涵外部恰有相应的东西。,no axioms,LittleLogic3.lean,6381
+LL3-M72,已有对应、已知对应与确信能够对应,LL3M72.suffice,,,未独列关联,已知一项或至多只剩此项未确认时，任意候选在此都相同。,no axioms,LittleLogic3.lean,6413
+LL3-M72,已有对应、已知对应与确信能够对应,LL3M72.twice,,,未独列关联,两次交换复原，交换相同项也允许。,no axioms,LittleLogic3.lean,6429
+LL3-M72,已有对应、已知对应与确信能够对应,LL3M72.other,,,未独列关联,同类中交换得到又一保类双射。,no axioms,LittleLogic3.lean,6443
+LL3-M72,已有对应、已知对应与确信能够对应,LL3M72.criterion,B:L1567 B:L1571,LL3-M72-L1567 LL3-M72-L1571,指定关联,所有符合证据的对应都在此相同，恰好要求此项已确认或同类中没有另一未确认项。,no axioms,LittleLogic3.lean,6461
+LL3-M72,已有对应、已知对应与确信能够对应,LL3M72.last_item,B:L1567 B:L1571,LL3-M72-L1567 LL3-M72-L1571,指定关联,对应完整而未能识别。确认一项以后，无需直接确认另一项也已能识别。,no axioms,LittleLogic3.lean,6481
+LL3-M73,都能消除不合，先求真和先实行可以互换吗,LL3M73.second,,,未独列关联,先求真后实行，世界已无须改变。先实行后求真，主观一侧已无须改变。,no axioms,LittleLogic3.lean,6521
+LL3-M73,都能消除不合，先求真和先实行可以互换吗,LL3M73.criterion,B:L1575 B:L1629,LL3-M73-L1575 LL3-M73-L1629,指定关联,有共同结果必须起点即相合。反向只需当前点可行和相合后不再改。,no axioms,LittleLogic3.lean,6526
+LL3-M73,都能消除不合，先求真和先实行可以互换吗,LL3M73.copying,B:L1575 D:L1621 B:L1629,LL3-M73-L1575 LL3-M73-L1621 LL3-M73-L1629,指定关联,简单照录给出两种次序各自可行却互不相同的结果。,no axioms,LittleLogic3.lean,6543
+LL3-M73,都能消除不合，先求真和先实行可以互换吗,LL3M73.keep_moving,B:L1575,LL3-M73-L1575,指定关联,两边相合仍可再改一侧时，起初不合的两条路也可能会合。,no axioms,LittleLogic3.lean,6558
+LL3-M73,都能消除不合，先求真和先实行可以互换吗,LL3M73.limit,D:L1621,LL3-M73-L1621,指定关联,若客观一侧有不可改变而目的不承认的规定，实践一侧不能既可行又可靠。,no axioms,LittleLogic3.lean,6566
+LL3-M74,达到是否要求活动终止,LL3M74.upper,,,未独列关联,所有合格范围中的点都满足要求。,no axioms,LittleLogic3.lean,6599
+LL3-M74,达到是否要求活动终止,LL3M74.largest,,,未独列关联,直接把要求本身当范围，所得仍合格，因此有一个最大范围。,no axioms,LittleLogic3.lean,6609
+LL3-M74,达到是否要求活动终止,LL3M74.criterion,D:L1629,LL3-M74-L1629,指定关联,可以用局部封闭性证明任意继续活动后的性质。,no axioms,LittleLogic3.lean,6619
+LL3-M74,达到是否要求活动终止,LL3M74.half,,,未独列关联,若同一世界只容一个匹配项，先改变目的、仍要求立刻合格，就无从改变。,no axioms,LittleLogic3.lean,6624
+LL3-M74,达到是否要求活动终止,LL3M74.both,D:L1629,LL3-M74-L1629,指定关联,所有同号点构成合格范围，每一步都不同于上一步。,no axioms,LittleLogic3.lean,6635
+LL3-M74,达到是否要求活动终止,LL3M74.joined,D:L1629 RB:L1625,LL3-M74-L1629 LL3-M74-L1625,指定关联,同时换号始终合格，先单换第一端则不合格。,no axioms,LittleLogic3.lean,6644
+LL3-M74,达到是否要求活动终止,LL3M74.breakable,RB:L1625,LL3-M74-L1625,指定关联,保留全部成功路线再容许一次失配，起点仍达标且能变，持续条件却破坏。,no axioms,LittleLogic3.lean,6655
+LL3-M75,略去貌似非本质的部分，所得标志够用吗,LL3M75.identifies,D:L1587 D:L1595,LL3-M75-L1587 LL3-M75-L1595,指定关联,同属且同标志的对象上，目标判定不变是精确识别的充要条件。,no axioms,LittleLogic3.lean,6690
+LL3-M75,略去貌似非本质的部分，所得标志够用吗,LL3M75.sufficient,,,未独列关联,加上标志的代表以后，材料上的任何正确候选都能推广。,no axioms,LittleLogic3.lean,6701
+LL3-M75,略去貌似非本质的部分，所得标志够用吗,LL3M75.double,,,未独列关联,任取一个通过者，用“未见即拒绝”和“未见即承认”改造它，未见值上会给出反例。,no axioms,LittleLogic3.lean,6712
+LL3-M75,略去貌似非本质的部分，所得标志够用吗,LL3M75.criterion,D:L1595 RB:L1605,LL3-M75-L1595 LL3-M75-L1605,指定关联,要排除没有任何候选通过造成的空真。代表可判时两个条件合起来精确刻画保证。,no axioms,LittleLogic3.lean,6725
+LL3-M75,略去貌似非本质的部分，所得标志够用吗,LL3M75.too_coarse,D:L1587 D:L1595 B:L1583 B:L1607,LL3-M75-L1587 LL3-M75-L1595 LL3-M75-L1583 LL3-M75-L1607,指定关联,看全了但保留的标志不够，同一标志下有一正一反。,no axioms,LittleLogic3.lean,6740
+LL3-M75,略去貌似非本质的部分，所得标志够用吗,LL3M75.too_little,D:L1595 B:L1583 RB:L1605,LL3-M75-L1595 LL3-M75-L1583 LL3-M75-L1605,指定关联,标志分得开，材料却没有列全标志。两个候选在未见处相反。,no axioms,LittleLogic3.lean,6749
+LL3-M75,略去貌似非本质的部分，所得标志够用吗,LL3M75.enough_one,,,未独列关联,标志只有一种且目标确实一致时，只查一项便可。,no axioms,LittleLogic3.lean,6758
+LL3-M76,换一个划分方面，原来的类还能整类保留吗,LL3M76.forward,,,未独列关联,在交点处，较大的那个类可把两段归类衔接起来。,no axioms,LittleLogic3.lean,6788
+LL3-M76,换一个划分方面，原来的类还能整类保留吗,LL3M76.region,,,未独列关联,一个 f 类在交点处伸到 g 类的外面，便在该类各处包住相应的 g 类。,no axioms,LittleLogic3.lean,6800
+LL3-M76,换一个划分方面，原来的类还能整类保留吗,LL3M76.criterion,B:L1599 B:L1607,LL3-M76-L1599 LL3-M76-L1607,指定关联,判断一侧是否包含，若否就给出类外的成员，已足够作反向。,no axioms,LittleLogic3.lean,6812
+LL3-M76,换一个划分方面，原来的类还能整类保留吗,LL3M76.cross,B:L1599 B:L1607 RB:L1285,LL3-M76-L1599 LL3-M76-L1607 LL3-M76-L1285,指定关联,三个对象便能暴露交叉，两个坐标各自都给出划分。,no axioms,LittleLogic3.lean,6821
+LL3-M76,换一个划分方面，原来的类还能整类保留吗,LL3M76.alternating,B:L1599 RB:L1285,LL3-M76-L1599 LL3-M76-L1285,指定关联,两个范围局部嵌套的方向相反，因此不存在统一的全局细分方向。,no axioms,LittleLogic3.lean,6832
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.doubles,,,未独列关联,等三角形的倍积相等，分别用于 BL 与 GB、CL 与 HC。,no axioms,LittleLogic3.lean,6874
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.area,D:L1603,LL3-M77-L1603,指定关联,I.47 的面积合并部分。另列所作图形可得、确为分割、两次倍积论证三个环节。,no axioms,LittleLogic3.lean,6879
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.third,,,未独列关联,I.48 的中间结论。先比较两边上正方形的面积，再从面读回边。,no axioms,LittleLogic3.lean,6896
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.converse,D:L1603 RD:L1605,LL3-M77-L1603 LL3-M77-L1605,指定关联,另作辅助三角形，用它的直角推出原三角形的角也直。,no axioms,LittleLogic3.lean,6904
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.recovered,RD:L1605,LL3-M77-L1605,指定关联,反向配合正向可以恢复同三边保直角，但没有推出任意两角相等的判别法。,no axioms,LittleLogic3.lean,6912
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.need_construction,D:L1603,LL3-M77-L1603,指定关联,没有辅助三角形的保证。正向非空，三边仍能认直角。,no axioms,LittleLogic3.lean,6925
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.need_recognition,D:L1603,LL3-M77-L1603,指定关联,两种“长度”的平方同值，能作辅助图而无法由面积约回边。,no axioms,LittleLogic3.lean,6934
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.need_transport,D:L1603,LL3-M77-L1603,指定关联,两个对象同三边，但直角判定不同。,no axioms,LittleLogic3.lean,6942
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.need_forward,D:L1603,LL3-M77-L1603,指定关联,辅助图本身不满足正向等式，因而无法在它上面调用 I.47。,no axioms,LittleLogic3.lean,6950
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.lost_partition,RD:L1605,LL3-M77-L1605,指定关联,即使两边都确有分割，合计相同也不反推这两块各自相同。,no axioms,LittleLogic3.lean,6959
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.grows,,,未独列关联,以半单位记面积时，正方形数值仍随自然数边长严格增加。,no axioms,LittleLogic3.lean,6965
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.table,,,未独列关联,只以三四五和三四六两份数据作表。四个桥梁都成立，且两方向都非全域空真。,no axioms,LittleLogic3.lean,6988
+LL3-M77,勾股命题改作定义后，能从中倒推出什么,LL3M77.two_layouts,RD:L1605,LL3-M77-L1605,指定关联,即使正逆已证、四个倍积关系和分割总量均有，仍可给出配得上和配不上的两张材料表。,no axioms,LittleLogic3.lean,7010
+LL3-M78,长度不可公度，平方却可以,LL3M78.cancel,,,未独列关联,对自然数，两倍相同可约掉倍数。,no axioms,LittleLogic3.lean,7041
+LL3-M78,长度不可公度，平方却可以,LL3M78.different,,,未独列关联,偶数不会等于任一偶数的后继。,no axioms,LittleLogic3.lean,7051
+LL3-M78,长度不可公度，平方却可以,LL3M78.parity,,,未独列关联,对每个自然数都给出一半，并明确是否余一。,no axioms,LittleLogic3.lean,7066
+LL3-M78,长度不可公度，平方却可以,LL3M78.add_left,,,未独列关联,仅由乘法递推和加法恒等式推出一侧的分配律。,no axioms,LittleLogic3.lean,7077
+LL3-M78,长度不可公度，平方却可以,LL3M78.add_right,,,未独列关联,另一侧的分配律同样逐次归纳。,no axioms,LittleLogic3.lean,7085
+LL3-M78,长度不可公度，平方却可以,LL3M78.square_even,,,未独列关联,一偶数的平方是其一半平方的四倍。,no axioms,LittleLogic3.lean,7092
+LL3-M78,长度不可公度，平方却可以,LL3M78.square_odd,,,未独列关联,一奇数的平方为相邻两数之积的四倍再加一，这里交叉项分开书写。,no axioms,LittleLogic3.lean,7098
+LL3-M78,长度不可公度，平方却可以,LL3M78.half,,,未独列关联,平方既是偶数便不能来自奇数。,no axioms,LittleLogic3.lean,7112
+LL3-M78,长度不可公度，平方却可以,LL3M78.shrink,,,未独列关联,两次除以二，得到同一方程的一对新解。,no axioms,LittleLogic3.lean,7120
+LL3-M78,长度不可公度，平方却可以,LL3M78.descent,B:L1609,LL3-M78-L1609,指定关联,分母为正，半数就严格更小，用强归纳排除正分母下的一切解。,no axioms,LittleLogic3.lean,7130
+LL3-M78,长度不可公度，平方却可以,LL3M78.only_zero,B:L1609,LL3-M78-L1609,指定关联,全部自然数解中只剩零对。,no axioms,LittleLogic3.lean,7142
+LL3-M78,长度不可公度，平方却可以,LL3M78.distinguish,B:L1609,LL3-M78-L1609,指定关联,同一个二比一，作为面积的整数比有见证，作为长度的平方整数比没有见证。,no axioms,LittleLogic3.lean,7153
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.apart,,,未独列关联,总有非负的坐标差。,no axioms,LittleLogic3.lean,7184
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.cancel,,,未独列关联,仅由加法重排消去同一加项。,no axioms,LittleLogic3.lean,7192
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.distribute,,,未独列关联,和乘一个数等于两项各乘所得之和。,no axioms,LittleLogic3.lean,7201
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.swap,,,未独列关联,在自然数的递推定义中导出乘法交换。,no axioms,LittleLogic3.lean,7209
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.scaling,,,未独列关联,两倍和四倍均保持加法。,no axioms,LittleLogic3.lean,7219
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.expand,,,未独列关联,展开一项为另外一项加上间隔时的平方关系。,no axioms,LittleLogic3.lean,7229
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.square,,,未独列关联,不论横坐标在焦点的哪一边，同一个公式消去绝对差。,no axioms,LittleLogic3.lean,7244
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.equation,RB:L1605,LL3-M79-L1605,指定关联,非负横坐标处严格给出两个方向。回读时构造的公共距离就是 a+x。,no axioms,LittleLogic3.lean,7252
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.direction,RB:L1605,LL3-M79-L1605,指定关联,焦点与准线分开时，严格负的横坐标不可能等距。,no axioms,LittleLogic3.lean,7262
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.sign,RB:L1605,LL3-M79-L1605,指定关联,若忽略轴向，两点在以绝对值写的方程上相同，等距判定却不同。,no axioms,LittleLogic3.lean,7279
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.degenerate,RB:L1605,LL3-M79-L1605,指定关联,退化时一整条横轴都等距，方向排除不再成立。,no axioms,LittleLogic3.lean,7283
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.zero,,,未独列关联,自然数平方仅在原数为零时为零。,no axioms,LittleLogic3.lean,7290
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.east_zero,,,未独列关联,当焦点到原点的距离为零时，右支只余横轴。,no axioms,LittleLogic3.lean,7296
+LL3-M79,曲线的代数定义在哪些条件下也是几何定理,LL3M79.west_exact,RB:L1605,LL3-M79-L1605,指定关联,横坐标非正的分支也给出等价式，包括在原点、参数为零、两者同时为零。,no axioms,LittleLogic3.lean,7305
+LL3-M80,从一个所见与从一条普遍规定，何时得到同一对照,LL3M80.by_case,B:L1645,LL3-M80-L1645,指定关联,从范围相合恢复标志实际在场，以及全体所含规定的继承。,no axioms,LittleLogic3.lean,7347
+LL3-M80,从一个所见与从一条普遍规定，何时得到同一对照,LL3M80.by_mark,B:L1645,LL3-M80-L1645,指定关联,从规定相合同样可以恢复这两项条件。,no axioms,LittleLogic3.lean,7355
+LL3-M80,从一个所见与从一条普遍规定，何时得到同一对照,LL3M80.two_sides,,,未独列关联,两种范围上的检验在这套往返读法中相互蕴涵。,no axioms,LittleLogic3.lean,7363
+LL3-M80,从一个所见与从一条普遍规定，何时得到同一对照,LL3M80.strongest,B:L1645,LL3-M80-L1645,指定关联,每项都存在合适的单个标志，恰须所具规定中存在能推出其余的一个。,no axioms,LittleLogic3.lean,7367
+LL3-M80,从一个所见与从一条普遍规定，何时得到同一对照,LL3M80.others,,,未独列关联,每项都有另一个、第三个不同的标志，分别提供例子与反例。,no axioms,LittleLogic3.lean,7388
+LL3-M80,从一个所见与从一条普遍规定，何时得到同一对照,LL3M80.triangle,B:L1645,LL3-M80-L1645,指定关联,逐项有见证还远远不够。假定取得共同开端，即可找到另一事例推翻它。,no axioms,LittleLogic3.lean,7395
+LL3-M80,从一个所见与从一条普遍规定，何时得到同一对照,LL3M80.layers,,,未独列关联,每级具有不高于本级的规定时，本级编号自身就足以推出各项。,no axioms,LittleLogic3.lean,7408
+LL3-M81,原已包含、可以说出、已经明示,LL3M81.agrees,,,未独列关联,逐项相同的读数保证任何旧表达式都同答。,no axioms,LittleLogic3.lean,7451
+LL3-M81,原已包含、可以说出、已经明示,LL3M81.necessary,,,未独列关联,可表达者必内含。,no axioms,LittleLogic3.lean,7461
+LL3-M81,原已包含、可以说出、已经明示,LL3M81.row_ok,,,未独列关联,给代表的每个受查位置写一个取值要求。逐项满足恰好通过这一行。,no axioms,LittleLogic3.lean,7472
+LL3-M81,原已包含、可以说出、已经明示,LL3M81.build_ok,,,未独列关联,取所有正例代表的行式的析取，准确接受与某个正例逐项相同的对象。,no axioms,LittleLogic3.lean,7488
+LL3-M81,原已包含、可以说出、已经明示,LL3M81.finite,RB:L1651,LL3-M81-L1651,指定关联,只需列全读数组合的代表，对象总体本身可以无限。,no axioms,LittleLogic3.lean,7514
+LL3-M81,原已包含、可以说出、已经明示,LL3M81.novel,RB:L1651,LL3-M81-L1651,指定关联,相异这一判定可用两项合成，没有一个既有的单项正名。,no axioms,LittleLogic3.lean,7531
+LL3-M81,原已包含、可以说出、已经明示,LL3M81.bounded,,,未独列关联,每个有限式用到的位置都低于一个可直接从式子算出的界。,no axioms,LittleLogic3.lean,7560
+LL3-M81,原已包含、可以说出、已经明示,LL3M81.not_finite,RB:L1651,LL3-M81-L1651,指定关联,读数无界时，全部读数确已确定一项区别，仍可能没有任何有限式。,no axioms,LittleLogic3.lean,7574
+LL3-M82,两端作为环节保留时，哪些区别还有读法,LL3M82.reflects,,,未独列关联,取左侧某一等价类自身为判断。若总能延伸，右侧的同类不能牵合左侧不同的类。,no axioms,LittleLogic3.lean,7614
+LL3-M82,两端作为环节保留时，哪些区别还有读法,LL3M82.stable,,,未独列关联,只让有左侧正例相联的那些右侧等价类通过。这个新判断在右侧稳定。,no axioms,LittleLogic3.lean,7624
+LL3-M82,两端作为环节保留时，哪些区别还有读法,LL3M82.bridge,,,未独列关联,相合的对应保证这种延伸恰好保留左侧的原判断。,no axioms,LittleLogic3.lean,7634
+LL3-M82,两端作为环节保留时，哪些区别还有读法,LL3M82.criterion,B:L1663 RB:L1659,LL3-M82-L1663 LL3-M82-L1659,指定关联,逐边分别保留全部合法判断，恰好刻画两个等价层次上对应的相合性。,no axioms,LittleLogic3.lean,7644
+LL3-M82,两端作为环节保留时，哪些区别还有读法,LL3M82.closure,,,未独列关联,还可以认出全部被迫的跨边同判，并非只有原来逐条写下的 R。,no axioms,LittleLogic3.lean,7657
+LL3-M82,两端作为环节保留时，哪些区别还有读法,LL3M82.arbitrary,B:L1663,LL3-M82-L1663,指定关联,若把分别延伸加强到任取两份判断都相合，任何实际对应都会被排除。,no axioms,LittleLogic3.lean,7671
+LL3-M82,两端作为环节保留时，哪些区别还有读法,LL3M82.collapse,B:L1663 RB:L1659,LL3-M82-L1663 LL3-M82-L1659,指定关联,右侧一个位置对应左侧两个位置，能保留哪一侧取决于准许忽略哪些差别。,no axioms,LittleLogic3.lean,7684
+LL3-M83,方法是否由内容决定，要准许哪些转换,LL3M83.identity_only,B:L1667,LL3-M83-L1667,指定关联,取一个点的类型作代表。无结构时，所有映射下都相容只准原样返回。,no axioms,LittleLogic3.lean,7716
+LL3-M83,方法是否由内容决定，要准许哪些转换,LL3M83.number,,,未独列关联,从编号到任意后继轨迹的映射保结构。故在零处选出的编号控制所有起点。,no axioms,LittleLogic3.lean,7742
+LL3-M83,方法是否由内容决定，要准许哪些转换,LL3M83.general,,,未独列关联,固定步数可以通过一切保后继的映射。,no axioms,LittleLogic3.lean,7749
+LL3-M83,方法是否由内容决定，要准许哪些转换,LL3M83.criterion,B:L1667,LL3-M83-L1667,指定关联,全相容当且仅当有一次数适用于一切类型和内部规则。,no axioms,LittleLogic3.lean,7757
+LL3-M83,方法是否由内容决定，要准许哪些转换,LL3M83.unique,,,未独列关联,读回编号，证明给定方法的统一次数是唯一的。,no axioms,LittleLogic3.lean,7761
+LL3-M83,方法是否由内容决定，要准许哪些转换,LL3M83.injective_maps,,,未独列关联,走两步回到起点这个条件可由保结构的单射正反检验。,no axioms,LittleLogic3.lean,7771
+LL3-M83,方法是否由内容决定，要准许哪些转换,LL3M83.obstruction,B:L1667,LL3-M83-L1667,指定关联,自然数上取一步，在两点交换上守原处，不能以任何统一次数表示。,no axioms,LittleLogic3.lean,7785
+LL3-M83,方法是否由内容决定，要准许哪些转换,LL3M83.not_unique,B:L1667,LL3-M83-L1667,指定关联,全相容只约束选择的形式，零步与一步仍是不同的合格方法。,no axioms,LittleLogic3.lean,7795
+LL3-M84,直观着的理念与被直观的理念,LL3M84.middle,RD:L1671,LL3-M84-L1671,指定关联,若后继断定限为一个已定的 N，可能碰巧为真。对所有 N 都保真才能反取 A 为必要条件。,no axioms,LittleLogic3.lean,7821
+LL3-M84,直观着的理念与被直观的理念,LL3M84.two_terms,RD:L1671,LL3-M84-L1671,指定关联,保持考察范围非空且 P 成立，若换掉中项，结论可失败。,no axioms,LittleLogic3.lean,7827
+LL3-M84,直观着的理念与被直观的理念,LL3M84.criterion,RD:L1671,LL3-M84-L1671,指定关联,对端的每一等价类本身可用作测试。整个证明只用自反和传递两条要求。,no axioms,LittleLogic3.lean,7845
+LL3-M84,直观着的理念与被直观的理念,LL3M84.exact_names,RD:L1671,LL3-M84-L1671,指定关联,对端都能精确指名时，指定位置的每一关系必须可反向。,no axioms,LittleLogic3.lean,7861
+LL3-M84,直观着的理念与被直观的理念,LL3M84.populated,,,未独列关联,可保持直观者存在和后一前提有真实例。将直观的活动放在另一个位置仍会失去结论。,no axioms,LittleLogic3.lean,7873
+LL3-M84,直观着的理念与被直观的理念,LL3M84.two_points,RD:L1671,LL3-M84-L1671,指定关联,若不限制对端，两点的一条有向边也足以分开两种角色。,no axioms,LittleLogic3.lean,7883
+LL3-M84,直观着的理念与被直观的理念,LL3M84.ring_test,,,未独列关联,每点都被看、都在看，仍不能保证在能指名的条件下角色相同。,no axioms,LittleLogic3.lean,7900
+LL3-M85,全部在此与唯独在此,LL3M85.needs_existence,B:L1153,LL3-M85-L1153,指定关联,“只用这些”若没有可用性，容许根本没有说明。,no axioms,LittleLogic3.lean,7936
+LL3-M85,全部在此与唯独在此,LL3M85.needed_sufficient,,,未独列关联,每一种用得上的说明都至少在某一方面必不可少时，任何覆盖都必须包括它。,no axioms,LittleLogic3.lean,7945
+LL3-M85,全部在此与唯独在此,LL3M85.bypass,,,未独列关联,一旦每方面都能绕开某种可用说明，拿“不是它”作筛选即可驳回随意替换。,no axioms,LittleLogic3.lean,7952
+LL3-M85,全部在此与唯独在此,LL3M85.inspect,,,未独列关联,有限表上的构造性二分。每格必须给出判断，空表也包括在内。,no axioms,LittleLogic3.lean,7957
+LL3-M85,全部在此与唯独在此,LL3M85.one_row,,,未独列关联,在固定方面，搜索一个替代说明。若没有，就得到排除所有别项的证明。,no axioms,LittleLogic3.lean,7972
+LL3-M85,全部在此与唯独在此,LL3M85.finite_criterion,B:L1153,LL3-M85-L1153,指定关联,若两张表均可列全并判定，任意换读的充要条件正是每种可用说明都被某个方面单独需要。,no axioms,LittleLogic3.lean,7986
+LL3-M85,全部在此与唯独在此,LL3M85.two_rows,B:L1153,LL3-M85-L1153,指定关联,同一方面可以有替代说明。只接受甲已能覆盖两方面，乙却也是可用说明。,no axioms,LittleLogic3.lean,8002
+LL3-M85,全部在此与唯独在此,LL3M85.three_rows,,,未独列关联,增加单独要求乙的方面后，仍有一行容纳两种说明，任意覆盖已经排他。,no axioms,LittleLogic3.lean,8012
+LL3-M85,全部在此与唯独在此,LL3M85.missing,B:L1153,LL3-M85-L1153,指定关联,若拒绝预设每方面都有说明，一项空缺就能使形式上的任意替换为真。,no axioms,LittleLogic3.lean,8022
+LL3-M86,受条件限制，是否就没有任何余地,LL3M86.excluded,,,未独列关联,有一个实在条件时，所有可行项均受制约排除处处可行的一项。,no axioms,LittleLogic3.lean,8056
+LL3-M86,受条件限制，是否就没有任何余地,LL3M86.hinges,B:L57,LL3-M86-L0057,指定关联,已有制约时，两难穷尽其余可能恰好需要同行互斥。这里不需要可判性。,no axioms,LittleLogic3.lean,8062
+LL3-M86,受条件限制，是否就没有任何余地,LL3M86.functionality,,,未独列关联,若行动同异可辨，排除选项也就给出同一条件下的至多唯一性。,no axioms,LittleLogic3.lean,8073
+LL3-M86,受条件限制，是否就没有任何余地,LL3M86.neither,B:L57,LL3-M86-L0057,指定关联,同时给出有选择的地点和每一选项的限制，便可直接排除两角。,no axioms,LittleLogic3.lean,8082
+LL3-M86,受条件限制，是否就没有任何余地,LL3M86.three_needed,,,未独列关联,至少有一个条件，且处处有选择。要使每项受限制，必须能指出三个不同的行动。,no axioms,LittleLogic3.lean,8088
+LL3-M86,受条件限制，是否就没有任何余地,LL3M86.disjoint,,,未独列关联,条件只有两个时，两行不能共用任何一项。,no axioms,LittleLogic3.lean,8097
+LL3-M86,受条件限制，是否就没有任何余地,LL3M86.four_needed,,,未独列关联,因此在两个条件的情形可以实际取出四个两两不同的行动。,no axioms,LittleLogic3.lean,8105
+LL3-M86,受条件限制，是否就没有任何余地,LL3M86.three_suffice,B:L57,LL3-M86-L0057,指定关联,三行三列，只禁对角线。每一列有禁处，每一行有两个位置，两难不穷尽。,no axioms,LittleLogic3.lean,8121
+LL3-M86,受条件限制，是否就没有任何余地,LL3M86.four_suffice,B:L57,LL3-M86-L0057,指定关联,两行四列。行动第一个记号表示它所要求的条件，第二个记号仍然可选。,no axioms,LittleLogic3.lean,8133
+LL3-M87,神的数目与每一个都被算作神,LL3M87.pointwise,D:L59,LL3-M87-L0059,指定关联,对“算作神”的任何延伸都能推出全称，必须且只须其余各物都有这两项。,no axioms,LittleLogic3.lean,8167
+LL3-M87,神的数目与每一个都被算作神,LL3M87.existence_alone,D:L59,LL3-M87-L0059,指定关联,所有对象均有自己的存在，仍可有非本原者不具自己的行动。,no axioms,LittleLogic3.lean,8179
+LL3-M87,神的数目与每一个都被算作神,LL3M87.twice,,,未独列关联,交换两个位置，可由同一交换复原，也允许两位置重合。,no axioms,LittleLogic3.lean,8191
+LL3-M87,神的数目与每一个都被算作神,LL3M87.finite_support,,,未独列关联,若表外已经逐一固定，单射便不会漏项。把表头和它的像对调后，只需处理较短的表。,no axioms,LittleLogic3.lean,8207
+LL3-M87,神的数目与每一个都被算作神,LL3M87.finite_count,D:L59,LL3-M87-L0059,指定关联,若每物都有一个各不相同的域内对应项，且所有对应项都计入，有限全表内已无遗漏。,no axioms,LittleLogic3.lean,8231
+LL3-M87,神的数目与每一个都被算作神,LL3M87.missing_one,D:L59,LL3-M87-L0059,指定关联,无限范围里固定本原 0，仍可与恰好漏掉 1 的范围一一相配。,no axioms,LittleLogic3.lean,8245
+LL3-M88,确实说过的半句，何以成为不实的转述,LL3M88.safe,,,未独列关联,若原话表态且肯定无遗漏，便可以从未录肯定推出原话否定。,no axioms,LittleLogic3.lean,8286
+LL3-M88,确实说过的半句，何以成为不实的转述,LL3M88.cannot_omit,,,未独列关联,只给出一致性，已能反证原话中的肯定不可能明确地在摘录中缺席。,no axioms,LittleLogic3.lean,8292
+LL3-M88,确实说过的半句，何以成为不实的转述,LL3M88.criterion,RD:L37,LL3-M88-L0037,指定关联,若正栏可查且无伪录，空白能作否定，恰好要求原本逐项表态并且不漏其肯定。,no axioms,LittleLogic3.lean,8297
+LL3-M88,确实说过的半句，何以成为不实的转述,LL3M88.record,,,未独列关联,若把整份摘录作为原话在这些事项上的完整记录，则负栏也得无遗漏。可不要求逐题表态。,no axioms,LittleLogic3.lean,8308
+LL3-M88,确实说过的半句，何以成为不实的转述,LL3M88.heaven,RD:L37,LL3-M88-L0037,指定关联,两项原话都肯定，半句并无伪录，但仅靠摘录的空白不能把第二项说成原话已否认。,no axioms,LittleLogic3.lean,8325
+LL3-M88,确实说过的半句，何以成为不实的转述,LL3M88.abstention,RD:L37,LL3-M88-L0037,指定关联,原话只说天，即使原封全录，对地的沉默仍然有别于否认。,no axioms,LittleLogic3.lean,8333
+LL3-M88,确实说过的半句，何以成为不实的转述,LL3M88.negative_loss,RD:L37,LL3-M88-L0037,指定关联,同一摘录也能来自明确否认地被造的原话。此时空白推断对所问两项都对，却没有录全负栏。,no axioms,LittleLogic3.lean,8342
+LL3-M88,确实说过的半句，何以成为不实的转述,LL3M88.extra,,,未独列关联,即使给定原话否认造地，也不能无另加前提就把物质永恒归给说话人。,no axioms,LittleLogic3.lean,8351
+LL3-M89,已信、尚未领受和将来领受,LL3M89.not_yet,D:L73,LL3-M89-L0073,指定关联,“到时才领受”的一个具体先例已经够用。此处不需先许诺将来。,no axioms,LittleLogic3.lean,8378
+LL3-M89,已信、尚未领受和将来领受,LL3M89.back,D:L73,LL3-M89-L0073,指定关联,要使任意信者群都能从后来推回当下，恰需“已领受”在时间上能往回传。,no axioms,LittleLogic3.lean,8382
+LL3-M89,已信、尚未领受和将来领受,LL3M89.later_not_earlier,D:L73,LL3-M89-L0073,指定关联,两人都在初时以后领受，只有一人信。从信推到后来领受，仍不要求所有领受者先信。,no axioms,LittleLogic3.lean,8392
+LL3-M89,已信、尚未领受和将来领受,LL3M89.earlier_not_later,,,未独列关联,有领受者且所有领受均以曾信为条件，另一名信者仍可能一直没有领受。,no axioms,LittleLogic3.lean,8401
+LL3-M89,已信、尚未领受和将来领受,LL3M89.finite_dates,,,未独列关联,时间不必相同也不妨碍有限名单的合并，条件是已经领受的记录到后来仍在。,no axioms,LittleLogic3.lean,8416
+LL3-M89,已信、尚未领受和将来领受,LL3M89.exhaustive,,,未独列关联,若把名单给全了，才可直接把这份有限见证用到全体。,no axioms,LittleLogic3.lean,8433
+LL3-M89,已信、尚未领受和将来领受,LL3M89.fleeting,,,未独列关联,同一事件若只记发生的一瞬，甚至两个人的时刻都不必重合。,no axioms,LittleLogic3.lean,8440
+LL3-M89,已信、尚未领受和将来领受,LL3M89.staggered,,,未独列关联,一个经历族同时具备两个方向、记录留存、当初尚未，以及无共同日期。,no axioms,LittleLogic3.lean,8452
+LL3-M90,无人强迫，自己却不能不做,LL3M90.fixed,D:L79,LL3-M90-L0079,指定关联,对一项固定活动，两个命题可使外在选择真的有两面。需要排除内层空无一例。,no axioms,LittleLogic3.lean,8489
+LL3-M90,无人强迫，自己却不能不做,LL3M90.transfer,D:L79,LL3-M90-L0079,指定关联,若由内推外对全部活动都有效，就只能把外在可行者全算作内在也许可。,no axioms,LittleLogic3.lean,8498
+LL3-M90,无人强迫，自己却不能不做,LL3M90.positive_gap,,,未独列关联,构造明确的外在反例，和单有“并非都可转移”的否定不同。,no axioms,LittleLogic3.lean,8503
+LL3-M90,无人强迫，自己却不能不做,LL3M90.two_people,D:L79,LL3-M90-L0079,指定关联,同一个人、同一活动，两种必然性有不同的根据。另一位未必有这样的内在需要。,no axioms,LittleLogic3.lean,8512
+LL3-M90,无人强迫，自己却不能不做,LL3M90.necessary,,,未独列关联,如果可说的内容有限制，反例所需的同一项活动，至少能在每个内层做法处分别给出。,no axioms,LittleLogic3.lean,8529
+LL3-M90,无人强迫，自己却不能不做,LL3M90.not_shared,,,未独列关联,能逐一分开，未必有一项兼顾全部。反例中两个内部做法可各用自己的名称。,no axioms,LittleLogic3.lean,8535
+LL3-M90,无人强迫，自己却不能不做,LL3M90.by_list,,,未独列关联,有限名单可用析取合并，但需要一种起始的假项或另给非空的处理。,no axioms,LittleLogic3.lean,8549
+LL3-M90,无人强迫，自己却不能不做,LL3M90.finite_union,,,未独列关联,名单列全且允许相应的合成，才从逐个区别得到同时区别的这个充分条件。,no axioms,LittleLogic3.lean,8565
+LL3-M90,无人强迫，自己却不能不做,LL3M90.unbounded_list,,,未独列关联,以正数表示内部做法，0 在外。逐个可以分开，却无任何有界类能包住全部正数。,no axioms,LittleLogic3.lean,8580
+LL3-M91,从听来更安静，能推到见地和扎实程度都更高吗,LL3M91.incompatible,,,未独列关联,同一对自然数不能既严格升高又反向不降。,no axioms,LittleLogic3.lean,8625
+LL3-M91,从听来更安静，能推到见地和扎实程度都更高吗,LL3M91.one_grade,B:L71,LL3-M91-L0071,指定关联,只知两项都严格提高时较安静，反推得到的直接结果为析取。,no axioms,LittleLogic3.lean,8629
+LL3-M91,从听来更安静，能推到见地和扎实程度都更高吗,LL3M91.grade_rank,,,未独列关联,只按单独一项排也能得到一个完全预序。,no axioms,LittleLogic3.lean,8638
+LL3-M91,从听来更安静，能推到见地和扎实程度都更高吗,LL3M91.all_rankings,B:L71 B:L79,LL3-M91-L0071 LL3-M91-L0079,指定关联,要每个允许的次序都支持同时倒推，两项分级连并列处也必须一致。,no axioms,LittleLogic3.lean,8642
+LL3-M91,从听来更安静，能推到见地和扎实程度都更高吗,LL3M91.second,B:L79,LL3-M91-L0079,指定关联,第二种读法中，只要有弱改进加一项严格改进就算。任一合规的完全排序已经够检验。,no axioms,LittleLogic3.lean,8666
+LL3-M91,从听来更安静，能推到见地和扎实程度都更高吗,LL3M91.realised,,,未独列关联,若成绩可比，直接按两项都不低排便合规，第二读法的充分条件并非空话。,no axioms,LittleLogic3.lean,8679
+LL3-M91,从听来更安静，能推到见地和扎实程度都更高吗,LL3M91.ties,B:L79,LL3-M91-L0079,指定关联,单项并列区分两条判准。全体同样安静是第一条允许的排序。,no axioms,LittleLogic3.lean,8691
+LL3-M91,从听来更安静，能推到见地和扎实程度都更高吗,LL3M91.applause,B:L71,LL3-M91-L0071,指定关联,两项都严格有别，而每份批评都得到同样的正面反应，任何严格反向比较均失败。,no axioms,LittleLogic3.lean,8705
+LL3-M92,看见有敬意，自认值得敬重，和由科学赢得敬重,LL3M92.exclusion,D:L45,LL3-M92-L0045,指定关联,“尚未”在此作为给定阶段的事实。要对一切满足理由句的爱都作排除，须无同人兼备。,no axioms,LittleLogic3.lean,8736
+LL3-M92,看见有敬意，自认值得敬重，和由科学赢得敬重,LL3M92.positive,D:L45,LL3-M92-L0045,指定关联,不预设公共条件可判时，正面推出它同根据其缺失作排除是不同方向的论证。,no axioms,LittleLogic3.lean,8745
+LL3-M92,看见有敬意，自认值得敬重，和由科学赢得敬重,LL3M92.negative,,,未独列关联,不给“尚未”的事实而只要求一个条件句，所需的是双重否定。,no axioms,LittleLogic3.lean,8754
+LL3-M92,看见有敬意，自认值得敬重，和由科学赢得敬重,LL3M92.decided,,,未独列关联,从否定式恢复正面结论足以另给公共事件的两分，不需任何人的爱可判。,no axioms,LittleLogic3.lean,8763
+LL3-M92,看见有敬意，自认值得敬重，和由科学赢得敬重,LL3M92.extension,,,未独列关联,扩到一般的爱时，至少要说明已有的爱如何给出真诚的爱。可以是同一人，也可以只给出其存在。,no axioms,LittleLogic3.lean,8773
+LL3-M92,看见有敬意，自认值得敬重，和由科学赢得敬重,LL3M92.empty_subclass,D:L45,LL3-M92-L0045,指定关联,只给真爱是爱的一种，绝不足以把关于无人真爱的断言推广给一切爱。,no axioms,LittleLogic3.lean,8779
+LL3-M92,看见有敬意，自认值得敬重，和由科学赢得敬重,LL3M92.split_people,D:L45,LL3-M92-L0045,指定关联,两种条件都有人满足却不在同一人身上，实际排除一切受限制的爱。,no axioms,LittleLogic3.lean,8787
+LL3-M92,看见有敬意，自认值得敬重，和由科学赢得敬重,LL3M92.witnesses,,,未独列关联,另作一项试读。每位目击者看到的敬重来自某人，某人若有自由研究的特定资格才可作公共条件的证人。若要无论谁真有敬意都能完成这一步，必须让每个可能的有关见证人有资格，单点敬重即可试出。,no axioms,LittleLogic3.lean,8802
+LL3-M92,看见有敬意，自认值得敬重，和由科学赢得敬重,LL3M92.independent,D:L45,LL3-M92-L0045,指定关联,两名不同的敬重候选人中，一位符合研究资格，另一位受目击。即使两种人都真有其人，仍可缺少所需公共见证。,no axioms,LittleLogic3.lean,8813
+LL3-M93,“它为此唤出的”究竟是谁唤出的,LL3M93.entrance,,,未独列关联,有限说明确有起点。这里只从树的首项取证，不排斥别处还有圈。,no axioms,LittleLogic3.lean,8855
+LL3-M93,“它为此唤出的”究竟是谁唤出的,LL3M93.no_start,D:L65,LL3-M93-L0065,指定关联,若无人在这条圈外先接通，圈内反复申引别人仍不能给出目标。,no axioms,LittleLogic3.lean,8861
+LL3-M93,“它为此唤出的”究竟是谁唤出的,LL3M93.shorten,,,未独列关联,三步能缩并时，沿有限说明末端逐一缩并，可以找到一位本来就接通的中间者。,no axioms,LittleLogic3.lean,8867
+LL3-M93,“它为此唤出的”究竟是谁唤出的,LL3M93.collapse,,,未独列关联,反向只把第一位中间者列为起点，就能从所有解释均不增益推出三步能缩。,no axioms,LittleLogic3.lean,8876
+LL3-M93,“它为此唤出的”究竟是谁唤出的,LL3M93.source,D:L65,LL3-M93-L0065,指定关联,把“统一唤出”同“统一已接到根据”分开。这里只问某一位受委任者确实能产生指定的一项。,no axioms,LittleLogic3.lean,8890
+LL3-M93,“它为此唤出的”究竟是谁唤出的,LL3M93.circle,D:L65,LL3-M93-L0065,指定关联,即使各 p 都有人唤出，各 m 也都有生产者，仍可能一项都接不上根据。,no axioms,LittleLogic3.lean,8899
+LL3-M93,“它为此唤出的”究竟是谁唤出的,LL3M93.relay,D:L65,LL3-M93-L0065,指定关联,只让第一位接通，各自产生自己的产物。首件唤出另一位，第二件因而新可得。,no axioms,LittleLogic3.lean,8910
+LL3-M94,自因定义、不可设想其不在、现实有实例,LL3M94.seventh,,,未独列关联,从不由他物产生到自因，把“故”字承担的规则单独列出。,no axioms,LittleLogic3.lean,8941
+LL3-M94,自因定义、不可设想其不在、现实有实例,LL3M94.first_proof,D:L603,LL3-M94-L0603,指定关联,第一证的反证段只用所属、命题七和公理七，未用其他实体不存在。,no axioms,LittleLogic3.lean,8946
+LL3-M94,自因定义、不可设想其不在、现实有实例,LL3M94.shorter,D:L603,LL3-M94-L0603,指定关联,若把定义一的另一种说明用作规则，就能缩短到这里。,no axioms,LittleLogic3.lean,8950
+LL3-M94,自因定义、不可设想其不在、现实有实例,LL3M94.exact_support,D:L603,LL3-M94-L0603,指定关联,把每条规则都设成可动用或未动用。对这张规则表给出充要条件，包括未能判明许可时。,no axioms,LittleLogic3.lean,8963
+LL3-M94,自因定义、不可设想其不在、现实有实例,LL3M94.checklist,D:L603,LL3-M94-L0603,指定关联,当启用情况能核定，任删一个入口都不再保证普遍有效。,no axioms,LittleLogic3.lean,8980
+LL3-M94,自因定义、不可设想其不在、现实有实例,LL3M94.no_uniqueness,D:L603,LL3-M94-L0603,指定关联,两个标记都满足这一段的规则。它们可以不同，结论均成立。,no axioms,LittleLogic3.lean,8991
+LL3-M94,自因定义、不可设想其不在、现实有实例,LL3M94.unpack,RB:L583,LL3-M94-L0583,指定关联,不存在可想的缺例，与每个可想情形下都不能否认有例，构造性地等价。,no axioms,LittleLogic3.lean,9006
+LL3-M94,自因定义、不可设想其不在、现实有实例,LL3M94.actual_test,RB:L583,LL3-M94-L0583,指定关联,对眼下实例判断能消去双重否定时，全称转移恰需不能排除当前在范围内。,no axioms,LittleLogic3.lean,9015
+LL3-M94,自因定义、不可设想其不在、现实有实例,LL3M94.positive_test,RB:L583,LL3-M94-L0583,指定关联,换成正面给出所有实例的版本，普遍转移的条件相应加强。,no axioms,LittleLogic3.lean,9028
+LL3-M94,自因定义、不可设想其不在、现实有实例,LL3M94.missed_now,RB:L583,LL3-M94-L0583,指定关联,所有可设想情形都满足，且至少有一个，仍可能当前缺例。,no axioms,LittleLogic3.lean,9033
+LL3-M95,同些属性表达本质和存在，怎样才足以认同,LL3M95.at_pair,B:L603,LL3-M95-L0603,指定关联,固定两个角色，只在它们身上试验。要从提升推到同一，有一个单独的唯一性条件。,no axioms,LittleLogic3.lean,9066
+LL3-M95,同些属性表达本质和存在，怎样才足以认同,LL3M95.test_all,B:L603,LL3-M95-L0603,指定关联,固定本质角色，允许替换所有合乎表达要求的存在角色，不必先假设整个域都可辨。,no axioms,LittleLogic3.lean,9075
+LL3-M95,同些属性表达本质和存在，怎样才足以认同,LL3M95.stronger,,,未独列关联,全域可辨足以保证受限的唯一性，实际只用到了两列都是完整构成。,no axioms,LittleLogic3.lean,9087
+LL3-M95,同些属性表达本质和存在，怎样才足以认同,LL3M95.partial,B:L603,LL3-M95-L0603,指定关联,两列都完整表达，甚至存在角色有一个构成属性，可是第二个属性不能随表达而提升。,no axioms,LittleLogic3.lean,9092
+LL3-M95,同些属性表达本质和存在，怎样才足以认同,LL3M95.two_roles,B:L603,LL3-M95-L0603,指定关联,两列既完整表达又完整构成，仍可有两个对象。属性可取任意多项。,no axioms,LittleLogic3.lean,9104
+LL3-M95,同些属性表达本质和存在，怎样才足以认同,LL3M95.only_here,,,未独列关联,要求每个不相干的项都能从构成中辨出，或全域至多一个完整构成者，均属过强。,no axioms,LittleLogic3.lean,9115
+LL3-M96,一条由此例学到的大前提能否先让此例成立,LL3M96.later,,,未独列关联,已有的根据可以带到较后阶段，也允许一次推法需用不止一个例子。,no axioms,LittleLogic3.lean,9151
+LL3-M96,一条由此例学到的大前提能否先让此例成立,LL3M96.barrier,RD:L519,LL3-M96-L0519,指定关联,任一种能抵达这批个别例的原则都先要用到其中一例，就无法把它们全无根据的局面打破。,no axioms,LittleLogic3.lean,9162
+LL3-M96,一条由此例学到的大前提能否先让此例成立,LL3M96.needs_itself,D:L581 RD:L519,LL3-M96-L0581 LL3-M96-L0519,指定关联,若每条据称能建立本例的原则都先要本例，给出的任何推导中必可取出本例的独立根据。,no axioms,LittleLogic3.lean,9175
+LL3-M96,一条由此例学到的大前提能否先让此例成立,LL3M96.one_rule,RD:L519,LL3-M96-L0519,指定关联,只用一个全称前提时，可查清一切有限层推导到底能多得哪些个别例。,no axioms,LittleLogic3.lean,9189
+LL3-M96,一条由此例学到的大前提能否先让此例成立,LL3M96.after,D:L581,LL3-M96-L0581,指定关联,当个别例已另有根据时，全称前提仍可用于事后复述，即使学习它需要同一例子。,no axioms,LittleLogic3.lean,9204
+LL3-M96,一条由此例学到的大前提能否先让此例成立,LL3M96.two_steps,RD:L519,LL3-M96-L0519,指定关联,大前提之一确需先有第 1 例。另一原则可由第 0 例独立取得，故第 2 例在第二层才可得。,no axioms,LittleLogic3.lean,9214
+LL3-M96,一条由此例学到的大前提能否先让此例成立,LL3M96.time_index,D:L581,LL3-M96-L0581,指定关联,思与思者同一时点的联系，并不单独许诺跨时段的持续存在。,no axioms,LittleLogic3.lean,9234
+LL3-M97,外物可能不在，眼前这看法就一定错吗,LL3M97.sufficient,,,未独列关联,删去与当前感受不相容的情形以后，若每个潜在落空点都有相容的前驱，就不会丢失全部落空例。,no axioms,LittleLogic3.lean,9264
+LL3-M97,外物可能不在，眼前这看法就一定错吗,LL3M97.criterion,B:L585,LL3-M97-L0585,指定关联,反过来，用“无法到达某指定地点”作肯定内容。它沿 T 保持，能暴露遗漏。,no axioms,LittleLogic3.lean,9271
+LL3-M97,外物可能不在，眼前这看法就一定错吗,LL3M97.no_restriction,B:L585,LL3-M97-L0585,指定关联,无内容限制并可判两点是否相同时，要求实际包含所有一般情形。,no axioms,LittleLogic3.lean,9285
+LL3-M97,外物可能不在，眼前这看法就一定错吗,LL3M97.contrast,B:L585,LL3-M97-L0585,指定关联,一张判断表，先让感受区分两个情形，再让感受相同。实际判断的真值保持不变。,no axioms,LittleLogic3.lean,9296
+LL3-M97,外物可能不在，眼前这看法就一定错吗,LL3M97.constrained,B:L585,LL3-M97-L0585,指定关联,B 取 0、1、2，S 只取 0、1。用不等式规定保真方向，当前为 1，判断为正数。,no axioms,LittleLogic3.lean,9311
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.local_use,D:L43,LL3-M98-L0043,指定关联,把哲学活动的主体归入另一范围以后，还须在同一主体处核对内容，才能逐内容说包含。,no axioms,LittleLogic3.lean,9347
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.every_assignment,D:L43,LL3-M98-L0043,指定关联,只知主体和内容两张名单时，允许重新配对。凡与两表相符都满足包含，恰须另一关系包下整张矩形。,no axioms,LittleLogic3.lean,9361
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.reversed,D:L43,LL3-M98-L0043,指定关联,公共内容、主体两张名单都相同，却没有逐内容包含，两个方向同样失败。,no axioms,LittleLogic3.lean,9380
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.uneven,D:L43,LL3-M98-L0043,指定关联,逐内容包含、同范围与另一方向的失败可以同时实现。,no axioms,LittleLogic3.lean,9392
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.criterion,B:L53,LL3-M98-L0053,指定关联,任给一个只依 g 的问题，无须挑选任何固定的翻译词也可构造 f 上的回答。,no axioms,LittleLogic3.lean,9410
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.dictionary,,,未独列关联,若另给每个实际词的示例，就能选出统一译法。译法只在用到的词上唯一。,no axioms,LittleLogic3.lean,9423
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.witness,B:L53,LL3-M98-L0053,指定关联,反方向失败的正面见证给出一个确切无法保存的问题。,no axioms,LittleLogic3.lean,9431
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.search,,,未独列关联,在任意一份有序清单内用逐点判定找出一个实在冲突，或确认全表无冲突。,no axioms,LittleLogic3.lean,9440
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.dichotomy,,,未独列关联,可判等且所有候选对已列全时，逆向失败恰有可指出的同 g 异 f 实例。,no axioms,LittleLogic3.lean,9454
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.strict,B:L53,LL3-M98-L0053,指定关联,具体记录含第一位和第二位，公共内容仅取第一位。删去第二位的损失并无反向补救。,no axioms,LittleLogic3.lean,9472
+LL3-M98,两种语言共有内容，谁能从一端读出另一端,LL3M98.both,B:L53,LL3-M98-L0053,指定关联,用相反的两个字形编码同一内容。语词不同但能双向重判，故方向性不是双名现象单独给出的。,no axioms,LittleLogic3.lean,9484
+LL3-M99,辨得尽一切假与只见一个错误,LL3M99.affirmative,B:L53,LL3-M99-L0053,指定关联,所有肯定判断都能配准，可以配准其否定。,no axioms,LittleLogic3.lean,9514
+LL3-M99,辨得尽一切假与只见一个错误,LL3M99.stable,,,未独列关联,各肯定判断稳定时，完整知道所有否定回答没有留下这种方向差。,no axioms,LittleLogic3.lean,9519
+LL3-M99,辨得尽一切假与只见一个错误,LL3M99.principle,B:L53,LL3-M99-L0053,指定关联,无条件地把否定等价读回肯定等价，要且只要普遍的双重否定消去。本定理不调用它。,no axioms,LittleLogic3.lean,9524
+LL3-M99,辨得尽一切假与只见一个错误,LL3M99.necessary,,,未独列关联,若给出实际的正确项且它未被错杀，所有别项须至少不能否认已被排除。,no axioms,LittleLogic3.lean,9541
+LL3-M99,辨得尽一切假与只见一个错误,LL3M99.record,,,未独列关联,答案可判等且错误记录稳定时，覆盖其余全部候选也就足够。,no axioms,LittleLogic3.lean,9546
+LL3-M99,辨得尽一切假与只见一个错误,LL3M99.single,B:L53,LL3-M99-L0053,指定关联,只排除一个误答就总能确定其余，恰需误答至多有一种。若根本没有误答，这个全称断言会空真。,no axioms,LittleLogic3.lean,9557
+LL3-M99,辨得尽一切假与只见一个错误,LL3M99.binary,B:L53,LL3-M99-L0053,指定关联,只有两个候选且确有一次错误，辨出这个错误就足够。,no axioms,LittleLogic3.lean,9568
+LL3-M99,辨得尽一切假与只见一个错误,LL3M99.triple,B:L53,LL3-M99-L0053,指定关联,排除同一个错误 2，两个不同的答案 0、1 都与这一条消息相容。,no axioms,LittleLogic3.lean,9579
+LL3-M99,辨得尽一切假与只见一个错误,LL3M99.outside,,,未独列关联,对任何有限记录构造严格超过其中各项和给定答案的候选。,no axioms,LittleLogic3.lean,9592
+LL3-M99,辨得尽一切假与只见一个错误,LL3M99.never_finite,B:L53,LL3-M99-L0053,指定关联,在自然数全域，没有一份有限的纯排除表可以选中任何指定答案。,no axioms,LittleLogic3.lean,9605
+LL3-M100,谁能有某活动，和什么在这一次活动中起作用,LL3M100.person_to_event,D:L97,LL3-M100-L0097,指定关联,有一次活动的加强假设也不选择是哪一次。把同人候选缩到一项，就能试出所需的最小条件。,no axioms,LittleLogic3.lean,9635
+LL3-M100,谁能有某活动，和什么在这一次活动中起作用,LL3M100.reflect,D:L99,LL3-M100-L0099,指定关联,若不限制实际发生的活动表，可让一项活动单独发生，逐一试验能否把参与换成反思。,no axioms,LittleLogic3.lean,9655
+LL3-M100,谁能有某活动，和什么在这一次活动中起作用,LL3M100.distinct,D:L97 D:L99,LL3-M100-L0097 LL3-M100-L0099,指定关联,可有思维在这项感情中起作用，尚没有关于它的反思。也可能在反思一项自己并未参与形成的感情。,no axioms,LittleLogic3.lean,9666
+LL3-M100,谁能有某活动，和什么在这一次活动中起作用,LL3M100.successive,D:L99,LL3-M100-L0099,指定关联,把当前及此前的活动都计入历史。第二时段出现反思，第一时段的形成记录同时保留。,no axioms,LittleLogic3.lean,9681
+LL3-M101,第一次认识之前用什么检查认识,LL3M101.earlier,,,未独列关联,逐次检查都严格在先时，回溯到的第一项也确实早于原项。,no axioms,LittleLogic3.lean,9723
+LL3-M101,第一次认识之前用什么检查认识,LL3M101.escape,RD:L155,LL3-M101-L0155,指定关联,保留检查对象的有限回溯。当范围可判，便能交出一个位于该范围之外的检查。,no axioms,LittleLogic3.lean,9730
+LL3-M101,第一次认识之前用什么检查认识,LL3M101.no_first,D:L153 RD:L155,LL3-M101-L0153 LL3-M101-L0155,指定关联,当一切检查仍属同一范围，空集结论不要求预先能判定每次检查的身份。,no axioms,LittleLogic3.lean,9746
+LL3-M101,第一次认识之前用什么检查认识,LL3M101.common_check,D:L153 RD:L155,LL3-M101-L0153 LL3-M101-L0155,指定关联,只要总体检查也在它自称先于的一切运用之内，就与自身先后相冲突。无须时间可数。,no axioms,LittleLogic3.lean,9757
+LL3-M101,第一次认识之前用什么检查认识,LL3M101.narrower,D:L153,LL3-M101-L0153,指定关联,两次正式运用先后受检。第零次检查也算广义认识，但不受这项事先许可约束。,no axioms,LittleLogic3.lean,9766
+LL3-M101,第一次认识之前用什么检查认识,LL3M101.ways_out,RD:L155,LL3-M101-L0155,指定关联,改成允许同时，或改成严格却向前无起点的次序，均能让检查落在同一范围。,no axioms,LittleLogic3.lean,9784
+LL3-M102,已含这些检验，先做一遍就可省去吗,LL3M102.singleton,B:L599,LL3-M102-L0599,指定关联,对一份固定的内部路线，前置清单的长度不是障碍。只需每个单步的效果都能被吸收。,no axioms,LittleLogic3.lean,9820
+LL3-M102,已含这些检验，先做一遍就可省去吗,LL3M102.below,,,未独列关联,每一步只删，整轮也只删。,no axioms,LittleLogic3.lean,9841
+LL3-M102,已含这些检验，先做一遍就可省去吗,LL3M102.ordered,,,未独列关联,整轮保序。,no axioms,LittleLogic3.lean,9848
+LL3-M102,已含这些检验，先做一遍就可省去吗,LL3M102.fixed,,,未独列关联,在只删的程序中，整轮不变已经保证每一项单独施行也不变。,no axioms,LittleLogic3.lean,9856
+LL3-M102,已含这些检验，先做一遍就可省去吗,LL3M102.invariant,,,未独列关联,每项都不改变的状态，通过由这些操作组成的任何清单仍不变。,no axioms,LittleLogic3.lean,9869
+LL3-M102,已含这些检验，先做一遍就可省去吗,LL3M102.greatest,,,未独列关联,不超过输入的每个共同稳定状态都在输出之下。因而若输出本身稳定，它便是其中最大者。,no axioms,LittleLogic3.lean,9880
+LL3-M102,已含这些检验，先做一遍就可省去吗,LL3M102.skip,B:L599,LL3-M102-L0599,指定关联,若内部路线已经稳定，任意增加一轮由这些步骤组成的先行检查，既不能多留也不能少留。,no axioms,LittleLogic3.lean,9885
+LL3-M102,已含这些检验，先做一遍就可省去吗,LL3M102.terminates,B:L599,LL3-M102-L0599,指定关联,整轮只要还没稳定就消耗正的自然数尺度，则重复到稳定足够。尺度给定的是严格变化次数的上界。,no axioms,LittleLogic3.lean,9900
+LL3-M102,已含这些检验，先做一遍就可省去吗,LL3M102.pair,B:L599,LL3-M102-L0599,指定关联,两格分别记录保留的多少。两步都只删、保序且单独重复无效，仍有前置次序之差。,no axioms,LittleLogic3.lean,9918
+LL3-M102,已含这些检验，先做一遍就可省去吗,LL3M102.flip_again,B:L599,LL3-M102-L0599,指定关联,只有一步也不能从已出现过就推出重复无效。,no axioms,LittleLogic3.lean,9951
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.first,RB:L401,LL3-M103-L0401,指定关联,在这条不许伪造、整批传递的规则下，保留首项就没有断点。,no axioms,LittleLogic3.lean,9990
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.record,RB:L401,LL3-M103-L0401,指定关联,完整认领恰好相当于从头至尾没有传递中断。,no axioms,LittleLogic3.lean,10000
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.back,RD:L403,LL3-M103-L0403,指定关联,末位只有来自自身的许可。沿已知未断的链向前逐项回推。,no axioms,LittleLogic3.lean,10011
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.keeps,RD:L403,LL3-M103-L0403,指定关联,自己的状态可以传给自己时，全程同一会保留全部状态。,no axioms,LittleLogic3.lean,10023
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.receives,RB:L401,LL3-M103-L0401,指定关联,换去第一位，随后一直为末位。任意有限时刻都完整认领。,no axioms,LittleLogic3.lean,10038
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.guarantee,RD:L403 D:L405,LL3-M103-L0403 LL3-M103-L0405,指定关联,固定任一正的跨度，完整认领保证数值同一的充要条件。无需全域自反。,no axioms,LittleLogic3.lean,10050
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.indistinguishable,D:L405,LL3-M103-L0405,指定关联,即使所有前缀都给出认领明细，两列仍可给出同样的明细和相反的同一性答案。,no axioms,LittleLogic3.lean,10057
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.masked,,,未独列关联,两次以上过渡时，末次若真保留前项，便有自承接。此时两列都传得完整。,no axioms,LittleLogic3.lean,10076
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.transport,,,未独列关联,只要一列确为同一，若有自承接，则可由完整认领回推另一列。再逐项用条件解除假设。,no axioms,LittleLogic3.lean,10089
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.exact_reading,,,未独列关联,即使认领不全也要能判断时，给定末位且至少两次过渡的精确判据。,no axioms,LittleLogic3.lean,10102
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.interruption,,,未独列关联,若末位不许自承接，两步后能辨别同一便要求根本没有别的承担者。,no axioms,LittleLogic3.lean,10114
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.previous,,,未独列关联,一步时只有前一项可失去。认领它等价于那一条边有效。,no axioms,LittleLogic3.lean,10120
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.one_change,,,未独列关联,一步只问是否能判别。能认领先前状态也可能正好表明换过承担者。,no axioms,LittleLogic3.lean,10125
+LL3-M103,从“这些都是我的”能推得历时同一吗,LL3M103.sharp,,,未独列关联,反例表明两步的下界不可直接降至一步。此规则只准不同者转交。,no axioms,LittleLogic3.lean,10149

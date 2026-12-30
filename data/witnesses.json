@@ -1,0 +1,47 @@
+[
+  {
+    "file": "haller.pdf",
+    "url": "https://www.e-rara.ch/download/pdf/16322577.pdf",
+    "shelf": "Universitätsbibliothek Bern, MUE Rar alt 1665 : 2",
+    "passages": "1743, VII, S. 53 / PDF 64, S. 64 / PDF 75",
+    "rights": "https://doi.org/10.3931/e-rara-60289",
+    "bytes": 39886518,
+    "sha256": "71a0e7cf186226eebf324e1452c184f5656def49666e32dd1924aa73920a53e5"
+  },
+  {
+    "file": "goethe-manifest.json",
+    "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10858632/manifest",
+    "shelf": "Bayerische Staatsbibliothek München, Rar. 920-1,1/2,1, bsb10858632",
+    "passages": "Goethe, Johann Wolfgang von: Zur Naturwissenschaft überhaupt, besonders zur Morphologie. 1,[1], Zur Morphologie",
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "bytes": 381699,
+    "sha256": "259fd58fd39c3b0b86225decd0bb068695f2d14ea32746b0f820a9445ad2287c"
+  },
+  {
+    "file": "goe-303-850.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10858632_00337/full/850,/0/default.jpg",
+    "shelf": "Bayerische Staatsbibliothek München, Rar. 920-1,1/2,1, bsb10858632",
+    "passages": "303 (0337)",
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "bytes": 274294,
+    "sha256": "f1724f037b69bb07b8cd2806fb51fbd705c28b8be50d37e6e56078267ae8516a"
+  },
+  {
+    "file": "goe-304-850.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10858632_00338/full/850,/0/default.jpg",
+    "shelf": "Bayerische Staatsbibliothek München, Rar. 920-1,1/2,1, bsb10858632",
+    "passages": "304 (0338)",
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "bytes": 227743,
+    "sha256": "0339637f30beccbf99604514632248301d242d741f9938a9784e3e4ae2da588d"
+  },
+  {
+    "file": "goe-368-660.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10858632_00402/full/660,/0/default.jpg",
+    "shelf": "Bayerische Staatsbibliothek München, Rar. 920-1,1/2,1, bsb10858632",
+    "passages": "368 (0402)",
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "bytes": 169293,
+    "sha256": "e24e28a04bd061874c74e755c92f9127eabcdac67bfa9d28ffea88ba7167c77e"
+  }
+]

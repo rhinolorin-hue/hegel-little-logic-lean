@@ -1,0 +1,293 @@
+{
+  "TH1825-A": {
+    "bsb": "bsb10250776",
+    "title": "F. A. G. Tholuck，Blüthensammlung aus der morgenländischen Mystik，柏林，Ferdinand Dümmler，1825",
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "catalogue": "https://www.digitale-sammlungen.de/de/details/bsb10250776",
+    "manifest": {
+      "file": "tholuck-manifest.json",
+      "bytes": 330190,
+      "sha256": "e9216af30cc9827c2ed1163653066dce900f0c1686ed2aca2039bba802b1a79b"
+    },
+    "pages": [
+      {
+        "no": 5,
+        "label": "(0005)",
+        "width": 640,
+        "passages": "题名页",
+        "file": "tholuck-5-640.jpg",
+        "bytes": 106990,
+        "sha256": "ce5969082d2b7772cc10448aee066d02c9c4157872a59c6ed664a970341d4be1"
+      },
+      {
+        "no": 25,
+        "label": "11 (0025)",
+        "width": 640,
+        "passages": "第 11 页，导论第二节起首",
+        "file": "tholuck-25-640.jpg",
+        "bytes": 140840,
+        "sha256": "04643c2d14866b442043b33b0899c2d9d18484c247334c21947bef622348e504"
+      },
+      {
+        "no": 26,
+        "label": "12 (0026)",
+        "width": 640,
+        "passages": "第 12 页，双重意识，两难与诸神",
+        "file": "tholuck-26-640.jpg",
+        "bytes": 135856,
+        "sha256": "dcd352b2f5dd776a04ff0593d3c096fd1658851c55834e2f735951a0fbadc376"
+      },
+      {
+        "no": 27,
+        "label": "13 (0027)",
+        "width": 640,
+        "passages": "第 13 页，善恶论断，基督徒的双重承认",
+        "file": "tholuck-27-640.jpg",
+        "bytes": 150614,
+        "sha256": "c9a06602002092e6a87906d0488b2d384c4742a8d45f28f71aa085a8b274ee3b"
+      },
+      {
+        "no": 28,
+        "label": "14 (0028)",
+        "width": 640,
+        "passages": "第 14 页，两次“第二项”及两类人",
+        "file": "tholuck-28-640.jpg",
+        "bytes": 136794,
+        "sha256": "d0780453aa5d92caaafd11ad0602f89e474a4331272e939a6b69a8c82ece3657"
+      },
+      {
+        "no": 29,
+        "label": "15 (0029)",
+        "width": 640,
+        "passages": "第 15 页，第二类人的另一个编号语境",
+        "file": "tholuck-29-640.jpg",
+        "bytes": 145736,
+        "sha256": "70dca9440177180d37c1166525bb29a2074f8590511cb17fd431b19a47df4e6d"
+      },
+      {
+        "no": 47,
+        "label": "33 (0047)",
+        "width": 640,
+        "passages": "第 33 页，所述苏菲思想的表达",
+        "file": "tholuck-47-640.jpg",
+        "bytes": 143566,
+        "sha256": "54fedb1527b575ee098c04909e6cdf0371258d81bd4c270b919049dfba884680"
+      },
+      {
+        "no": 51,
+        "label": "37 (0051)",
+        "width": 640,
+        "passages": "第 37 页，对思想感情的叙述",
+        "file": "tholuck-51-640.jpg",
+        "bytes": 151221,
+        "sha256": "6c2bd04fdceb95a8ccade4eb910e3cdbda39a040f50a9ca6437fef66132ec378"
+      },
+      {
+        "no": 52,
+        "label": "38 (0052)",
+        "width": 640,
+        "passages": "第 38 页，绝对与相对观点的后果",
+        "file": "tholuck-52-640.jpg",
+        "bytes": 132973,
+        "sha256": "ee25da6b3255e9e5ecbbf4f56a7a320e8e5af4be6af40e9d4ca5559e79ac1c6d"
+      }
+    ]
+  },
+  "BA1824-F": {
+    "bsb": "bsb10042640",
+    "title": "弗朗茨·冯·巴德尔，Fermenta Cognitionis，第五册，柏林，G. Reimer，1824",
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "catalogue": "https://www.digitale-sammlungen.de/de/details/bsb10042640",
+    "manifest": {
+      "file": "baaderf-manifest.json",
+      "bytes": 87151,
+      "sha256": "746a2ed17d7a75e292fd58e6b6130088b55a60f119a619a5c65096ba222fba47"
+    },
+    "pages": [
+      {
+        "no": 1,
+        "label": "I (0001)",
+        "width": 640,
+        "passages": "题名页",
+        "file": "baaderf-1-640.jpg",
+        "bytes": 100793,
+        "sha256": "24c9aacf637ec43d5de9389150347d0adc8394832a6cd71cf996488794495347"
+      },
+      {
+        "no": 3,
+        "label": "III (0003)",
+        "width": 640,
+        "passages": "序开头",
+        "file": "baaderf-3-640.jpg",
+        "bytes": 126977,
+        "sha256": "5122462aec1eec85fd569da7a7bc9bc6b227a25804048059eeafa512e786fa5b"
+      },
+      {
+        "no": 7,
+        "label": "VII (0007)",
+        "width": 640,
+        "passages": "第 VII 页，抑制误用和正确使用",
+        "file": "baaderf-7-640.jpg",
+        "bytes": 145103,
+        "sha256": "2832a7799232ffc68b6b58d25bcf07b6e6419f5a326644d0e866fc812ab5f4a3"
+      },
+      {
+        "no": 8,
+        "label": "VIII (0008)",
+        "width": 640,
+        "passages": "第 VIII 页，自用准则与公开要求",
+        "file": "baaderf-8-640.jpg",
+        "bytes": 153908,
+        "sha256": "61cb036088d772f6359a954c92ce794006f395ad1091463f4118c37926d9d5cf"
+      },
+      {
+        "no": 9,
+        "label": "IX (0009)",
+        "width": 640,
+        "passages": "第 IX 页，恢复尊重的条件",
+        "file": "baaderf-9-640.jpg",
+        "bytes": 149507,
+        "sha256": "87cbe018bf94629ace874be8de69dec46cf1e0d7b74226c81bad141ce258cf18"
+      },
+      {
+        "no": 10,
+        "label": "X (0010)",
+        "width": 640,
+        "passages": "第 X 页，研究者协作及爱",
+        "file": "baaderf-10-640.jpg",
+        "bytes": 151560,
+        "sha256": "7cd73a2221df70106b2534e323afd08b23c6a7a2069139b2165114b6df06bf04"
+      },
+      {
+        "no": 11,
+        "label": "XI (0011)",
+        "width": 640,
+        "passages": "第 XI 页，理论、实践，节引末句",
+        "file": "baaderf-11-640.jpg",
+        "bytes": 147779,
+        "sha256": "52b26667cf1078631ed17bbb4ff935757f4093f02c4f4086181159d1219b44d8"
+      },
+      {
+        "no": 12,
+        "label": "XII (0012)",
+        "width": 640,
+        "passages": "第 XII 页，批评与序末日期",
+        "file": "baaderf-12-640.jpg",
+        "bytes": 139140,
+        "sha256": "2a8054c985fdc79fff7b1371bde4e744955f4d55ea9df75fff28faa1b6f5a7aa"
+      }
+    ]
+  },
+  "BA1824-B": {
+    "bsb": "bsb10259771",
+    "title": "弗朗茨·冯·巴德尔，Bemerkungen über einige antireligiöse Philosopheme unsrer Zeit，莱比锡，Karl Tauchnitz，1824",
+    "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+    "catalogue": "https://www.digitale-sammlungen.de/de/details/bsb10259771",
+    "manifest": {
+      "file": "baaderb-manifest.json",
+      "bytes": 77848,
+      "sha256": "1a3493c32211a781504a822caadc1564cebf2ef3a94b38c07713d73de80f3cd4"
+    },
+    "pages": [
+      {
+        "no": 5,
+        "label": "(0005)",
+        "width": 640,
+        "passages": "书封",
+        "file": "baaderb-5-640.jpg",
+        "bytes": 154686,
+        "sha256": "69247d7a551802298acf9baf593e261f06c39f42c97f5d4858ae133dc0bb9dcb"
+      },
+      {
+        "no": 7,
+        "label": "1 (0007)",
+        "width": 640,
+        "passages": "题名页",
+        "file": "baaderb-7-640.jpg",
+        "bytes": 108193,
+        "sha256": "c218e64ba83bb5859c4cdf177f184347d108a19914cb2738acdce1ef72dfe840"
+      },
+      {
+        "no": 10,
+        "label": "4 (0010)",
+        "width": 640,
+        "passages": "第 4 页，所批第三说起",
+        "file": "baaderb-10-640.jpg",
+        "bytes": 162501,
+        "sha256": "e598a91f041dc700eb09e13367c9095d13129e6da7e6886f1c2dd83d26f3d34a"
+      },
+      {
+        "no": 11,
+        "label": "5 (0011)",
+        "width": 640,
+        "passages": "第 5 页，第三说、所要说明的欠缺",
+        "file": "baaderb-11-640.jpg",
+        "bytes": 155023,
+        "sha256": "d76b8b94d205e5c64bf94c841122982184166aea2cb496f8242820f7155fe617"
+      },
+      {
+        "no": 12,
+        "label": "6 (0012)",
+        "width": 640,
+        "passages": "第 6 页，自由研究",
+        "file": "baaderb-12-640.jpg",
+        "bytes": 163395,
+        "sha256": "b40505fa70d0c3e5294725490f519a6c860687670895ba619e8ef4202f721fab"
+      },
+      {
+        "no": 60,
+        "label": "54 (0060)",
+        "width": 640,
+        "passages": "第 54 页，紧张与生命",
+        "file": "baaderb-60-640.jpg",
+        "bytes": 169812,
+        "sha256": "563db6e3730f87581c7822cc4cfc929e567483bbb75d4c6b12c7c163a5e0412b"
+      },
+      {
+        "no": 61,
+        "label": "55 (0061)",
+        "width": 640,
+        "passages": "第 55 页，§26 的开头",
+        "file": "baaderb-61-640.jpg",
+        "bytes": 166887,
+        "sha256": "b49b43ff456e864245a2e3c71760b2959a7fefe2609c7e9e92b22b23eb42fbfe"
+      },
+      {
+        "no": 62,
+        "label": "56 (0062)",
+        "width": 640,
+        "passages": "第 56 页，物质与统一，点名黑格尔",
+        "file": "baaderb-62-640.jpg",
+        "bytes": 175752,
+        "sha256": "39f49e4de33defcc9cb47be4f60b6cb04d97e641cd62d1d3c9ecf36759b62026"
+      },
+      {
+        "no": 63,
+        "label": "57 (0063)",
+        "width": 640,
+        "passages": "第 57 页，§27 的开头",
+        "file": "baaderb-63-640.jpg",
+        "bytes": 166029,
+        "sha256": "8dbb62a089815ec1630ea6e6f65a0dfbd57bd7f5bf66f762103a0d61cd934a4a"
+      },
+      {
+        "no": 64,
+        "label": "58 (0064)",
+        "width": 640,
+        "passages": "第 58 页，Elohim 的指称",
+        "file": "baaderb-64-640.jpg",
+        "bytes": 171763,
+        "sha256": "f05b4e658b5b4916bce3072bb8dae004cc3328ce5a459e8598383362bfb534af"
+      },
+      {
+        "no": 65,
+        "label": "59 (0065)",
+        "width": 640,
+        "passages": "第 59 页，§27 的末尾及 §28 的开头",
+        "file": "baaderb-65-640.jpg",
+        "bytes": 168459,
+        "sha256": "27eb5cc5556f1ee465a41a8176310ca3d949bfdac4257a211648b7974bdea583"
+      }
+    ]
+  }
+}

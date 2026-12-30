@@ -1,0 +1,53 @@
+{
+  "lean": "Lean (version 3.42.1, commit 68455b087d87, Release)",
+  "checker": "leanchecker from the same distribution",
+  "versions": {
+    "v2": {
+      "indexed": 1139,
+      "by_role": {
+        "selected": 280,
+        "outside": 858,
+        "support": 1
+      },
+      "type_references": 0,
+      "proof_references": 14,
+      "referring_through_nonindexed": 0,
+      "selected_blocks": 229,
+      "support_max_distance": 1,
+      "axioms_reconstructed_for": 1139,
+      "elaborated_axioms": [
+        "classical.choice",
+        "propext",
+        "quot.sound"
+      ],
+      "source_sha256": "5d1e825b239c576c157fd01372227e2b7694bae538bd0f59765c2705a774845e",
+      "replay": "checked 9895 declarations"
+    },
+    "v3": {
+      "indexed": 675,
+      "by_role": {
+        "selected": 445,
+        "support": 122,
+        "outside": 108
+      },
+      "type_references": 0,
+      "proof_references": 348,
+      "referring_through_nonindexed": 0,
+      "selected_blocks": 197,
+      "support_max_distance": 3,
+      "axioms_reconstructed_for": 675,
+      "elaborated_axioms": [
+        "classical.choice",
+        "propext",
+        "quot.sound"
+      ],
+      "source_sha256": "bf426e046c5947ec3a752cd84f8ef6e9664dd4f4ba4886ff03e0aec08d990eba",
+      "replay": "checked 10609 declarations"
+    }
+  },
+  "table_sha256": "4a5e09a8aa6051949c5a7545cf1dbcc5f7c88f06b9fd8e412f10f96ce7473e54",
+  "tool_sha256": "3fe227dd9e47813a9da0062b619205dad59d27579568cc68cd3032882c9f7de6",
+  "method": "Exported term and type references. For support, one shortest path outward from a selected theorem. No new attribution to Hegel follows.",
+  "selected": "v2 main and proved examples only. v3 explicit links with D, B, RD or RB. No implicit model inheritance.",
+  "limit": "Core declarations and generated names are replayed but excluded from the indexed-theorem count. A reference is neither a necessity proof nor a citation."
+}

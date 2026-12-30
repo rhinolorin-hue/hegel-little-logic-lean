@@ -1,0 +1,112 @@
+[
+  {
+    "id": "GPVI-607",
+    "title": "莱布尼茨《单子论》，Gerhardt 编第六卷，1885",
+    "file": "gp619.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Leibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu/page619-1280px-Leibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu.jpg",
+    "page": "https://fr.wikisource.org/wiki/Page%3ALeibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu/619",
+    "passages": "印本第 607 页，§7",
+    "bytes": 251437,
+    "sha256": "a5b3a899eccf9842e9161ce398c8e12afa09a4ddee68a14b71978a0f6dc3b4dd"
+  },
+  {
+    "id": "GPVI-608",
+    "title": "莱布尼茨《单子论》，Gerhardt 编第六卷，1885",
+    "file": "gp620.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Leibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu/page620-1280px-Leibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu.jpg",
+    "page": "https://fr.wikisource.org/wiki/Page%3ALeibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu/620",
+    "passages": "印本第 608 页，§7、10–11",
+    "bytes": 357533,
+    "sha256": "87658658955871896099434ef9888b6eea0f6de94496fd3e38077abcf0897ee9"
+  },
+  {
+    "id": "GPVI-615",
+    "title": "莱布尼茨《单子论》，Gerhardt 编第六卷，1885",
+    "file": "gp627.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Leibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu/page627-1280px-Leibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu.jpg",
+    "page": "https://fr.wikisource.org/wiki/Page%3ALeibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu/627",
+    "passages": "印本第 615 页，§50–52",
+    "bytes": 356393,
+    "sha256": "8100273b6ea5f74e7470805add0fed8c16b450033f9bb1d8e5e925b894863c06"
+  },
+  {
+    "id": "GPVI-616",
+    "title": "莱布尼茨《单子论》，Gerhardt 编第六卷，1885",
+    "file": "gp628.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Leibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu/page628-1280px-Leibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu.jpg",
+    "page": "https://fr.wikisource.org/wiki/Page%3ALeibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu/628",
+    "passages": "印本第 616 页，§56–57",
+    "bytes": 366178,
+    "sha256": "a489191e370a3d6c685f962d072f040b0309b450252755acbeb6d890247e545e"
+  },
+  {
+    "id": "GPVI-620",
+    "title": "莱布尼茨《单子论》，Gerhardt 编第六卷，1885",
+    "file": "gp632.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Leibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu/page632-1280px-Leibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu.jpg",
+    "page": "https://fr.wikisource.org/wiki/Page%3ALeibniz_-_Die_philosophischen_Schriften_hg._Gerhardt_Band_6.djvu/632",
+    "passages": "印本第 620 页，§78",
+    "bytes": 359402,
+    "sha256": "15d794304d9952a0e1c04cd4459bda4abd59201d3c30064281aab7ee33275a15"
+  },
+  {
+    "id": "A1811-0",
+    "title": "阿德隆《高地德语语法批判词典》，第四部，维也纳 1811，BSB bsb00009134",
+    "file": "adelung-manifest.json",
+    "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00009134/manifest",
+    "page": "https://www.digitale-sammlungen.de/de/view/bsb00009134",
+    "passages": "数字化书目与画布清单",
+    "bytes": 857863,
+    "sha256": "36f98858528c1a23b8ebd98f6f3968917e8dcb099ced8b5a24d36a7b0dc3bf9a"
+  },
+  {
+    "id": "A1811-1",
+    "title": "阿德隆《高地德语语法批判词典》，第四部，维也纳 1811，BSB bsb00009134",
+    "file": "adelung-00001.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00009134_00001/full/640,/0/default.jpg",
+    "page": "https://www.digitale-sammlungen.de/de/view/bsb00009134?page=1",
+    "passages": "第四部题名页",
+    "bytes": 73678,
+    "sha256": "6d79fa90cf18fa32f4f0c32b6ff07bc9502e31e24a2cf16885d355a226af2fcf"
+  },
+  {
+    "id": "A1811-677",
+    "title": "阿德隆《高地德语语法批判词典》，第四部，维也纳 1811，BSB bsb00009134",
+    "file": "adelung-00677.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00009134_00677/full/1080,/0/default.jpg",
+    "page": "https://www.digitale-sammlungen.de/de/view/bsb00009134?page=677",
+    "passages": "第 1345–1346 栏，Währen",
+    "bytes": 508626,
+    "sha256": "cfb01c690b780d52b130464cfd218369881fa90150ded7d4bbaa19b39e087f56"
+  },
+  {
+    "id": "A1811-679",
+    "title": "阿德隆《高地德语语法批判词典》，第四部，维也纳 1811，BSB bsb00009134",
+    "file": "adelung-00679.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00009134_00679/full/1080,/0/default.jpg",
+    "page": "https://www.digitale-sammlungen.de/de/view/bsb00009134?page=679",
+    "passages": "第 1349–1350 栏，Währung 三条",
+    "bytes": 502130,
+    "sha256": "caa9cabdd77a4caa5dcc57860dc41d45c226a6ba6c58b1ecf645fa56dc33e941"
+  },
+  {
+    "id": "A1811-565",
+    "title": "阿德隆《高地德语语法批判词典》，第四部，维也纳 1811，BSB bsb00009134",
+    "file": "adelung-00565.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00009134_00565/full/1080,/0/default.jpg",
+    "page": "https://www.digitale-sammlungen.de/de/view/bsb00009134?page=565",
+    "passages": "第 1121–1122 栏，Verschleißen，尤见 2(3)",
+    "bytes": 503153,
+    "sha256": "df95a439fae67e36758f10979453bc83b73c976205b628abdb1901e15e2cc8ff"
+  },
+  {
+    "id": "A1811-566",
+    "title": "阿德隆《高地德语语法批判词典》，第四部，维也纳 1811，BSB bsb00009134",
+    "file": "adelung-00566.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00009134_00566/full/1080,/0/default.jpg",
+    "page": "https://www.digitale-sammlungen.de/de/view/bsb00009134?page=566",
+    "passages": "第 1123–1124 栏，Der Verschließ 及 Verschließen",
+    "bytes": 484091,
+    "sha256": "7a1e705d8139898fc9ab9c7cd1e266377114e621699488b2c9c4d48505de2e53"
+  }
+]

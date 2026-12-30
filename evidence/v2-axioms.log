@@ -1,0 +1,2287 @@
+"@Tension.descent"
+no axioms
+"@Tension.obstruction"
+no axioms
+"@Tension.complete"
+classical.choice
+quot.sound
+propext
+"@Tension.monotone"
+no axioms
+"@Tension.minimal"
+no axioms
+"@Tension.polarity_loss"
+no axioms
+"@Tension.no_polarity_test"
+no axioms
+"@Tension.preserving_yes"
+no axioms
+"@Tension.aligned_cases"
+no axioms
+"@Tension.lost_alternative"
+no axioms
+"@Tension.recovered"
+no axioms
+"@Tension.bicolour"
+no axioms
+"@Tension.not_which"
+no axioms
+"@Tension.static_loss"
+no axioms
+"@Tension.enriched"
+no axioms
+"@Tension.arrow_missing"
+no axioms
+"@Tension.outside"
+quot.sound
+propext
+"@Tension.update_failure"
+no axioms
+"@Tension.echo"
+quot.sound
+"@Tension.injective_suffices"
+no axioms
+"@Process.every_step"
+no axioms
+"@Process.next_question"
+no axioms
+"@Process.forward"
+no axioms
+"@Process.stable_history"
+no axioms
+"@Process.maximal"
+no axioms
+"@Process.later_loss"
+no axioms
+"@Process.two_slots"
+no axioms
+"@Process.transfer"
+no axioms
+"@Process.remote_failure"
+no axioms
+"@Process.wrong_reader"
+no axioms
+"@Review.fruit"
+no axioms
+"@Review.fruit_gap"
+no axioms
+"@Review.indexical"
+no axioms
+"@Review.night"
+no axioms
+"@Review.thalers"
+no axioms
+"@Review.generation"
+no axioms
+"@Review.extend"
+no axioms
+"@Review.neutral"
+no axioms
+"@Review.degree"
+no axioms
+"@Review.multiply"
+no axioms
+"@Review.square"
+propext
+"@Review.inverse_problem"
+no axioms
+"@Review.empty_identity"
+no axioms
+"@Review.identity_info"
+no axioms
+"@Review.miles"
+no axioms
+"@Review.neither"
+no axioms
+"@Review.blue"
+no axioms
+"@Review.incompatible"
+no axioms
+"@Review.roles"
+no axioms
+"@Review.force"
+no axioms
+"@Review.poss"
+no axioms
+"@Review.rain"
+no axioms
+"@Review.carriage"
+no axioms
+"@Review.rose_general"
+no axioms
+"@Review.rose_needed"
+no axioms
+"@Review.no_class"
+no axioms
+"@Review.restrict"
+no axioms
+"@Review.relative"
+no axioms
+"@Review.classify"
+no axioms
+"@Review.painting"
+no axioms
+"@Review.copper"
+no axioms
+"@Review.excluding"
+classical.choice
+quot.sound
+propext
+"@Review.gap"
+no axioms
+"@Review.mediations"
+no axioms
+"@Review.cycle_gap"
+no axioms
+"@Review.triple"
+no axioms
+"@Review.perp"
+propext
+"@Review.hc_atom"
+no axioms
+"@Review.hc_neg_false"
+classical.choice
+quot.sound
+propext
+"@Review.bounds_three"
+no axioms
+"@Camera.rose"
+no axioms
+"@Camera.rose_short"
+no axioms
+"@Camera.rose_counter"
+no axioms
+"@Camera.chain"
+no axioms
+"@Camera.equal_ends"
+no axioms
+"@Camera.some_not_all"
+no axioms
+"@Camera.not_red_two"
+no axioms
+"@Camera.fail_with_green"
+no axioms
+"@Camera.reverse_counter"
+no axioms
+"@Camera.arbitrary_cut"
+no axioms
+"@Camera.stage_rule"
+no axioms
+"@Camera.colour_left"
+no axioms
+"@Camera.yellow_not_forced"
+no axioms
+"@Camera.list_complete"
+no axioms
+"@Camera.list_gap"
+no axioms
+"@Camera.shared_role"
+no axioms
+"@Hegel.sameContent"
+no axioms
+"@Hegel.staticCountermodel"
+no axioms
+"@Hegel.withBridge"
+no axioms
+"@Hegel.movingModel"
+no axioms
+"@Hegel.sublation"
+no axioms
+"@Hegel.sublationExample"
+no axioms
+"@Hegel.noExplosion"
+no axioms
+"@Hegel.explosionInProp"
+no axioms
+"@Lenses.L_identity"
+no axioms
+"@Lenses.L_comp"
+no axioms
+"@Lenses.L_left"
+no axioms
+"@Lenses.L_right"
+no axioms
+"@Lenses.L_fully_faithful"
+no axioms
+"@Lenses.L_section"
+no axioms
+"@Lenses.L_comparison"
+no axioms
+"@Lenses.H_emergence"
+no axioms
+"@Lenses.H_collapse"
+no axioms
+"@Lenses.W_exclusion"
+no axioms
+"@Lenses.W_third"
+no axioms
+"@Lenses.W_independent"
+no axioms
+"@Lenses.P_involution"
+no axioms
+"@Lenses.P_not_everything"
+no axioms
+"@Lenses.P_no_dynamics"
+no axioms
+"@Lenses.B_refl"
+no axioms
+"@Lenses.B_trans"
+no axioms
+"@Lenses.B_square"
+no axioms
+"@Lenses.B_strict"
+no axioms
+"@Lenses.N_heap"
+no axioms
+"@Lenses.N_threshold"
+no axioms
+"@Lenses.N_stages"
+no axioms
+"@Audit.X039"
+no axioms
+"@Audit.X086"
+no axioms
+"@Audit.S093"
+no axioms
+"@Audit.S095"
+no axioms
+"@Audit.S102"
+propext
+"@Audit.X102"
+no axioms
+"@Audit.S108"
+no axioms
+"@Audit.S115"
+no axioms
+"@Audit.S117"
+no axioms
+"@Audit.S119"
+no axioms
+"@Audit.X119"
+classical.choice
+quot.sound
+propext
+"@Audit.S121"
+no axioms
+"@Audit.S144"
+no axioms
+"@Audit.S147"
+no axioms
+"@Audit.X147"
+no axioms
+"@Audit.S153"
+no axioms
+"@Audit.S166"
+no axioms
+"@Audit.S170"
+no axioms
+"@Audit.S175"
+no axioms
+"@Audit.S183"
+no axioms
+"@Audit.S184"
+no axioms
+"@Audit.S188"
+no axioms
+"@Audit.S190"
+no axioms
+"@Audit.S210"
+no axioms
+"@Audit.X086_two"
+no axioms
+"@Audit.X131"
+no axioms
+"@Audit.X173"
+no axioms
+"@Audit.X173_plus"
+no axioms
+"@Audit.X222"
+no axioms
+"@Grid.S001"
+no axioms
+"@Grid.S001_sat"
+no axioms
+"@Grid.S002"
+no axioms
+"@Grid.S002_joint"
+no axioms
+"@Grid.S003"
+no axioms
+"@Grid.S003_joint"
+no axioms
+"@Grid.S005"
+no axioms
+"@Grid.S005_sat"
+no axioms
+"@Grid.S006"
+no axioms
+"@Grid.S006_sat"
+no axioms
+"@Grid.S008"
+no axioms
+"@Grid.S008_sat"
+no axioms
+"@Grid.S009"
+no axioms
+"@Grid.S009_joint"
+no axioms
+"@Grid.S010"
+no axioms
+"@Grid.S010_sat"
+no axioms
+"@Grid.S012"
+no axioms
+"@Grid.S012_sat"
+no axioms
+"@Grid.S013"
+no axioms
+"@Grid.S013_joint"
+no axioms
+"@Grid.S014"
+no axioms
+"@Grid.S014_joint"
+no axioms
+"@Grid.S015"
+no axioms
+"@Grid.S015_joint"
+no axioms
+"@Grid.S017"
+no axioms
+"@Grid.S017_joint"
+no axioms
+"@Grid.S019"
+no axioms
+"@Grid.S019_joint"
+no axioms
+"@Grid.S020"
+no axioms
+"@Grid.S020_joint"
+no axioms
+"@Grid.S022"
+no axioms
+"@Grid.S022_joint"
+no axioms
+"@Grid.S023"
+no axioms
+"@Grid.S023_joint"
+no axioms
+"@Grid.S024"
+no axioms
+"@Grid.S024_joint"
+no axioms
+"@Grid.S029"
+no axioms
+"@Grid.S029_sat"
+no axioms
+"@Grid.S031"
+no axioms
+"@Grid.S031_joint"
+no axioms
+"@Grid.S032"
+no axioms
+"@Grid.S032_joint"
+no axioms
+"@Grid.S033"
+no axioms
+"@Grid.S033_joint"
+no axioms
+"@Grid.S036"
+no axioms
+"@Grid.S036_sat"
+no axioms
+"@Grid.S038"
+no axioms
+"@Grid.S038_sat"
+no axioms
+"@Grid.S039"
+no axioms
+"@Grid.S039_joint"
+no axioms
+"@Grid.S040"
+no axioms
+"@Grid.S040_joint"
+no axioms
+"@Grid.S043"
+no axioms
+"@Grid.S043_sat"
+no axioms
+"@Grid.S044"
+no axioms
+"@Grid.S044_sat"
+no axioms
+"@Grid.S045"
+no axioms
+"@Grid.S045_sat"
+no axioms
+"@Grid.S046"
+no axioms
+"@Grid.S046_sat"
+no axioms
+"@Grid.S047"
+no axioms
+"@Grid.S047_joint"
+no axioms
+"@Grid.S048"
+no axioms
+"@Grid.S048_joint"
+no axioms
+"@Grid.S049"
+no axioms
+"@Grid.S049_sat"
+no axioms
+"@Grid.S051"
+no axioms
+"@Grid.S051_joint"
+no axioms
+"@Grid.S054"
+no axioms
+"@Grid.S054_joint"
+no axioms
+"@Grid.S055"
+no axioms
+"@Grid.S055_joint"
+no axioms
+"@Grid.S058"
+no axioms
+"@Grid.S058_joint"
+no axioms
+"@Grid.S060"
+no axioms
+"@Grid.S060_joint"
+no axioms
+"@Grid.S062"
+no axioms
+"@Grid.S062_sat"
+no axioms
+"@Grid.S063"
+no axioms
+"@Grid.S063_joint"
+no axioms
+"@Grid.S064"
+no axioms
+"@Grid.S064_joint"
+no axioms
+"@Grid.S066"
+no axioms
+"@Grid.S066_sat"
+no axioms
+"@Grid.S067"
+no axioms
+"@Grid.S067_sat"
+no axioms
+"@Grid.S068"
+no axioms
+"@Grid.S068_sat"
+no axioms
+"@Grid.S070"
+no axioms
+"@Grid.S070_joint"
+no axioms
+"@Grid.S071"
+no axioms
+"@Grid.S071_joint"
+no axioms
+"@Grid.S072"
+no axioms
+"@Grid.S072_sat"
+no axioms
+"@Grid.S073"
+no axioms
+"@Grid.S073_sat"
+no axioms
+"@Grid.S074"
+no axioms
+"@Grid.S074_joint"
+no axioms
+"@Grid.S075"
+no axioms
+"@Grid.S075_joint"
+no axioms
+"@Grid.S076"
+no axioms
+"@Grid.S076_joint"
+no axioms
+"@Grid.S079"
+no axioms
+"@Grid.S079_sat"
+no axioms
+"@Grid.S081"
+no axioms
+"@Grid.S081_sat"
+no axioms
+"@Grid.S082"
+no axioms
+"@Grid.S082_sat"
+no axioms
+"@Grid.S085"
+no axioms
+"@Grid.S085_joint"
+no axioms
+"@Grid.S086"
+no axioms
+"@Grid.S086_joint"
+no axioms
+"@Grid.S087"
+no axioms
+"@Grid.S087_sat"
+no axioms
+"@Grid.S088"
+no axioms
+"@Grid.S088_joint"
+no axioms
+"@Grid.S089"
+no axioms
+"@Grid.S089_joint"
+no axioms
+"@Grid.S092"
+no axioms
+"@Grid.S092_joint"
+no axioms
+"@Grid.S094"
+no axioms
+"@Grid.S094_sat"
+no axioms
+"@Grid.S096"
+no axioms
+"@Grid.S096_joint"
+no axioms
+"@Grid.S097"
+no axioms
+"@Grid.S097_joint"
+no axioms
+"@Grid.S098"
+no axioms
+"@Grid.S098_joint"
+no axioms
+"@Grid.S100"
+no axioms
+"@Grid.S100_sat"
+no axioms
+"@Grid.S103"
+no axioms
+"@Grid.S103_sat"
+no axioms
+"@Grid.S104"
+no axioms
+"@Grid.S104_joint"
+no axioms
+"@Grid.S109"
+no axioms
+"@Grid.S109_sat"
+no axioms
+"@Grid.S110"
+no axioms
+"@Grid.S110_sat"
+no axioms
+"@Grid.S112"
+no axioms
+"@Grid.S112_joint"
+no axioms
+"@Grid.S114"
+no axioms
+"@Grid.S114_joint"
+no axioms
+"@Grid.S116"
+no axioms
+"@Grid.S116_sat"
+no axioms
+"@Grid.S118"
+no axioms
+"@Grid.S118_joint"
+no axioms
+"@Grid.S122"
+no axioms
+"@Grid.S122_joint"
+no axioms
+"@Grid.S123"
+no axioms
+"@Grid.S123_joint"
+no axioms
+"@Grid.S124"
+no axioms
+"@Grid.S124_sat"
+no axioms
+"@Grid.S126"
+no axioms
+"@Grid.S126_sat"
+no axioms
+"@Grid.S127"
+no axioms
+"@Grid.S127_joint"
+no axioms
+"@Grid.S128"
+no axioms
+"@Grid.S128_joint"
+no axioms
+"@Grid.S129"
+no axioms
+"@Grid.S129_joint"
+no axioms
+"@Grid.S131"
+no axioms
+"@Grid.S131_joint"
+no axioms
+"@Grid.S132"
+no axioms
+"@Grid.S132_joint"
+no axioms
+"@Grid.S133"
+no axioms
+"@Grid.S133_sat"
+no axioms
+"@Grid.S135"
+no axioms
+"@Grid.S135_sat"
+no axioms
+"@Grid.S136"
+no axioms
+"@Grid.S136_sat"
+no axioms
+"@Grid.S137"
+no axioms
+"@Grid.S137_joint"
+no axioms
+"@Grid.S139"
+no axioms
+"@Grid.S139_sat"
+no axioms
+"@Grid.S140"
+no axioms
+"@Grid.S140_joint"
+no axioms
+"@Grid.S142"
+no axioms
+"@Grid.S142_sat"
+no axioms
+"@Grid.S143"
+no axioms
+"@Grid.S143_joint"
+no axioms
+"@Grid.S148"
+no axioms
+"@Grid.S148_sat"
+no axioms
+"@Grid.S154"
+no axioms
+"@Grid.S154_sat"
+no axioms
+"@Grid.S155"
+no axioms
+"@Grid.S155_joint"
+no axioms
+"@Grid.S158"
+no axioms
+"@Grid.S158_joint"
+no axioms
+"@Grid.S159"
+no axioms
+"@Grid.S159_joint"
+no axioms
+"@Grid.S160"
+no axioms
+"@Grid.S160_sat"
+no axioms
+"@Grid.S162"
+no axioms
+"@Grid.S162_sat"
+no axioms
+"@Grid.S164"
+no axioms
+"@Grid.S164_joint"
+no axioms
+"@Grid.S167"
+no axioms
+"@Grid.S167_sat"
+no axioms
+"@Grid.S168"
+no axioms
+"@Grid.S168_sat"
+no axioms
+"@Grid.S169"
+no axioms
+"@Grid.S169_joint"
+no axioms
+"@Grid.S172"
+no axioms
+"@Grid.S172_sat"
+no axioms
+"@Grid.S173"
+no axioms
+"@Grid.S173_joint"
+no axioms
+"@Grid.S176"
+no axioms
+"@Grid.S176_joint"
+no axioms
+"@Grid.S177"
+no axioms
+"@Grid.S177_sat"
+no axioms
+"@Grid.S179"
+no axioms
+"@Grid.S179_joint"
+no axioms
+"@Grid.S185"
+no axioms
+"@Grid.S185_joint"
+no axioms
+"@Grid.S191"
+no axioms
+"@Grid.S191_sat"
+no axioms
+"@Grid.S193"
+no axioms
+"@Grid.S193_joint"
+no axioms
+"@Grid.S194"
+no axioms
+"@Grid.S194_joint"
+no axioms
+"@Grid.S195"
+no axioms
+"@Grid.S195_sat"
+no axioms
+"@Grid.S196"
+no axioms
+"@Grid.S196_sat"
+no axioms
+"@Grid.S198"
+no axioms
+"@Grid.S198_joint"
+no axioms
+"@Grid.S199"
+no axioms
+"@Grid.S199_joint"
+no axioms
+"@Grid.S200"
+no axioms
+"@Grid.S200_joint"
+no axioms
+"@Grid.S203"
+no axioms
+"@Grid.S203_joint"
+no axioms
+"@Grid.S205"
+no axioms
+"@Grid.S205_sat"
+no axioms
+"@Grid.S207"
+no axioms
+"@Grid.S207_joint"
+no axioms
+"@Grid.S209"
+no axioms
+"@Grid.S209_sat"
+no axioms
+"@Grid.S211"
+no axioms
+"@Grid.S211_joint"
+no axioms
+"@Grid.S212"
+no axioms
+"@Grid.S212_sat"
+no axioms
+"@Grid.S213"
+no axioms
+"@Grid.S213_sat"
+no axioms
+"@Grid.S215"
+no axioms
+"@Grid.S215_sat"
+no axioms
+"@Grid.S216"
+no axioms
+"@Grid.S216_joint"
+no axioms
+"@Grid.S218"
+no axioms
+"@Grid.S218_joint"
+no axioms
+"@Grid.S220"
+no axioms
+"@Grid.S220_joint"
+no axioms
+"@Grid.S222"
+no axioms
+"@Grid.S222_joint"
+no axioms
+"@Grid.S231"
+no axioms
+"@Grid.S231_sat"
+no axioms
+"@Grid.S232"
+no axioms
+"@Grid.S232_joint"
+no axioms
+"@Grid.S234"
+no axioms
+"@Grid.S234_joint"
+no axioms
+"@Grid.S236"
+no axioms
+"@Grid.S236_joint"
+no axioms
+"@Grid.S238"
+no axioms
+"@Grid.S238_sat"
+no axioms
+"@Grid.S239"
+no axioms
+"@Grid.S239_sat"
+no axioms
+"@Grid.S241"
+no axioms
+"@Grid.S241_sat"
+no axioms
+"@Grid.S244"
+no axioms
+"@Grid.S244_sat"
+no axioms
+"@Grid.A001"
+no axioms
+"@Grid.A001_joint"
+no axioms
+"@Grid.A002"
+no axioms
+"@Grid.A002_joint"
+no axioms
+"@Grid.A005"
+no axioms
+"@Grid.A005_joint"
+no axioms
+"@Grid.A006"
+no axioms
+"@Grid.A006_joint"
+no axioms
+"@Grid.A010"
+no axioms
+"@Grid.A010_joint"
+no axioms
+"@Grid.A013"
+no axioms
+"@Grid.A013_joint"
+no axioms
+"@Grid.A014"
+no axioms
+"@Grid.A014_sat"
+no axioms
+"@Grid.A017"
+no axioms
+"@Grid.A017_sat"
+no axioms
+"@Grid.A022"
+no axioms
+"@Grid.A022_sat"
+no axioms
+"@Grid.A023"
+no axioms
+"@Grid.A023_sat"
+no axioms
+"@Grid.A031"
+no axioms
+"@Grid.A031_joint"
+no axioms
+"@Grid.A039"
+no axioms
+"@Grid.A039_sat"
+no axioms
+"@Grid.A040"
+no axioms
+"@Grid.A040_sat"
+no axioms
+"@Grid.A044"
+no axioms
+"@Grid.A044_joint"
+no axioms
+"@Grid.A060"
+no axioms
+"@Grid.A060_joint"
+no axioms
+"@Grid.A063"
+no axioms
+"@Grid.A063_sat"
+no axioms
+"@Grid.A070"
+no axioms
+"@Grid.A070_sat"
+no axioms
+"@Grid.A075"
+no axioms
+"@Grid.A075_joint"
+no axioms
+"@Grid.A079"
+no axioms
+"@Grid.A079_joint"
+no axioms
+"@Grid.A082"
+no axioms
+"@Grid.A082_joint"
+no axioms
+"@Grid.A085"
+no axioms
+"@Grid.A085_sat"
+no axioms
+"@Grid.A086"
+no axioms
+"@Grid.A086_sat"
+no axioms
+"@Grid.A087"
+no axioms
+"@Grid.A087_joint"
+no axioms
+"@Grid.A088"
+no axioms
+"@Grid.A088_sat"
+no axioms
+"@Grid.A089"
+no axioms
+"@Grid.A089_sat"
+no axioms
+"@Grid.A092"
+no axioms
+"@Grid.A092_sat"
+no axioms
+"@Grid.A098"
+no axioms
+"@Grid.A098_sat"
+no axioms
+"@Grid.A104"
+no axioms
+"@Grid.A104_joint"
+no axioms
+"@Grid.A112"
+no axioms
+"@Grid.A112_sat"
+no axioms
+"@Grid.A122"
+no axioms
+"@Grid.A122_sat"
+no axioms
+"@Grid.A131"
+no axioms
+"@Grid.A131_sat"
+no axioms
+"@Grid.A154"
+no axioms
+"@Grid.A154_joint"
+no axioms
+"@Grid.A158"
+no axioms
+"@Grid.A158_joint"
+no axioms
+"@Grid.A173"
+no axioms
+"@Grid.A173_sat"
+no axioms
+"@Grid.A177"
+no axioms
+"@Grid.A177_sat"
+no axioms
+"@Grid.A185"
+no axioms
+"@Grid.A185_joint"
+no axioms
+"@Grid.A191"
+no axioms
+"@Grid.A191_joint"
+no axioms
+"@Grid.A205"
+no axioms
+"@Grid.A205_joint"
+no axioms
+"@Grid.A215"
+no axioms
+"@Grid.A215_joint"
+no axioms
+"@Grid.A216"
+no axioms
+"@Grid.A216_sat"
+no axioms
+"@Grid.A222"
+no axioms
+"@Grid.A222_sat"
+no axioms
+"@Grid.A239"
+no axioms
+"@Grid.A239_joint"
+no axioms
+"@Grid.A244"
+no axioms
+"@Grid.A244_joint"
+no axioms
+"@Grid.M004"
+no axioms
+"@Grid.M004_joint"
+no axioms
+"@Grid.M007"
+no axioms
+"@Grid.M007_joint"
+no axioms
+"@Grid.M011"
+no axioms
+"@Grid.M011_joint"
+no axioms
+"@Grid.M016"
+no axioms
+"@Grid.M016_joint"
+no axioms
+"@Grid.M018"
+no axioms
+"@Grid.M018_joint"
+no axioms
+"@Grid.M021"
+no axioms
+"@Grid.M021_joint"
+no axioms
+"@Grid.M025"
+no axioms
+"@Grid.M025_joint"
+no axioms
+"@Grid.M026"
+no axioms
+"@Grid.M026_joint"
+no axioms
+"@Grid.M027"
+no axioms
+"@Grid.M027_joint"
+no axioms
+"@Grid.M028"
+no axioms
+"@Grid.M028_joint"
+no axioms
+"@Grid.M030"
+no axioms
+"@Grid.M030_joint"
+no axioms
+"@Grid.M034"
+no axioms
+"@Grid.M034_joint"
+no axioms
+"@Grid.M035"
+no axioms
+"@Grid.M035_joint"
+no axioms
+"@Grid.M037"
+no axioms
+"@Grid.M037_joint"
+no axioms
+"@Grid.M041"
+no axioms
+"@Grid.M041_joint"
+no axioms
+"@Grid.M042"
+no axioms
+"@Grid.M042_joint"
+no axioms
+"@Grid.M050"
+no axioms
+"@Grid.M050_joint"
+no axioms
+"@Grid.M052"
+no axioms
+"@Grid.M052_joint"
+no axioms
+"@Grid.M053"
+no axioms
+"@Grid.M053_joint"
+no axioms
+"@Grid.M056"
+no axioms
+"@Grid.M056_joint"
+no axioms
+"@Grid.M057"
+no axioms
+"@Grid.M057_joint"
+no axioms
+"@Grid.M059"
+no axioms
+"@Grid.M059_joint"
+no axioms
+"@Grid.M061"
+no axioms
+"@Grid.M061_joint"
+no axioms
+"@Grid.M065"
+no axioms
+"@Grid.M065_joint"
+no axioms
+"@Grid.M069"
+no axioms
+"@Grid.M069_joint"
+no axioms
+"@Grid.M077"
+no axioms
+"@Grid.M077_joint"
+no axioms
+"@Grid.M078"
+no axioms
+"@Grid.M078_joint"
+no axioms
+"@Grid.M080"
+no axioms
+"@Grid.M080_joint"
+no axioms
+"@Grid.M083"
+no axioms
+"@Grid.M083_joint"
+no axioms
+"@Grid.M084"
+no axioms
+"@Grid.M084_joint"
+no axioms
+"@Grid.M090"
+no axioms
+"@Grid.M090_joint"
+no axioms
+"@Grid.M091"
+no axioms
+"@Grid.M091_joint"
+no axioms
+"@Grid.M099"
+no axioms
+"@Grid.M099_joint"
+no axioms
+"@Grid.M101"
+no axioms
+"@Grid.M101_joint"
+no axioms
+"@Grid.M105"
+no axioms
+"@Grid.M105_joint"
+no axioms
+"@Grid.M106"
+no axioms
+"@Grid.M106_joint"
+no axioms
+"@Grid.M107"
+no axioms
+"@Grid.M107_joint"
+no axioms
+"@Grid.M111"
+no axioms
+"@Grid.M111_joint"
+no axioms
+"@Grid.M113"
+no axioms
+"@Grid.M113_joint"
+no axioms
+"@Grid.M120"
+no axioms
+"@Grid.M120_joint"
+no axioms
+"@Grid.M125"
+no axioms
+"@Grid.M125_joint"
+no axioms
+"@Grid.M130"
+no axioms
+"@Grid.M130_joint"
+no axioms
+"@Grid.M134"
+no axioms
+"@Grid.M134_joint"
+no axioms
+"@Grid.M138"
+no axioms
+"@Grid.M138_joint"
+no axioms
+"@Grid.M141"
+no axioms
+"@Grid.M141_joint"
+no axioms
+"@Grid.M145"
+no axioms
+"@Grid.M145_joint"
+no axioms
+"@Grid.M146"
+no axioms
+"@Grid.M146_joint"
+no axioms
+"@Grid.M149"
+no axioms
+"@Grid.M149_joint"
+no axioms
+"@Grid.M150"
+no axioms
+"@Grid.M150_joint"
+no axioms
+"@Grid.M151"
+no axioms
+"@Grid.M151_joint"
+no axioms
+"@Grid.M152"
+no axioms
+"@Grid.M152_joint"
+no axioms
+"@Grid.M156"
+no axioms
+"@Grid.M156_joint"
+no axioms
+"@Grid.M157"
+no axioms
+"@Grid.M157_joint"
+no axioms
+"@Grid.M161"
+no axioms
+"@Grid.M161_joint"
+no axioms
+"@Grid.M163"
+no axioms
+"@Grid.M163_joint"
+no axioms
+"@Grid.M165"
+no axioms
+"@Grid.M165_joint"
+no axioms
+"@Grid.M171"
+no axioms
+"@Grid.M171_joint"
+no axioms
+"@Grid.M174"
+no axioms
+"@Grid.M174_joint"
+no axioms
+"@Grid.M178"
+no axioms
+"@Grid.M178_joint"
+no axioms
+"@Grid.M180"
+no axioms
+"@Grid.M180_joint"
+no axioms
+"@Grid.M181"
+no axioms
+"@Grid.M181_joint"
+no axioms
+"@Grid.M182"
+no axioms
+"@Grid.M182_joint"
+no axioms
+"@Grid.M186"
+no axioms
+"@Grid.M186_joint"
+no axioms
+"@Grid.M187"
+no axioms
+"@Grid.M187_joint"
+no axioms
+"@Grid.M189"
+no axioms
+"@Grid.M189_joint"
+no axioms
+"@Grid.M192"
+no axioms
+"@Grid.M192_joint"
+no axioms
+"@Grid.M197"
+no axioms
+"@Grid.M197_joint"
+no axioms
+"@Grid.M201"
+no axioms
+"@Grid.M201_joint"
+no axioms
+"@Grid.M202"
+no axioms
+"@Grid.M202_joint"
+no axioms
+"@Grid.M204"
+no axioms
+"@Grid.M204_joint"
+no axioms
+"@Grid.M206"
+no axioms
+"@Grid.M206_joint"
+no axioms
+"@Grid.M208"
+no axioms
+"@Grid.M208_joint"
+no axioms
+"@Grid.M214"
+no axioms
+"@Grid.M214_joint"
+no axioms
+"@Grid.M217"
+no axioms
+"@Grid.M217_joint"
+no axioms
+"@Grid.M219"
+no axioms
+"@Grid.M219_joint"
+no axioms
+"@Grid.M221"
+no axioms
+"@Grid.M221_joint"
+no axioms
+"@Grid.M223"
+no axioms
+"@Grid.M223_joint"
+no axioms
+"@Grid.M224"
+no axioms
+"@Grid.M224_joint"
+no axioms
+"@Grid.M225"
+no axioms
+"@Grid.M225_joint"
+no axioms
+"@Grid.M226"
+no axioms
+"@Grid.M226_joint"
+no axioms
+"@Grid.M227"
+no axioms
+"@Grid.M227_joint"
+no axioms
+"@Grid.M228"
+no axioms
+"@Grid.M228_joint"
+no axioms
+"@Grid.M229"
+no axioms
+"@Grid.M229_joint"
+no axioms
+"@Grid.M230"
+no axioms
+"@Grid.M230_joint"
+no axioms
+"@Grid.M233"
+no axioms
+"@Grid.M233_joint"
+no axioms
+"@Grid.M235"
+no axioms
+"@Grid.M235_joint"
+no axioms
+"@Grid.M237"
+no axioms
+"@Grid.M237_joint"
+no axioms
+"@Grid.M240"
+no axioms
+"@Grid.M240_joint"
+no axioms
+"@Grid.M242"
+no axioms
+"@Grid.M242_joint"
+no axioms
+"@Grid.M243"
+no axioms
+"@Grid.M243_joint"
+no axioms
+"@Grid.E001"
+no axioms
+"@Grid.E002"
+no axioms
+"@Grid.E002_joint"
+no axioms
+"@Grid.E009"
+no axioms
+"@Grid.E009_sat"
+no axioms
+"@Grid.E018"
+no axioms
+"@Grid.E018_joint"
+no axioms
+"@Grid.E019"
+no axioms
+"@Grid.E019_sat"
+no axioms
+"@Grid.E020"
+no axioms
+"@Grid.E020_sat"
+no axioms
+"@Grid.E022"
+no axioms
+"@Grid.E022_sat"
+no axioms
+"@Grid.E023"
+no axioms
+"@Grid.E023_joint"
+no axioms
+"@Grid.E024"
+no axioms
+"@Grid.E024_joint"
+no axioms
+"@Grid.E025"
+no axioms
+"@Grid.E025_joint"
+no axioms
+"@Grid.E027"
+no axioms
+"@Grid.E027_joint"
+no axioms
+"@Grid.E029"
+no axioms
+"@Grid.E029_joint"
+no axioms
+"@Grid.E030"
+no axioms
+"@Grid.E030_joint"
+no axioms
+"@Grid.E031"
+no axioms
+"@Grid.E031_sat"
+no axioms
+"@Grid.E032"
+no axioms
+"@Grid.E032_joint"
+no axioms
+"@Grid.E034"
+no axioms
+"@Grid.E034_sat"
+no axioms
+"@Grid.E040"
+no axioms
+"@Grid.E040_joint"
+no axioms
+"@Grid.E051"
+no axioms
+"@Grid.E051_sat"
+no axioms
+"@Grid.E059"
+no axioms
+"@Grid.E059_joint"
+no axioms
+"@Grid.E063"
+no axioms
+"@Grid.E063_joint"
+no axioms
+"@Grid.E070"
+no axioms
+"@Grid.E070_joint"
+no axioms
+"@Grid.E074"
+no axioms
+"@Grid.E074_sat"
+no axioms
+"@Grid.E075"
+no axioms
+"@Grid.E075_joint"
+no axioms
+"@Grid.E077"
+no axioms
+"@Grid.E077_joint"
+no axioms
+"@Grid.E082"
+no axioms
+"@Grid.E082_sat"
+no axioms
+"@Grid.E083"
+no axioms
+"@Grid.E083_joint"
+no axioms
+"@Grid.E084"
+no axioms
+"@Grid.E084_sat"
+no axioms
+"@Grid.E085"
+no axioms
+"@Grid.E085_joint"
+no axioms
+"@Grid.E088"
+no axioms
+"@Grid.E088_sat"
+no axioms
+"@Grid.E089"
+no axioms
+"@Grid.E089_sat"
+no axioms
+"@Grid.E091"
+no axioms
+"@Grid.E091_sat"
+no axioms
+"@Grid.E093"
+no axioms
+"@Grid.E093_sat"
+no axioms
+"@Grid.E098"
+no axioms
+"@Grid.E098_sat"
+no axioms
+"@Grid.E110"
+no axioms
+"@Grid.E110_sat"
+no axioms
+"@Grid.E112"
+no axioms
+"@Grid.E112_sat"
+no axioms
+"@Grid.E114"
+no axioms
+"@Grid.E114_sat"
+no axioms
+"@Grid.E120"
+no axioms
+"@Grid.E120_joint"
+no axioms
+"@Grid.E146"
+no axioms
+"@Grid.E146_joint"
+no axioms
+"@Grid.E147"
+no axioms
+"@Grid.E147_sat"
+no axioms
+"@Grid.E150"
+no axioms
+"@Grid.E150_joint"
+no axioms
+"@Grid.E151"
+no axioms
+"@Grid.E151_joint"
+no axioms
+"@Grid.E152"
+no axioms
+"@Grid.E152_joint"
+no axioms
+"@Grid.E154"
+no axioms
+"@Grid.E154_joint"
+no axioms
+"@Grid.E157"
+no axioms
+"@Grid.E157_sat"
+no axioms
+"@Grid.E164"
+no axioms
+"@Grid.E164_joint"
+no axioms
+"@Grid.E171"
+no axioms
+"@Grid.E171_sat"
+no axioms
+"@Grid.E176"
+no axioms
+"@Grid.E176_joint"
+no axioms
+"@Grid.E194"
+no axioms
+"@Grid.E194_sat"
+no axioms
+"@Grid.E201"
+no axioms
+"@Grid.E201_joint"
+no axioms
+"@Grid.E203"
+no axioms
+"@Grid.E203_joint"
+no axioms
+"@Grid.E204"
+no axioms
+"@Grid.E204_joint"
+no axioms
+"@Grid.E209"
+no axioms
+"@Grid.E209_sat"
+no axioms
+"@Grid.E216"
+no axioms
+"@Grid.E216_joint"
+no axioms
+"@Measure.E001_read"
+no axioms
+"@Measure.E002_loss_base"
+no axioms
+"@Measure.E002_read"
+no axioms
+"@Measure.E009_read"
+no axioms
+"@Measure.S001_read"
+no axioms
+"@Measure.A001_loss_b"
+no axioms
+"@Measure.S002_loss_a"
+no axioms
+"@Measure.A002_loss_a"
+no axioms
+"@Measure.E018_loss_b"
+no axioms
+"@Measure.E019_read"
+no axioms
+"@Measure.E020_read"
+no axioms
+"@Measure.S003_loss_a"
+no axioms
+"@Measure.E022_read"
+no axioms
+"@Measure.E023_loss_b"
+no axioms
+"@Measure.M004_loss_ac"
+no axioms
+"@Measure.S005_read"
+no axioms
+"@Measure.A005_loss_ab"
+no axioms
+"@Measure.E024_loss_ab"
+no axioms
+"@Measure.S006_read"
+no axioms
+"@Measure.A006_loss_base"
+no axioms
+"@Measure.A006_loss_a"
+no axioms
+"@Measure.A006_loss_b"
+no axioms
+"@Measure.A006_read"
+no axioms
+"@Measure.E025_loss_b"
+no axioms
+"@Measure.M007_loss_ac"
+no axioms
+"@Measure.E027_loss_b"
+no axioms
+"@Measure.S008_read"
+no axioms
+"@Measure.E029_loss_a"
+no axioms
+"@Measure.E030_loss_base"
+no axioms
+"@Measure.E030_loss_a"
+no axioms
+"@Measure.E030_loss_b"
+no axioms
+"@Measure.E030_read"
+no axioms
+"@Measure.S009_loss_a"
+no axioms
+"@Measure.S010_read"
+no axioms
+"@Measure.A010_loss_b"
+no axioms
+"@Measure.E031_read"
+no axioms
+"@Measure.E032_loss_b"
+no axioms
+"@Measure.M011_loss_ab"
+no axioms
+"@Measure.S012_read"
+no axioms
+"@Measure.E034_read"
+no axioms
+"@Measure.S013_loss_a"
+no axioms
+"@Measure.A013_loss_a"
+no axioms
+"@Measure.S014_loss_ab"
+no axioms
+"@Measure.A014_read"
+no axioms
+"@Measure.S015_loss_a"
+no axioms
+"@Measure.M016_loss_ac"
+no axioms
+"@Measure.E040_loss_bc"
+no axioms
+"@Measure.S017_loss_ab"
+no axioms
+"@Measure.A017_read"
+no axioms
+"@Measure.M018_loss_base"
+no axioms
+"@Measure.M018_loss_a"
+no axioms
+"@Measure.M018_loss_c"
+no axioms
+"@Measure.M018_loss_d"
+no axioms
+"@Measure.M018_read"
+no axioms
+"@Measure.S019_loss_a"
+no axioms
+"@Measure.S020_loss_a"
+no axioms
+"@Measure.E051_read"
+no axioms
+"@Measure.M021_loss_ab"
+no axioms
+"@Measure.S022_loss_ab"
+no axioms
+"@Measure.A022_read"
+no axioms
+"@Measure.S023_loss_ab"
+no axioms
+"@Measure.A023_read"
+no axioms
+"@Measure.S024_loss_a"
+no axioms
+"@Measure.M025_loss_ab"
+no axioms
+"@Measure.M026_loss_ab"
+no axioms
+"@Measure.M027_loss_base"
+no axioms
+"@Measure.M027_read"
+no axioms
+"@Measure.M028_loss_ab"
+no axioms
+"@Measure.E059_loss_b"
+no axioms
+"@Measure.S029_read"
+no axioms
+"@Measure.M030_loss_ab"
+no axioms
+"@Measure.S031_loss_ab"
+no axioms
+"@Measure.A031_loss_ab"
+no axioms
+"@Measure.S032_loss_a"
+no axioms
+"@Measure.S033_loss_a"
+no axioms
+"@Measure.M034_loss_ab"
+no axioms
+"@Measure.E063_loss_a"
+no axioms
+"@Measure.M035_loss_ac"
+no axioms
+"@Measure.S036_read"
+no axioms
+"@Measure.M037_loss_ab"
+no axioms
+"@Measure.S038_read"
+no axioms
+"@Measure.S039_loss_a"
+no axioms
+"@Measure.A039_read"
+no axioms
+"@Measure.S040_loss_a"
+no axioms
+"@Measure.A040_read"
+no axioms
+"@Measure.M041_loss_ab"
+no axioms
+"@Measure.M042_loss_ab"
+no axioms
+"@Measure.S043_read"
+no axioms
+"@Measure.S044_read"
+no axioms
+"@Measure.A044_loss_b"
+no axioms
+"@Measure.S045_read"
+no axioms
+"@Measure.S046_read"
+no axioms
+"@Measure.S047_loss_a"
+no axioms
+"@Measure.E070_loss_b"
+no axioms
+"@Measure.S048_loss_a"
+no axioms
+"@Measure.S049_read"
+no axioms
+"@Measure.M050_loss_base"
+no axioms
+"@Measure.M050_read"
+no axioms
+"@Measure.E074_read"
+no axioms
+"@Measure.E075_loss_a"
+no axioms
+"@Measure.E077_loss_b"
+no axioms
+"@Measure.S051_loss_a"
+no axioms
+"@Measure.M052_loss_ab"
+no axioms
+"@Measure.M053_loss_ab"
+no axioms
+"@Measure.S054_loss_ab"
+no axioms
+"@Measure.S055_loss_ab"
+no axioms
+"@Measure.M056_loss_ab"
+no axioms
+"@Measure.M057_loss_ab"
+no axioms
+"@Measure.E082_read"
+no axioms
+"@Measure.S058_loss_ab"
+no axioms
+"@Measure.E083_loss_base"
+no axioms
+"@Measure.E083_read"
+no axioms
+"@Measure.M059_loss_bc"
+no axioms
+"@Measure.S060_loss_ab"
+no axioms
+"@Measure.A060_loss_ab"
+no axioms
+"@Measure.E084_read"
+no axioms
+"@Measure.E085_loss_b"
+no axioms
+"@Measure.M061_loss_ac"
+no axioms
+"@Measure.S062_read"
+no axioms
+"@Measure.S063_loss_ab"
+no axioms
+"@Measure.A063_read"
+no axioms
+"@Measure.S064_loss_a"
+no axioms
+"@Measure.E088_read"
+no axioms
+"@Measure.M065_loss_ac"
+no axioms
+"@Measure.S066_read"
+no axioms
+"@Measure.E089_read"
+no axioms
+"@Measure.E091_read"
+no axioms
+"@Measure.S067_read"
+no axioms
+"@Measure.E093_read"
+no axioms
+"@Measure.S068_read"
+no axioms
+"@Measure.M069_loss_ab"
+no axioms
+"@Measure.S070_loss_ab"
+no axioms
+"@Measure.A070_read"
+no axioms
+"@Measure.S071_loss_ab"
+no axioms
+"@Measure.S072_read"
+no axioms
+"@Measure.S073_read"
+no axioms
+"@Measure.S074_loss_ab"
+no axioms
+"@Measure.S075_loss_a"
+no axioms
+"@Measure.A075_loss_base"
+no axioms
+"@Measure.A075_read"
+no axioms
+"@Measure.E098_read"
+no axioms
+"@Measure.S076_loss_a"
+no axioms
+"@Measure.M077_loss_ab"
+no axioms
+"@Measure.M078_loss_ab"
+no axioms
+"@Measure.S079_read"
+no axioms
+"@Measure.A079_loss_bcd"
+no axioms
+"@Measure.M080_loss_ab"
+no axioms
+"@Measure.S081_read"
+no axioms
+"@Measure.S082_read"
+no axioms
+"@Measure.A082_loss_abc"
+no axioms
+"@Measure.M083_loss_base"
+no axioms
+"@Measure.M083_loss_a"
+no axioms
+"@Measure.M083_loss_b"
+no axioms
+"@Measure.M083_loss_d"
+no axioms
+"@Measure.M083_read"
+no axioms
+"@Measure.M084_loss_ab"
+no axioms
+"@Measure.S085_loss_ab"
+no axioms
+"@Measure.A085_read"
+no axioms
+"@Measure.S086_loss_bc"
+no axioms
+"@Measure.A086_read"
+no axioms
+"@Measure.S087_read"
+no axioms
+"@Measure.A087_loss_ab"
+no axioms
+"@Measure.S088_loss_ab"
+no axioms
+"@Measure.A088_read"
+no axioms
+"@Measure.E110_read"
+no axioms
+"@Measure.E112_read"
+no axioms
+"@Measure.S089_loss_ab"
+no axioms
+"@Measure.A089_read"
+no axioms
+"@Measure.M090_loss_base"
+no axioms
+"@Measure.M090_read"
+no axioms
+"@Measure.M091_loss_ab"
+no axioms
+"@Measure.S092_loss_ab"
+no axioms
+"@Measure.A092_read"
+no axioms
+"@Measure.E114_read"
+no axioms
+"@Measure.S094_read"
+no axioms
+"@Measure.S096_loss_a"
+no axioms
+"@Measure.S097_loss_a"
+no axioms
+"@Measure.S098_loss_abc"
+no axioms
+"@Measure.A098_read"
+no axioms
+"@Measure.E120_loss_bc"
+no axioms
+"@Measure.M099_loss_ab"
+no axioms
+"@Measure.S100_read"
+no axioms
+"@Measure.M101_loss_base"
+no axioms
+"@Measure.M101_read"
+no axioms
+"@Measure.S103_read"
+no axioms
+"@Measure.S104_loss_a"
+no axioms
+"@Measure.A104_loss_a"
+no axioms
+"@Measure.M105_loss_ab"
+no axioms
+"@Measure.M106_loss_ab"
+no axioms
+"@Measure.M107_loss_base"
+no axioms
+"@Measure.M107_read"
+no axioms
+"@Measure.S109_read"
+no axioms
+"@Measure.S110_read"
+no axioms
+"@Measure.M111_loss_bc"
+no axioms
+"@Measure.S112_loss_ab"
+no axioms
+"@Measure.A112_read"
+no axioms
+"@Measure.M113_loss_ab"
+no axioms
+"@Measure.S114_loss_ab"
+no axioms
+"@Measure.S116_read"
+no axioms
+"@Measure.S118_loss_ab"
+no axioms
+"@Measure.M120_loss_base"
+no axioms
+"@Measure.M120_read"
+no axioms
+"@Measure.S122_loss_ab"
+no axioms
+"@Measure.A122_read"
+no axioms
+"@Measure.E146_loss_ab"
+no axioms
+"@Measure.E147_read"
+no axioms
+"@Measure.S123_loss_ab"
+no axioms
+"@Measure.S124_read"
+no axioms
+"@Measure.M125_loss_ab"
+no axioms
+"@Measure.S126_read"
+no axioms
+"@Measure.S127_loss_a"
+no axioms
+"@Measure.S128_loss_a"
+no axioms
+"@Measure.S129_loss_a"
+no axioms
+"@Measure.M130_loss_ab"
+no axioms
+"@Measure.E150_loss_b"
+no axioms
+"@Measure.E151_loss_base"
+no axioms
+"@Measure.E151_read"
+no axioms
+"@Measure.S131_loss_ab"
+no axioms
+"@Measure.A131_read"
+no axioms
+"@Measure.S132_loss_ab"
+no axioms
+"@Measure.S133_read"
+no axioms
+"@Measure.M134_loss_ab"
+no axioms
+"@Measure.S135_read"
+no axioms
+"@Measure.E152_loss_base"
+no axioms
+"@Measure.E152_read"
+no axioms
+"@Measure.S136_read"
+no axioms
+"@Measure.E154_loss_ab"
+no axioms
+"@Measure.S137_loss_a"
+no axioms
+"@Measure.M138_loss_bc"
+no axioms
+"@Measure.S139_read"
+no axioms
+"@Measure.S140_loss_c"
+no axioms
+"@Measure.E157_read"
+no axioms
+"@Measure.M141_loss_ab"
+no axioms
+"@Measure.S142_read"
+no axioms
+"@Measure.S143_loss_ab"
+no axioms
+"@Measure.M145_loss_ab"
+no axioms
+"@Measure.M146_loss_ab"
+no axioms
+"@Measure.S148_read"
+no axioms
+"@Measure.M149_loss_bc"
+no axioms
+"@Measure.M150_loss_bc"
+no axioms
+"@Measure.M151_loss_ab"
+no axioms
+"@Measure.M152_loss_ab"
+no axioms
+"@Measure.S154_read"
+no axioms
+"@Measure.A154_loss_abc"
+no axioms
+"@Measure.S155_loss_ab"
+no axioms
+"@Measure.M156_loss_ab"
+no axioms
+"@Measure.M157_loss_ab"
+no axioms
+"@Measure.S158_loss_a"
+no axioms
+"@Measure.A158_loss_a"
+no axioms
+"@Measure.S159_loss_a"
+no axioms
+"@Measure.E164_loss_b"
+no axioms
+"@Measure.S160_read"
+no axioms
+"@Measure.M161_loss_ab"
+no axioms
+"@Measure.S162_read"
+no axioms
+"@Measure.M163_loss_bc"
+no axioms
+"@Measure.S164_loss_a"
+no axioms
+"@Measure.M165_loss_ab"
+no axioms
+"@Measure.S167_read"
+no axioms
+"@Measure.E171_read"
+no axioms
+"@Measure.E176_loss_b"
+no axioms
+"@Measure.S168_read"
+no axioms
+"@Measure.S169_loss_a"
+no axioms
+"@Measure.M171_loss_ab"
+no axioms
+"@Measure.S172_read"
+no axioms
+"@Measure.S173_loss_ab"
+no axioms
+"@Measure.A173_read"
+no axioms
+"@Measure.M174_loss_ab"
+no axioms
+"@Measure.S176_loss_ab"
+no axioms
+"@Measure.S177_read"
+no axioms
+"@Measure.A177_read"
+no axioms
+"@Measure.M178_loss_ab"
+no axioms
+"@Measure.S179_loss_a"
+no axioms
+"@Measure.E194_read"
+no axioms
+"@Measure.M180_loss_ab"
+no axioms
+"@Measure.M181_loss_bc"
+no axioms
+"@Measure.M182_loss_ab"
+no axioms
+"@Measure.S185_loss_a"
+no axioms
+"@Measure.A185_loss_a"
+no axioms
+"@Measure.M186_loss_ab"
+no axioms
+"@Measure.M187_loss_ab"
+no axioms
+"@Measure.M189_loss_ab"
+no axioms
+"@Measure.S191_read"
+no axioms
+"@Measure.A191_loss_ac"
+no axioms
+"@Measure.M192_loss_ab"
+no axioms
+"@Measure.S193_loss_a"
+no axioms
+"@Measure.E201_loss_base"
+no axioms
+"@Measure.E201_read"
+no axioms
+"@Measure.S194_loss_ab"
+no axioms
+"@Measure.S195_read"
+no axioms
+"@Measure.E203_loss_b"
+no axioms
+"@Measure.E204_loss_bc"
+no axioms
+"@Measure.S196_read"
+no axioms
+"@Measure.M197_loss_bc"
+no axioms
+"@Measure.S198_loss_a"
+no axioms
+"@Measure.S199_loss_ab"
+no axioms
+"@Measure.S200_loss_a"
+no axioms
+"@Measure.M201_loss_ab"
+no axioms
+"@Measure.M202_loss_ab"
+no axioms
+"@Measure.S203_loss_a"
+no axioms
+"@Measure.M204_loss_ab"
+no axioms
+"@Measure.E209_read"
+no axioms
+"@Measure.S205_read"
+no axioms
+"@Measure.A205_loss_ab"
+no axioms
+"@Measure.M206_loss_bc"
+no axioms
+"@Measure.S207_loss_a"
+no axioms
+"@Measure.M208_loss_ab"
+no axioms
+"@Measure.S209_read"
+no axioms
+"@Measure.S211_loss_a"
+no axioms
+"@Measure.S212_read"
+no axioms
+"@Measure.S213_read"
+no axioms
+"@Measure.M214_loss_ab"
+no axioms
+"@Measure.S215_read"
+no axioms
+"@Measure.A215_loss_abc"
+no axioms
+"@Measure.S216_loss_ab"
+no axioms
+"@Measure.A216_read"
+no axioms
+"@Measure.E216_loss_base"
+no axioms
+"@Measure.E216_read"
+no axioms
+"@Measure.M217_loss_ab"
+no axioms
+"@Measure.S218_loss_a"
+no axioms
+"@Measure.M219_loss_ab"
+no axioms
+"@Measure.S220_loss_ab"
+no axioms
+"@Measure.M221_loss_ab"
+no axioms
+"@Measure.S222_loss_ab"
+no axioms
+"@Measure.A222_read"
+no axioms
+"@Measure.M223_loss_ab"
+no axioms
+"@Measure.M224_loss_ab"
+no axioms
+"@Measure.M225_loss_ac"
+no axioms
+"@Measure.M226_loss_ab"
+no axioms
+"@Measure.M227_loss_bc"
+no axioms
+"@Measure.M228_loss_ab"
+no axioms
+"@Measure.M229_loss_bc"
+no axioms
+"@Measure.M230_loss_ab"
+no axioms
+"@Measure.S231_read"
+no axioms
+"@Measure.S232_loss_ab"
+no axioms
+"@Measure.M233_loss_ab"
+no axioms
+"@Measure.S234_loss_ab"
+no axioms
+"@Measure.M235_loss_ab"
+no axioms
+"@Measure.S236_loss_ab"
+no axioms
+"@Measure.M237_loss_ab"
+no axioms
+"@Measure.S238_read"
+no axioms
+"@Measure.S239_read"
+no axioms
+"@Measure.A239_loss_abd"
+no axioms
+"@Measure.M240_loss_ab"
+no axioms
+"@Measure.S241_read"
+no axioms
+"@Measure.M242_loss_ab"
+no axioms
+"@Measure.M243_loss_ab"
+no axioms
+"@Measure.S244_read"
+no axioms
+"@Measure.A244_loss_ab"
+no axioms
+"@Ledger.counts"
+no axioms
+"@Ledger.audit"
+no axioms
+"@Ledger.coverage"
+no axioms
+"@Ledger.same_section"
+no axioms
+"@Ledger.reported_vs_true"
+no axioms

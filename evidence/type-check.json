@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 3.42.1, commit 68455b087d87, Release)",
+  "types": 989,
+  "bridge": [
+    "LL3Measure.restricted",
+    "LL3Measure.conflicting",
+    "LL3Measure.boolean_decoder",
+    "LL3Measure.premise_bit_matters"
+  ],
+  "generated_sha256": "bfa9baa8033a6d943968cde2a221cd0d7e801b41e65ce502e880609801050435",
+  "output": "\"@LL3Measure.restricted\"\nno axioms\n\"@LL3Measure.conflicting\"\nno axioms\n\"@LL3Measure.boolean_decoder\"\nno axioms\n\"@LL3Measure.premise_bit_matters\"\nno axioms\n"
+}

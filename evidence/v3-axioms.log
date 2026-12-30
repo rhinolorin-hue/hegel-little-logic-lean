@@ -1,0 +1,1352 @@
+"@LL3M01.uniform_scope"
+no axioms
+"@LL3M01.decidable_scope"
+no axioms
+"@LL3M01.untested_success"
+no axioms
+"@LL3M01.not_every_not_none"
+no axioms
+"@LL3M02.invariant"
+no axioms
+"@LL3M02.attribution"
+no axioms
+"@LL3M02.conservative"
+no axioms
+"@LL3M02.distinction"
+no axioms
+"@LL3M03.exclusion"
+no axioms
+"@LL3M03.one_sided"
+no axioms
+"@LL3M03.separate_domains"
+no axioms
+"@LL3M04.forward"
+no axioms
+"@LL3M04.uniform_forward"
+no axioms
+"@LL3M04.replacement"
+no axioms
+"@LL3M04.strict_extension"
+no axioms
+"@LL3M04.veto"
+no axioms
+"@LL3M04.populated"
+no axioms
+"@LL3M05.retention"
+no axioms
+"@LL3M05.expansion"
+no axioms
+"@LL3M05.genuine_new_feature"
+no axioms
+"@LL3M05.one_way"
+no axioms
+"@LL3M06.forget"
+no axioms
+"@LL3M06.head_step"
+no axioms
+"@LL3M06.exact_lifting"
+no axioms
+"@LL3M06.broken_middle"
+no axioms
+"@LL3M07.internal"
+no axioms
+"@LL3M07.controlling"
+no axioms
+"@LL3M07.obstruction"
+no axioms
+"@LL3M07.via_em"
+no axioms
+"@LL3M07.cost"
+no axioms
+"@LL3M07.inspect"
+no axioms
+"@LL3M07.finite_control"
+no axioms
+"@LL3M07.uniform_test"
+classical.choice
+quot.sound
+propext
+"@LL3M07.fixed_subject"
+no axioms
+"@LL3M07.no_joint"
+no axioms
+"@LL3M07.every_deletion"
+no axioms
+"@LL3M08.one_index"
+no axioms
+"@LL3M08.collision"
+no axioms
+"@LL3M08.two_indices"
+no axioms
+"@LL3M09.swap_left"
+no axioms
+"@LL3M09.swap_right"
+no axioms
+"@LL3M09.swap_fixed"
+no axioms
+"@LL3M09.twice"
+no axioms
+"@LL3M09.collapse"
+no axioms
+"@LL3M09.discrete"
+no axioms
+"@LL3M09.different_groups"
+no axioms
+"@LL3M10.order"
+no axioms
+"@LL3M10.total_loss"
+no axioms
+"@LL3M10.origin_not_reported"
+no axioms
+"@LL3M10.pick_loses_merge"
+no axioms
+"@LL3M10.merge_loses_pick"
+no axioms
+"@LL3M11.mismatch"
+no axioms
+"@LL3M11.evidence"
+no axioms
+"@LL3M11.undecided"
+no axioms
+"@LL3M11.restricted"
+no axioms
+"@LL3M11.third"
+no axioms
+"@LL3M12.no_lossless_clear"
+no axioms
+"@LL3M12.cost"
+no axioms
+"@LL3M12.equivariance_cost"
+no axioms
+"@LL3M12.priority"
+no axioms
+"@LL3M12.beyond_four"
+no axioms
+"@LL3M13.each_stabilizes"
+no axioms
+"@LL3M13.strict_progress"
+no axioms
+"@LL3M13.no_all"
+no axioms
+"@LL3M13.bounded"
+no axioms
+"@LL3M13.deadline"
+no axioms
+"@LL3M13.no_rank"
+no axioms
+"@LL3M14.remaining"
+no axioms
+"@LL3M14.discriminating"
+no axioms
+"@LL3M14.mediated_difference"
+no axioms
+"@LL3M14.same_result_different_method"
+no axioms
+"@LL3M15.stays"
+no axioms
+"@LL3M15.barrier"
+no axioms
+"@LL3M15.endless_but_local"
+no axioms
+"@LL3M16.empty_belief"
+no axioms
+"@LL3M16.flatten"
+no axioms
+"@LL3M16.bridge"
+no axioms
+"@LL3M16.wrong_content"
+no axioms
+"@LL3M17.criterion"
+no axioms
+"@LL3M17.formed"
+no axioms
+"@LL3M17.retention"
+no axioms
+"@LL3M17.mixed_case"
+no axioms
+"@LL3M18.rows"
+no axioms
+"@LL3M18.full"
+no axioms
+"@LL3M18.no_diagonal"
+no axioms
+"@LL3M18.compatible"
+no axioms
+"@LL3M18.empty_sample"
+no axioms
+"@LL3M19.reversal"
+no axioms
+"@LL3M19.add_origin"
+no axioms
+"@LL3M19.endpoints"
+no axioms
+"@LL3M19.orientation"
+no axioms
+"@LL3M19.two_way"
+no axioms
+"@LL3M20.strongest"
+no axioms
+"@LL3M20.closed_core"
+no axioms
+"@LL3M20.collapse"
+no axioms
+"@LL3M20.any_pair"
+no axioms
+"@LL3M20.three_fail"
+no axioms
+"@LL3M20.greatest_without_collapse"
+no axioms
+"@LL3M21.coverage"
+no axioms
+"@LL3M21.exclusion"
+no axioms
+"@LL3M21.exact_partition"
+no axioms
+"@LL3M21.two_faults"
+no axioms
+"@LL3M21.no_uniform"
+no axioms
+"@LL3M22.glue"
+no axioms
+"@LL3M22.extra_group"
+no axioms
+"@LL3M22.count"
+no axioms
+"@LL3M22.product"
+no axioms
+"@LL3M22.recover"
+no axioms
+"@LL3M22.square"
+no axioms
+"@LL3M22.same_total"
+no axioms
+"@LL3M22.unique_size"
+no axioms
+"@LL3M22.empty"
+no axioms
+"@LL3M23.criterion"
+no axioms
+"@LL3M23.order_suffices"
+no axioms
+"@LL3M23.additive_iff"
+no axioms
+"@LL3M23.square_case"
+no axioms
+"@LL3M23.saturation"
+no axioms
+"@LL3M23.ambiguous"
+no axioms
+"@LL3M24.swap"
+no axioms
+"@LL3M24.associate"
+no axioms
+"@LL3M24.strict"
+no axioms
+"@LL3M24.trans"
+no axioms
+"@LL3M24.scale"
+no axioms
+"@LL3M24.valid_scale"
+no axioms
+"@LL3M24.common"
+no axioms
+"@LL3M24.respects"
+no axioms
+"@LL3M24.different_magnitudes"
+no axioms
+"@LL3M24.zero_bridge"
+no axioms
+"@LL3M25.locate"
+no axioms
+"@LL3M25.criterion"
+no axioms
+"@LL3M25.unique"
+no axioms
+"@LL3M25.crossing"
+no axioms
+"@LL3M25.return_case"
+no axioms
+"@LL3M25.degenerate"
+no axioms
+"@LL3M26.readable"
+no axioms
+"@LL3M26.compose"
+no axioms
+"@LL3M26.factor"
+no axioms
+"@LL3M26.universal"
+no axioms
+"@LL3M26.lost_branch"
+no axioms
+"@LL3M26.unseen_fork"
+no axioms
+"@LL3M27.restrict"
+no axioms
+"@LL3M27.one_more"
+no axioms
+"@LL3M27.all_substitutions"
+no axioms
+"@LL3M27.mixed"
+no axioms
+"@LL3M27.both_needed"
+no axioms
+"@LL3M27.hidden"
+no axioms
+"@LL3M28.back"
+no axioms
+"@LL3M28.exact_return"
+no axioms
+"@LL3M28.on_roles"
+no axioms
+"@LL3M28.opposed"
+no axioms
+"@LL3M28.role_without_person"
+no axioms
+"@LL3M28.self_allowed"
+no axioms
+"@LL3M29.rectangle"
+no axioms
+"@LL3M29.degeneracy"
+no axioms
+"@LL3M29.diagonal"
+no axioms
+"@LL3M29.incompatible"
+no axioms
+"@LL3M29.indexed"
+no axioms
+"@LL3M30.concat"
+no axioms
+"@LL3M30.simulate"
+no axioms
+"@LL3M30.flatten"
+no axioms
+"@LL3M30.was_step"
+no axioms
+"@LL3M30.exact_reading"
+no axioms
+"@LL3M30.determined"
+no axioms
+"@LL3M30.shortcut"
+no axioms
+"@LL3M30.loop"
+no axioms
+"@LL3M31.arbitrary_length"
+no axioms
+"@LL3M31.no_foundation"
+no axioms
+"@LL3M31.sequence"
+no axioms
+"@LL3M31.no_revisit"
+no axioms
+"@LL3M31.two_cycle"
+no axioms
+"@LL3M31.endless_new"
+no axioms
+"@LL3M32.loss"
+no axioms
+"@LL3M32.canonical"
+no axioms
+"@LL3M32.reconstruct"
+no axioms
+"@LL3M32.jointly_needed"
+no axioms
+"@LL3M32.fail_increase"
+no axioms
+"@LL3M33.transport"
+no axioms
+"@LL3M33.sound"
+no axioms
+"@LL3M33.complete"
+no axioms
+"@LL3M33.adequate"
+no axioms
+"@LL3M33.two_failures"
+no axioms
+"@LL3M34.install"
+no axioms
+"@LL3M34.criterion"
+no axioms
+"@LL3M34.full_lists"
+no axioms
+"@LL3M34.missing_relation"
+no axioms
+"@LL3M34.empty_case"
+no axioms
+"@LL3M35.tests"
+no axioms
+"@LL3M35.pairwise"
+no axioms
+"@LL3M35.tail_constant"
+no axioms
+"@LL3M35.no_uniform"
+no axioms
+"@LL3M35.bounded"
+no axioms
+"@LL3M36.gather"
+no axioms
+"@LL3M36.must_merge"
+no axioms
+"@LL3M36.criterion"
+no axioms
+"@LL3M36.separate_views"
+no axioms
+"@LL3M36.finite_not_all"
+no axioms
+"@LL3M36.no_view"
+no axioms
+"@LL3M37.inside_test"
+no axioms
+"@LL3M37.outside_test"
+no axioms
+"@LL3M37.diagonal"
+no axioms
+"@LL3M37.asymmetric"
+no axioms
+"@LL3M37.voices"
+no axioms
+"@LL3M38.reflexive"
+no axioms
+"@LL3M38.any_rule"
+no axioms
+"@LL3M38.as_and"
+no axioms
+"@LL3M38.content_tests"
+no axioms
+"@LL3M38.two_cases"
+no axioms
+"@LL3M39.ledger"
+no axioms
+"@LL3M39.feasible"
+no axioms
+"@LL3M39.remainder"
+no axioms
+"@LL3M39.compete"
+no axioms
+"@LL3M39.activity_needed"
+no axioms
+"@LL3M40.some_path"
+no axioms
+"@LL3M40.inherits"
+no axioms
+"@LL3M40.tail_live"
+no axioms
+"@LL3M40.criterion"
+no axioms
+"@LL3M40.idle"
+no axioms
+"@LL3M40.dead"
+no axioms
+"@LL3M41.records"
+no axioms
+"@LL3M41.reconstruct"
+no axioms
+"@LL3M41.same_inventory"
+no axioms
+"@LL3M41.invisible"
+no axioms
+"@LL3M42.blocked"
+no axioms
+"@LL3M42.transport"
+no axioms
+"@LL3M42.separation"
+no axioms
+"@LL3M42.different_setting"
+no axioms
+"@LL3M42.same_observation"
+no axioms
+"@LL3M42.with_label"
+no axioms
+"@LL3M43.join"
+no axioms
+"@LL3M43.criterion"
+no axioms
+"@LL3M43.common_region"
+no axioms
+"@LL3M43.repeat_pair"
+no axioms
+"@LL3M43.outward"
+no axioms
+"@LL3M44.exactly"
+no axioms
+"@LL3M44.unique_on_image"
+no axioms
+"@LL3M44.iterated"
+no axioms
+"@LL3M44.delayed"
+no axioms
+"@LL3M44.preserved"
+no axioms
+"@LL3M45.bounds"
+no axioms
+"@LL3M45.order"
+no axioms
+"@LL3M45.triangle"
+no axioms
+"@LL3M45.reflection"
+no axioms
+"@LL3M45.gained"
+no axioms
+"@LL3M46.cycles"
+no axioms
+"@LL3M46.one_cycle"
+no axioms
+"@LL3M46.determined"
+no axioms
+"@LL3M46.inverses"
+no axioms
+"@LL3M46.incompatible"
+no axioms
+"@LL3M46.compatible"
+no axioms
+"@LL3M47.more_content"
+no axioms
+"@LL3M47.more_objects"
+no axioms
+"@LL3M47.interchange"
+no axioms
+"@LL3M47.separable"
+no axioms
+"@LL3M48.realised"
+no axioms
+"@LL3M48.all_pairs"
+no axioms
+"@LL3M48.collapse"
+no axioms
+"@LL3M48.selective"
+no axioms
+"@LL3M48.crossed"
+no axioms
+"@LL3M49.witness"
+no axioms
+"@LL3M49.construct"
+no axioms
+"@LL3M49.criterion"
+no axioms
+"@LL3M49.pointwise"
+no axioms
+"@LL3M49.omission"
+no axioms
+"@LL3M49.two"
+no axioms
+"@LL3M49.infinite"
+no axioms
+"@LL3M50.drop"
+no axioms
+"@LL3M50.recover"
+no axioms
+"@LL3M50.backwards"
+no axioms
+"@LL3M50.exact_test"
+no axioms
+"@LL3M50.two_labels"
+no axioms
+"@LL3M50.empty_part"
+no axioms
+"@LL3M50.no_labels"
+no axioms
+"@LL3M51.sound"
+no axioms
+"@LL3M51.generated"
+no axioms
+"@LL3M51.criterion"
+no axioms
+"@LL3M51.live"
+no axioms
+"@LL3M51.test"
+no axioms
+"@LL3M52.possible"
+no axioms
+"@LL3M52.force_true"
+no axioms
+"@LL3M52.unconstrained"
+no axioms
+"@LL3M52.missed"
+no axioms
+"@LL3M52.distinct"
+no axioms
+"@LL3M53.one"
+no axioms
+"@LL3M53.count"
+no axioms
+"@LL3M53.offered"
+no axioms
+"@LL3M53.no_return"
+no axioms
+"@LL3M53.levels"
+no axioms
+"@LL3M53.two_in_each"
+no axioms
+"@LL3M53.fourth"
+no axioms
+"@LL3M54.order"
+no axioms
+"@LL3M54.places"
+no axioms
+"@LL3M54.next_inputs"
+no axioms
+"@LL3M54.step"
+no axioms
+"@LL3M54.all_inputs"
+no axioms
+"@LL3M54.not_automatic"
+no axioms
+"@LL3M54.equality"
+no axioms
+"@LL3M55.reduce"
+no axioms
+"@LL3M55.flatten"
+no axioms
+"@LL3M55.exact_support"
+no axioms
+"@LL3M55.whole"
+no axioms
+"@LL3M55.singleton"
+no axioms
+"@LL3M55.circular"
+no axioms
+"@LL3M56.local_test"
+no axioms
+"@LL3M56.total_test"
+no axioms
+"@LL3M56.enumeration"
+no axioms
+"@LL3M56.identity"
+no axioms
+"@LL3M56.leave_out"
+no axioms
+"@LL3M56.two_cases"
+no axioms
+"@LL3M56.finite"
+no axioms
+"@LL3M57.substitute"
+no axioms
+"@LL3M57.inline_rules"
+no axioms
+"@LL3M57.criterion"
+no axioms
+"@LL3M57.binary"
+no axioms
+"@LL3M57.sound_shortcut"
+no axioms
+"@LL3M57.omission"
+no axioms
+"@LL3M57.analyze"
+no axioms
+"@LL3M57.erase"
+no axioms
+"@LL3M57.external"
+no axioms
+"@LL3M58.bridge"
+no axioms
+"@LL3M58.negative_test"
+no axioms
+"@LL3M58.reductio"
+no axioms
+"@LL3M58.positive"
+no axioms
+"@LL3M58.loaded"
+no axioms
+"@LL3M58.same_content"
+no axioms
+"@LL3M58.independent"
+no axioms
+"@LL3M58.no_peak"
+no axioms
+"@LL3M58.compatible"
+no axioms
+"@LL3M59.scope"
+no axioms
+"@LL3M59.without_neglect"
+no axioms
+"@LL3M59.effort"
+no axioms
+"@LL3M59.lost_condition"
+no axioms
+"@LL3M59.not_success"
+no axioms
+"@LL3M60.runs"
+no axioms
+"@LL3M60.transfer"
+no axioms
+"@LL3M60.criterion"
+no axioms
+"@LL3M60.determined"
+no axioms
+"@LL3M60.arbitrary"
+no axioms
+"@LL3M60.opposite"
+no axioms
+"@LL3M60.uncovered"
+no axioms
+"@LL3M61.two_test"
+no axioms
+"@LL3M61.three_test"
+no axioms
+"@LL3M61.parent"
+no axioms
+"@LL3M61.monotone"
+no axioms
+"@LL3M61.strict"
+no axioms
+"@LL3M61.each_pair"
+no axioms
+"@LL3M61.spurious"
+no axioms
+"@LL3M62.twice"
+no axioms
+"@LL3M62.compare"
+no axioms
+"@LL3M62.necessary"
+no axioms
+"@LL3M62.test"
+no axioms
+"@LL3M62.gate"
+no axioms
+"@LL3M62.separate"
+no axioms
+"@LL3M62.cannot_recover"
+no axioms
+"@LL3M62.only_two"
+no axioms
+"@LL3M63.backward"
+no axioms
+"@LL3M63.endpoints"
+no axioms
+"@LL3M63.result"
+no axioms
+"@LL3M63.subranges"
+no axioms
+"@LL3M63.all_ranges"
+no axioms
+"@LL3M63.interruption"
+no axioms
+"@LL3M63.no_delivery"
+no axioms
+"@LL3M63.moved"
+no axioms
+"@LL3M64.retain"
+no axioms
+"@LL3M64.outcomes"
+no axioms
+"@LL3M64.authority"
+no axioms
+"@LL3M64.tool_only"
+no axioms
+"@LL3M64.crossing"
+no axioms
+"@LL3M65.criterion"
+no axioms
+"@LL3M65.refine_obs"
+no axioms
+"@LL3M65.report"
+no axioms
+"@LL3M65.ordering"
+no axioms
+"@LL3M65.two_materials"
+no axioms
+"@LL3M65.weaker"
+no axioms
+"@LL3M65.risk"
+no axioms
+"@LL3M66.prefixes"
+no axioms
+"@LL3M66.build"
+no axioms
+"@LL3M66.tails"
+no axioms
+"@LL3M66.countdown"
+no axioms
+"@LL3M66.unbounded"
+no axioms
+"@LL3M66.no_single"
+no axioms
+"@LL3M66.a_dead_end"
+no axioms
+"@LL3M67.enough"
+no axioms
+"@LL3M67.window"
+no axioms
+"@LL3M67.twins"
+no axioms
+"@LL3M67.invisible"
+no axioms
+"@LL3M67.dated"
+no axioms
+"@LL3M67.bounded"
+no axioms
+"@LL3M67.full_test"
+no axioms
+"@LL3M68.ahead"
+no axioms
+"@LL3M68.criterion"
+no axioms
+"@LL3M68.whole"
+no axioms
+"@LL3M68.pair"
+no axioms
+"@LL3M68.erasing"
+no axioms
+"@LL3M68.separate"
+no axioms
+"@LL3M69.criterion"
+no axioms
+"@LL3M69.ties"
+no axioms
+"@LL3M69.neutral"
+no axioms
+"@LL3M69.no_double"
+no axioms
+"@LL3M69.incomparable"
+no axioms
+"@LL3M69.chain"
+no axioms
+"@LL3M69.ranks"
+no axioms
+"@LL3M70.maximum"
+no axioms
+"@LL3M70.enough"
+no axioms
+"@LL3M70.deletion"
+no axioms
+"@LL3M70.uniqueness"
+no axioms
+"@LL3M70.tied_ok"
+no axioms
+"@LL3M70.two_answers"
+no axioms
+"@LL3M70.conflict"
+no axioms
+"@LL3M71.criterion"
+no axioms
+"@LL3M71.membership"
+no axioms
+"@LL3M71.inspect"
+no axioms
+"@LL3M71.finite"
+no axioms
+"@LL3M71.infinite"
+no axioms
+"@LL3M71.contrast"
+no axioms
+"@LL3M72.suffice"
+no axioms
+"@LL3M72.twice"
+no axioms
+"@LL3M72.other"
+no axioms
+"@LL3M72.criterion"
+no axioms
+"@LL3M72.last_item"
+no axioms
+"@LL3M73.second"
+no axioms
+"@LL3M73.criterion"
+no axioms
+"@LL3M73.copying"
+no axioms
+"@LL3M73.keep_moving"
+no axioms
+"@LL3M73.limit"
+no axioms
+"@LL3M74.upper"
+no axioms
+"@LL3M74.largest"
+no axioms
+"@LL3M74.criterion"
+no axioms
+"@LL3M74.half"
+no axioms
+"@LL3M74.both"
+no axioms
+"@LL3M74.joined"
+no axioms
+"@LL3M74.breakable"
+no axioms
+"@LL3M75.identifies"
+no axioms
+"@LL3M75.sufficient"
+no axioms
+"@LL3M75.double"
+no axioms
+"@LL3M75.criterion"
+no axioms
+"@LL3M75.too_coarse"
+no axioms
+"@LL3M75.too_little"
+no axioms
+"@LL3M75.enough_one"
+no axioms
+"@LL3M76.forward"
+no axioms
+"@LL3M76.region"
+no axioms
+"@LL3M76.criterion"
+no axioms
+"@LL3M76.cross"
+no axioms
+"@LL3M76.alternating"
+no axioms
+"@LL3M77.doubles"
+no axioms
+"@LL3M77.area"
+no axioms
+"@LL3M77.third"
+no axioms
+"@LL3M77.converse"
+no axioms
+"@LL3M77.recovered"
+no axioms
+"@LL3M77.need_construction"
+no axioms
+"@LL3M77.need_recognition"
+no axioms
+"@LL3M77.need_transport"
+no axioms
+"@LL3M77.need_forward"
+no axioms
+"@LL3M77.lost_partition"
+no axioms
+"@LL3M77.grows"
+no axioms
+"@LL3M77.table"
+no axioms
+"@LL3M77.two_layouts"
+no axioms
+"@LL3M78.cancel"
+no axioms
+"@LL3M78.different"
+no axioms
+"@LL3M78.parity"
+no axioms
+"@LL3M78.add_left"
+no axioms
+"@LL3M78.add_right"
+no axioms
+"@LL3M78.square_even"
+no axioms
+"@LL3M78.square_odd"
+no axioms
+"@LL3M78.half"
+no axioms
+"@LL3M78.shrink"
+no axioms
+"@LL3M78.descent"
+no axioms
+"@LL3M78.only_zero"
+no axioms
+"@LL3M78.distinguish"
+no axioms
+"@LL3M79.apart"
+no axioms
+"@LL3M79.cancel"
+no axioms
+"@LL3M79.distribute"
+no axioms
+"@LL3M79.swap"
+no axioms
+"@LL3M79.scaling"
+no axioms
+"@LL3M79.expand"
+no axioms
+"@LL3M79.square"
+no axioms
+"@LL3M79.equation"
+no axioms
+"@LL3M79.direction"
+no axioms
+"@LL3M79.sign"
+no axioms
+"@LL3M79.degenerate"
+no axioms
+"@LL3M79.zero"
+no axioms
+"@LL3M79.east_zero"
+no axioms
+"@LL3M79.west_exact"
+no axioms
+"@LL3M80.by_case"
+no axioms
+"@LL3M80.by_mark"
+no axioms
+"@LL3M80.two_sides"
+no axioms
+"@LL3M80.strongest"
+no axioms
+"@LL3M80.others"
+no axioms
+"@LL3M80.triangle"
+no axioms
+"@LL3M80.layers"
+no axioms
+"@LL3M81.agrees"
+no axioms
+"@LL3M81.necessary"
+no axioms
+"@LL3M81.row_ok"
+no axioms
+"@LL3M81.build_ok"
+no axioms
+"@LL3M81.finite"
+no axioms
+"@LL3M81.novel"
+no axioms
+"@LL3M81.bounded"
+no axioms
+"@LL3M81.not_finite"
+no axioms
+"@LL3M82.reflects"
+no axioms
+"@LL3M82.stable"
+no axioms
+"@LL3M82.bridge"
+no axioms
+"@LL3M82.criterion"
+no axioms
+"@LL3M82.closure"
+no axioms
+"@LL3M82.arbitrary"
+no axioms
+"@LL3M82.collapse"
+no axioms
+"@LL3M83.identity_only"
+no axioms
+"@LL3M83.number"
+no axioms
+"@LL3M83.general"
+no axioms
+"@LL3M83.criterion"
+no axioms
+"@LL3M83.unique"
+no axioms
+"@LL3M83.injective_maps"
+no axioms
+"@LL3M83.obstruction"
+no axioms
+"@LL3M83.not_unique"
+no axioms
+"@LL3M84.middle"
+no axioms
+"@LL3M84.two_terms"
+no axioms
+"@LL3M84.criterion"
+no axioms
+"@LL3M84.exact_names"
+no axioms
+"@LL3M84.populated"
+no axioms
+"@LL3M84.two_points"
+no axioms
+"@LL3M84.ring_test"
+no axioms
+"@LL3M85.needs_existence"
+no axioms
+"@LL3M85.needed_sufficient"
+no axioms
+"@LL3M85.bypass"
+no axioms
+"@LL3M85.inspect"
+no axioms
+"@LL3M85.one_row"
+no axioms
+"@LL3M85.finite_criterion"
+no axioms
+"@LL3M85.two_rows"
+no axioms
+"@LL3M85.three_rows"
+no axioms
+"@LL3M85.missing"
+no axioms
+"@LL3M86.excluded"
+no axioms
+"@LL3M86.hinges"
+no axioms
+"@LL3M86.functionality"
+no axioms
+"@LL3M86.neither"
+no axioms
+"@LL3M86.three_needed"
+no axioms
+"@LL3M86.disjoint"
+no axioms
+"@LL3M86.four_needed"
+no axioms
+"@LL3M86.three_suffice"
+no axioms
+"@LL3M86.four_suffice"
+no axioms
+"@LL3M87.pointwise"
+no axioms
+"@LL3M87.existence_alone"
+no axioms
+"@LL3M87.twice"
+no axioms
+"@LL3M87.finite_support"
+no axioms
+"@LL3M87.finite_count"
+no axioms
+"@LL3M87.missing_one"
+no axioms
+"@LL3M88.safe"
+no axioms
+"@LL3M88.cannot_omit"
+no axioms
+"@LL3M88.criterion"
+no axioms
+"@LL3M88.record"
+no axioms
+"@LL3M88.heaven"
+no axioms
+"@LL3M88.abstention"
+no axioms
+"@LL3M88.negative_loss"
+no axioms
+"@LL3M88.extra"
+no axioms
+"@LL3M89.not_yet"
+no axioms
+"@LL3M89.back"
+no axioms
+"@LL3M89.later_not_earlier"
+no axioms
+"@LL3M89.earlier_not_later"
+no axioms
+"@LL3M89.finite_dates"
+no axioms
+"@LL3M89.exhaustive"
+no axioms
+"@LL3M89.fleeting"
+no axioms
+"@LL3M89.staggered"
+no axioms
+"@LL3M90.fixed"
+no axioms
+"@LL3M90.transfer"
+no axioms
+"@LL3M90.positive_gap"
+no axioms
+"@LL3M90.two_people"
+no axioms
+"@LL3M90.necessary"
+no axioms
+"@LL3M90.not_shared"
+no axioms
+"@LL3M90.by_list"
+no axioms
+"@LL3M90.finite_union"
+no axioms
+"@LL3M90.unbounded_list"
+no axioms
+"@LL3M91.incompatible"
+no axioms
+"@LL3M91.one_grade"
+no axioms
+"@LL3M91.grade_rank"
+no axioms
+"@LL3M91.all_rankings"
+no axioms
+"@LL3M91.second"
+no axioms
+"@LL3M91.realised"
+no axioms
+"@LL3M91.ties"
+no axioms
+"@LL3M91.applause"
+no axioms
+"@LL3M92.exclusion"
+no axioms
+"@LL3M92.positive"
+no axioms
+"@LL3M92.negative"
+no axioms
+"@LL3M92.decided"
+no axioms
+"@LL3M92.extension"
+no axioms
+"@LL3M92.empty_subclass"
+no axioms
+"@LL3M92.split_people"
+no axioms
+"@LL3M92.witnesses"
+no axioms
+"@LL3M92.independent"
+no axioms
+"@LL3M93.entrance"
+no axioms
+"@LL3M93.no_start"
+no axioms
+"@LL3M93.shorten"
+no axioms
+"@LL3M93.collapse"
+no axioms
+"@LL3M93.source"
+no axioms
+"@LL3M93.circle"
+no axioms
+"@LL3M93.relay"
+no axioms
+"@LL3M94.seventh"
+no axioms
+"@LL3M94.first_proof"
+no axioms
+"@LL3M94.shorter"
+no axioms
+"@LL3M94.exact_support"
+no axioms
+"@LL3M94.checklist"
+no axioms
+"@LL3M94.no_uniqueness"
+no axioms
+"@LL3M94.unpack"
+no axioms
+"@LL3M94.actual_test"
+no axioms
+"@LL3M94.positive_test"
+no axioms
+"@LL3M94.missed_now"
+no axioms
+"@LL3M95.at_pair"
+no axioms
+"@LL3M95.test_all"
+no axioms
+"@LL3M95.stronger"
+no axioms
+"@LL3M95.partial"
+no axioms
+"@LL3M95.two_roles"
+no axioms
+"@LL3M95.only_here"
+no axioms
+"@LL3M96.later"
+no axioms
+"@LL3M96.barrier"
+no axioms
+"@LL3M96.needs_itself"
+no axioms
+"@LL3M96.one_rule"
+no axioms
+"@LL3M96.after"
+no axioms
+"@LL3M96.two_steps"
+no axioms
+"@LL3M96.time_index"
+no axioms
+"@LL3M97.sufficient"
+no axioms
+"@LL3M97.criterion"
+no axioms
+"@LL3M97.no_restriction"
+no axioms
+"@LL3M97.contrast"
+no axioms
+"@LL3M97.constrained"
+no axioms
+"@LL3M98.local_use"
+no axioms
+"@LL3M98.every_assignment"
+no axioms
+"@LL3M98.reversed"
+no axioms
+"@LL3M98.uneven"
+no axioms
+"@LL3M98.criterion"
+no axioms
+"@LL3M98.dictionary"
+no axioms
+"@LL3M98.witness"
+no axioms
+"@LL3M98.search"
+no axioms
+"@LL3M98.dichotomy"
+no axioms
+"@LL3M98.strict"
+no axioms
+"@LL3M98.both"
+no axioms
+"@LL3M99.affirmative"
+no axioms
+"@LL3M99.stable"
+no axioms
+"@LL3M99.principle"
+no axioms
+"@LL3M99.necessary"
+no axioms
+"@LL3M99.record"
+no axioms
+"@LL3M99.single"
+no axioms
+"@LL3M99.binary"
+no axioms
+"@LL3M99.triple"
+no axioms
+"@LL3M99.outside"
+no axioms
+"@LL3M99.never_finite"
+no axioms
+"@LL3M100.person_to_event"
+no axioms
+"@LL3M100.reflect"
+no axioms
+"@LL3M100.distinct"
+no axioms
+"@LL3M100.successive"
+no axioms
+"@LL3M101.earlier"
+no axioms
+"@LL3M101.escape"
+no axioms
+"@LL3M101.no_first"
+no axioms
+"@LL3M101.common_check"
+no axioms
+"@LL3M101.narrower"
+no axioms
+"@LL3M101.ways_out"
+no axioms
+"@LL3M102.singleton"
+no axioms
+"@LL3M102.below"
+no axioms
+"@LL3M102.ordered"
+no axioms
+"@LL3M102.fixed"
+no axioms
+"@LL3M102.invariant"
+no axioms
+"@LL3M102.greatest"
+no axioms
+"@LL3M102.skip"
+no axioms
+"@LL3M102.terminates"
+no axioms
+"@LL3M102.pair"
+no axioms
+"@LL3M102.flip_again"
+no axioms
+"@LL3M103.first"
+no axioms
+"@LL3M103.record"
+no axioms
+"@LL3M103.back"
+no axioms
+"@LL3M103.keeps"
+no axioms
+"@LL3M103.receives"
+no axioms
+"@LL3M103.guarantee"
+no axioms
+"@LL3M103.indistinguishable"
+no axioms
+"@LL3M103.masked"
+no axioms
+"@LL3M103.transport"
+no axioms
+"@LL3M103.exact_reading"
+no axioms
+"@LL3M103.interruption"
+no axioms
+"@LL3M103.previous"
+no axioms
+"@LL3M103.one_change"
+no axioms
+"@LL3M103.sharp"
+no axioms

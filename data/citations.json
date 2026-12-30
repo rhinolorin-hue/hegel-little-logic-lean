@@ -1,0 +1,159 @@
+[
+  {
+    "id": "A1819",
+    "title": "汤姆孙编《哲学年刊》第十四卷，1819 年下半年，题名页",
+    "file": "thomson1819.pdf",
+    "url": "https://archive.org/download/bub_gb_KWc7AQAAIAAJ/bub_gb_KWc7AQAAIAAJ.pdf",
+    "sha256": "2ae588af4c4ecb99d0824e07b43cf60c898618d2e9a9b8bd636b051d37371df7",
+    "bytes": 43892932,
+    "pdf_page": 5
+  },
+  {
+    "id": "K1790-0",
+    "title": "康德《判断力批判》1790 年版 IIIF 目录",
+    "file": "kant1790-manifest.json",
+    "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11273291/manifest",
+    "sha256": "9b931a4525c75ab0c2fc51d4a457865e99a4e929d9b0560f935ff2d7a55b1bfd",
+    "bytes": 514973
+  },
+  {
+    "id": "K1790-T",
+    "title": "康德《判断力批判》1790 年版题名页",
+    "file": "kant1790-front.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11273291_00005/full/1000,/0/default.jpg",
+    "sha256": "76622aa30c0fa359431ff30eac77a0713c9e58d7a822c6a00f1983f6b55a83ab",
+    "bytes": 220509,
+    "canvas_zero_based": 4,
+    "label": "I (0005)",
+    "canvas_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11273291/canvas/5"
+  },
+  {
+    "id": "K1790-424",
+    "title": "康德《判断力批判》1790 年版第 424 页",
+    "file": "kant1790-424.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11273291_00486/full/1000,/0/default.jpg",
+    "sha256": "e04d97814fec1ec81df3885bd0c8e1d310827e420d31fb44320be70ebb6b0019",
+    "bytes": 329541,
+    "canvas_zero_based": 485,
+    "label": "424 (0486)",
+    "canvas_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11273291/canvas/486"
+  },
+  {
+    "id": "K1790-425",
+    "title": "康德《判断力批判》1790 年版第 425 页",
+    "file": "kant1790-425.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11273291_00487/full/1000,/0/default.jpg",
+    "sha256": "8117a1e0467f6b076b2633060ceee18109e2b3970972057fc642cea8c91af547",
+    "bytes": 389360,
+    "canvas_zero_based": 486,
+    "label": "425 (0487)",
+    "canvas_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11273291/canvas/487"
+  },
+  {
+    "id": "K1790-426",
+    "title": "康德《判断力批判》1790 年版第 426 页",
+    "file": "kant1790-426.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11273291_00488/full/1000,/0/default.jpg",
+    "sha256": "76dc0730be6f693e8867b3ef705d64e5423533cba7cea7fceb1e6d41d3f22679",
+    "bytes": 341098,
+    "canvas_zero_based": 487,
+    "label": "426 (0488)",
+    "canvas_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11273291/canvas/488"
+  },
+  {
+    "id": "K1790-427",
+    "title": "康德《判断力批判》1790 年版第 427 页",
+    "file": "kant1790-427.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11273291_00489/full/1000,/0/default.jpg",
+    "sha256": "721a232679b63311e2b3ab56b3a8acd62cb86c5c73eb8e8b5a0e8f7a2f932bac",
+    "bytes": 400813,
+    "canvas_zero_based": 488,
+    "label": "427 (0489)",
+    "canvas_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11273291/canvas/489"
+  },
+  {
+    "id": "K1790-428",
+    "title": "康德《判断力批判》1790 年版第 428 页",
+    "file": "kant1790-428.jpg",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11273291_00490/full/1000,/0/default.jpg",
+    "sha256": "269849f0cdd7eddc72bc774a4e97781637b8f77d5213341e5a41c26ece02d342",
+    "bytes": 345692,
+    "canvas_zero_based": 489,
+    "label": "428 (0490)",
+    "canvas_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11273291/canvas/490"
+  },
+  {
+    "id": "K1793-0",
+    "title": "康德《判断力批判》1793 年版 IIIF 目录",
+    "file": "kant1793-manifest.json",
+    "url": "https://www.e-rara.ch/i3f/v20/7756457/manifest",
+    "sha256": "ed6a50fdf6d336ef28d9de82b18e428f80b38deed6b9f59d15b285723692d207",
+    "bytes": 405835
+  },
+  {
+    "id": "K1793-T",
+    "title": "康德《判断力批判》1793 年版题名页",
+    "file": "kant1793-front.jpg",
+    "url": "https://www.e-rara.ch/download/webcache/1000/7756464",
+    "sha256": "4bb9d448cf8030743437d32820acbb117e0dfcf759e362f174ddfb1749cce1ed",
+    "bytes": 196617,
+    "canvas_zero_based": 4,
+    "label": "[5]",
+    "canvas_url": "https://www.e-rara.ch/i3f/v20/7756457/canvas/7756464"
+  },
+  {
+    "id": "K1793-427",
+    "title": "康德《判断力批判》1793 年版第 427 页",
+    "file": "kant1793-427.jpg",
+    "url": "https://www.e-rara.ch/download/webcache/1000/7756950",
+    "sha256": "992fb0e379b953be61b2ad556427a9fb21bcfa00069a46ee21fae53e8cb17cbf",
+    "bytes": 244813,
+    "canvas_zero_based": 490,
+    "label": "427",
+    "canvas_url": "https://www.e-rara.ch/i3f/v20/7756457/canvas/7756950"
+  },
+  {
+    "id": "K1793-429",
+    "title": "康德《判断力批判》1793 年版第 429 页",
+    "file": "kant1793-429.jpg",
+    "url": "https://www.e-rara.ch/download/webcache/1000/7756952",
+    "sha256": "eae9f5ea3d971b9f83ead49d5f7285efad903433b6c85544bb67dfe791864384",
+    "bytes": 224513,
+    "canvas_zero_based": 492,
+    "label": "429",
+    "canvas_url": "https://www.e-rara.ch/i3f/v20/7756457/canvas/7756952"
+  },
+  {
+    "id": "K1793-431",
+    "title": "康德《判断力批判》1793 年版第 431 页",
+    "file": "kant1793-431.jpg",
+    "url": "https://www.e-rara.ch/download/webcache/1000/7756954",
+    "sha256": "c9b633abb9005fe484f3d5b2db57a07cfccf8b98a52be4587a2e2887302d8596",
+    "bytes": 255744,
+    "canvas_zero_based": 494,
+    "label": "431",
+    "canvas_url": "https://www.e-rara.ch/i3f/v20/7756457/canvas/7756954"
+  },
+  {
+    "id": "K1793-432",
+    "title": "康德《判断力批判》1793 年版第 432 页",
+    "file": "kant1793-432.jpg",
+    "url": "https://www.e-rara.ch/download/webcache/1000/7756955",
+    "sha256": "f94040dffd85aa5401c540fbfef83b93c70898da9747b96604e5204f9b339b1c",
+    "bytes": 223758,
+    "canvas_zero_based": 495,
+    "label": "432",
+    "canvas_url": "https://www.e-rara.ch/i3f/v20/7756457/canvas/7756955"
+  },
+  {
+    "id": "K1793-433",
+    "title": "康德《判断力批判》1793 年版第 433 页",
+    "file": "kant1793-433.jpg",
+    "url": "https://www.e-rara.ch/download/webcache/1000/7756956",
+    "sha256": "f6d14f9ff69e6c3d9fa56acf14ed7e2f23dcfaf11e45e7d3d0c9e72d934dbe28",
+    "bytes": 259617,
+    "canvas_zero_based": 496,
+    "label": "433",
+    "canvas_url": "https://www.e-rara.ch/i3f/v20/7756457/canvas/7756956"
+  }
+]

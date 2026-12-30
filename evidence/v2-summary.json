@@ -1,0 +1,62 @@
+{
+  "lean": "Lean (version 3.42.1, commit 68455b087d87, Release)",
+  "source_sha256": "5d1e825b239c576c157fd01372227e2b7694bae538bd0f59765c2705a774845e",
+  "theorems": 1139,
+  "by_namespace": {
+    "Tension": 20,
+    "Process": 10,
+    "Review": 40,
+    "Camera": 16,
+    "Hegel": 8,
+    "Lenses": 22,
+    "Audit": 29,
+    "Grid": 641,
+    "Measure": 348,
+    "Ledger": 5
+  },
+  "axiom_counts": {
+    "no axioms": 1130,
+    "classical.choice": 4,
+    "quot.sound": 6,
+    "propext": 8
+  },
+  "dependencies": {
+    "Tension.complete": [
+      "classical.choice",
+      "quot.sound",
+      "propext"
+    ],
+    "Tension.outside": [
+      "quot.sound",
+      "propext"
+    ],
+    "Tension.echo": [
+      "quot.sound"
+    ],
+    "Review.square": [
+      "propext"
+    ],
+    "Review.excluding": [
+      "classical.choice",
+      "quot.sound",
+      "propext"
+    ],
+    "Review.perp": [
+      "propext"
+    ],
+    "Review.hc_neg_false": [
+      "classical.choice",
+      "quot.sound",
+      "propext"
+    ],
+    "Audit.S102": [
+      "propext"
+    ],
+    "Audit.X119": [
+      "classical.choice",
+      "quot.sound",
+      "propext"
+    ]
+  },
+  "named_axiom_queries_ok": true
+}
